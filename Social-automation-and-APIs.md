@@ -78,10 +78,18 @@
         * [RobotDemo source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/RobotDemo) - using the java robot to type and move the mouse
         * [EmojiPaster source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/EmojiPaster) - using the java robot to paste text
 		* [phantom.js](http://phantomjs.org/)
-* __Assignment due 9/30:__
-    * Create an HPI (human programming interface) that allows others to control some aspect of your life. By __next week (9/23)__ you should have the system built and in place and ready for a one week trial / performance / experiment.
-    * Creatively misuse an existing API in order to reveal something about the service.
+
+* [Mechanical Turk](http://mturk.com/) Farm and discussion
+	* 20 minutes to make as much money as possible
+	* all the bounty goes to treats for next week
+* Task Rabbit
+	* [NYC](https://www.taskrabbit.com/new-york-city)
+	* [Human alarm clock](https://www.taskrabbit.com/new-york-new-york-city/t/human-alarm-clock-for-2-weeks)
+	* [Example Task Rabbit](https://www.taskrabbit.com/profile/jesserafe)
+* [Gigwalk](http://gigwalk.com/)
+* Automation-related: [AirBnb](www.airbnb.com), [Craigslist](craigslist.org)
+* [Almost human: the surreal cyborg future of telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/)
+
 * __Read:__
     * [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
     * Jer Thorp, [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
- 
