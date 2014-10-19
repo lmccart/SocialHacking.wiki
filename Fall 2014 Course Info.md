@@ -1,6 +1,6 @@
 * Wednesdays 3:20-5:50, ITP room 442
-* We have office hours on Thursdays, in room 455. Sign up [here](http://bit.ly/1hECzFK), please add "AIT" in the description. If you need to set up a different time, email me us.
-* [Resident office hours](https://itp.nyu.edu/inwiki/)
+* [Office hours signup](http://bit.ly/1hECzFK) We have office hours on Thursdays, in room 455. Please add "AIT" in the description. If you need to set up a different time, email me us.
+* [Resident office hours signup](https://itp.nyu.edu/inwiki/)
 
 ## Week 1 (10/22)
 
