@@ -75,3 +75,40 @@
 			* The Practice of Everyday Life: [Walking in the city](http://www.intelligentagent.com/ME/Certeau1.pdf), [Spatial Stories](http://www.intelligentagent.com/ME/Certeau2.pdf)
 			* [Cyber-animism and augmented dreams](http://www.leoalmanac.org/wp-content/uploads/2011/04/LEA_Cyber-Animism_TamikoThiel.pdf)
 			* [Are you in the Biennale, or aren't you? Both, thanks to Augmented Reality](http://www.nmdnet.org/2011/06/13/are-you-in-the-biennale-or-arent-you-both-thanks-to-augmented-reality/)
+
+
+
+* More discussion & history
+	* Augusto Boal, [Invisible Theater](http://www.booki.cc/the-digital-legacies-of-the-avant-garde/invisible-theater/), Theater of the Oppressed
+	* Valie Export, [tapp und tastkino](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/02/VALIE-EXPORT-Touch-Cinema-1968.jpg) (tap and touch cinema)
+	* Adrian Piper, [Calling Card](http://wendyjanegrossman.com/wp-content/uploads/2013/01/adrain-piper-calling-card.jpg), [I am not here to pick anyone up](http://www.dalatdesigns.com/blog/wp-content/uploads/2013/07/flowerstreet1.jpg)
+	* [Tehching Hsieh](http://www.nytimes.com/slideshow/2009/03/01/arts/20090301_HSIEH_SLIDESHOW_3.html) 
+	* Vito Acconci, [Storefront for Art and Architecture](http://en.wikipedia.org/wiki/Storefront_for_Art_and_Architecture), [Seedbed](http://www.ubu.com/film/acconci_seedbed.html)
+	* Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
+	* Andrea Fraser, [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg)
+	* Wafaa Bilal, [Domestic Tension](http://wafaabilal.com/domestic-tension/)
+	* Yes Men
+	* Improv Everywhere
+	* Social Practice
+	* Jae Rhim Lee, [Alternatives for Urination](http://zonezerozerostudio.com/urination)
+	* Man Bartlett, 24 hour tweet series
+	* Steve Lambert [Talk with Anyone](http://visitsteve.com/made/talkwithanyone)
+	* Graffiti Research Lab, Laser Tag, LED Throwies (compare to [Voina](http://www.youtube.com/watch?feature=player_detailpage&v=Q8Yw8LmH7fA#t=163))
+	* Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/)
+	* [Unviewed](http://osmankhan.com/works.asp?name=Unviewed)
+	* [Las madres de la plaza de mayo](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/01/RSP_witness_waller.pdf)
+	* [Public Face 1](http://juliusvonbismarck.com/bank/index.php?/projects/stimmungsgasometer/)
+* Excerpts from [public sphere_s](http://www.medienkunstnetz.de/themes/public_sphere_s/public_sphere_s/) by Steve Dietz
+	* [Blinkenlights](http://www.medienkunstnetz.de/works/blinkenlights/)
+	* [Conversation map](http://www.medienkunstnetz.de/works/conversation-map/)
+	* [Agonistics](http://www.medienkunstnetz.de/works/agonistics/)
+	* [Imaginary Landscape](http://www.medienkunstnetz.de/works/imaginary-landscape-4/)
+	* [Pockets full of memories](http://www.medienkunstnetz.de/works/pockets-full-of-memory/)
+	* [Bumplist](http://www.medienkunstnetz.de/works/bumplist/)
+	* [One trees](http://www.medienkunstnetz.de/works/one-trees/)
+	* [Vectorial Elevation](http://www.medienkunstnetz.de/works/vectorial-elevation/)
+	* [A People's Portrait](http://www.medienkunstnetz.de/works/peoples-portrait/)
+	* [Access](http://www.medienkunstnetz.de/works/access/)
+	* [Swipe](http://www.medienkunstnetz.de/works/swipe-bar/)
+* Recommended readings
+	* [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
