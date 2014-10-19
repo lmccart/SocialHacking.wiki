@@ -5,7 +5,7 @@
 ## Week 1 (10/22)
 
 
-### Assignment
+### Assignment (due 10/29)
 
 * Sign up for the [google group mailing list](https://groups.google.com/forum/#!forum/appropriating-interaction-technologies).
 * Read [NYT: excuse me, may I have your seat?](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1).
@@ -13,7 +13,7 @@
 * Post one tweet inspired by each reading, tagged with #socialhacking.
 * Create and document a social glitch involving technology, post it and tag it with #socialhacking.
 
-Please add a link to your assignment below:
+__Please add a link to your assignment below.__
 * Aankit Patel
 * Allison Ye 
 * Clara Vargas 
