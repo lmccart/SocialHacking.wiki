@@ -2,6 +2,7 @@
 	* Extensions change your experience transparently, instead of drawing our attention to the object itself. While an API is something that exposes specific ways of interacting with a system, shielding the system from direct manipulation, an extension is generally something that is integrated directly with a system.
 	* Remember the Goffman reading. How do these things fit together?
         * Joanne McNeil [the dream must be continuous](http://joannemcneil.com/index.php?/talks-and-such/the-dream-must-be-continuous/)
+
 * Examples
 	* Making an invisible layer on top of normal social space, you have to know the code or have the extension to see it.
 		* [ShiftSpace](http://www.youtube.com/watch?v=Sum_5GdvFG0)
