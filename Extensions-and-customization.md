@@ -1,4 +1,3 @@
-
 * Discussion: extension and customization
 	* Extensions change your experience transparently, instead of drawing our attention to the object itself. While an API is something that exposes specific ways of interacting with a system, shielding the system from direct manipulation, an extension is generally something that is integrated directly with a system.
 	* Remember the Goffman reading. How do these things fit together?
@@ -43,3 +42,14 @@
 		* [The Green Eyl, Call Me Choke Me](http://thegreeneyl.com/call-me-choke-me)
 		* [Jae Yeop Kim, The Messenger](http://jaeyeopkim.com/The-Messenger)
 	* instruction pieces
+
+* Chrome browser extension resources
+	* http://developer.chrome.com/extensions/getstarted.html
+	* chrome extension overview: http://developer.chrome.com/extensions/overview.html
+	* debugging tutorial: http://developer.chrome.com/extensions/tut_debugging.html
+	* more extension samples: http://developer.chrome.com/extensions/samples.html
+	* chrome APIs to interact with browser: http://developer.chrome.com/extensions/api_index.html
+	* other APIs: http://developer.chrome.com/extensions/api_other.html
+	* chrome extension developers’ guide: http://developer.chrome.com/extensions/devguide.html
+	* [gmail API library](https://github.com/KartikTalwar/gmail.js)
+	* __publishing your extension:__ https://developers.google.com/chrome/web-store/docs/publish
