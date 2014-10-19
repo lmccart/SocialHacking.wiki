@@ -1,3 +1,3 @@
-# Appropriating Interaction Technologies (AKA Social Hacking)
+### Appropriating Interaction Technologies (AKA Social Hacking)
 
 [Fall 2014 - Schedule]()
