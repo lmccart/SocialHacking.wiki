@@ -1,0 +1,45 @@
+
+* Discussion: extension and customization
+	* Extensions change your experience transparently, instead of drawing our attention to the object itself. While an API is something that exposes specific ways of interacting with a system, shielding the system from direct manipulation, an extension is generally something that is integrated directly with a system.
+	* Remember the Goffman reading. How do these things fit together?
+* Examples
+	* Making an invisible layer on top of normal social space, you have to know the code or have the extension to see it.
+		* [ShiftSpace](http://www.youtube.com/watch?v=Sum_5GdvFG0)
+		* [Handkerchief Code](http://en.wikipedia.org/wiki/Handkerchief_code), [Handkerchief code key](http://www.readingrailmen.net/hanky%20colors.jpg)
+		* [Situationist](http://www.designboom.com/technology/benrik-situationist-iphone-app/) and [Inneract](http://inneract.us/)
+	* Making the world appear to you the way you want it to be
+		* [Artzilla](http://artzilla.org/)
+		* [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
+		* [Happy Tube](http://happytube.org/)
+		* [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
+		* [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
+		* [Wendy Jacob, Explorer's Club](http://wendyjacob.net/wp-content/gallery/tape/explorers-club_1.png)
+		* http://www.accessibleicon.org/
+		* [MAICgregator](http://maicgregator.org/statement)
+	* Helping you to fit in
+		* [Peiying Lin, Guiltless Excuses](http://peiyinglin.net/ongoing/guiltless-excuses/)
+		* [Kelly Dobson, Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI)
+	* Providing a means of expression not normally possible (body/communication extension)
+		* [Krzysztof Wodiczko, Dis-armor](http://www.interrogative.org/projects/1999/dis-armor)
+		* [Krzysztof Wodiczko, Porte Parole](http://www.interrogative.org/projects/1993/porte-parole)
+		* [EyeWriter](http://eyewriter.org/)
+		* [Marc Owens, Virtual Transgender Suit](http://www.marcowens.co.uk/Virtual-Transgender-Suit)
+		* [Jonas Loh, Amae Apparatus](http://www.herrloh.de/amaeapparatus.php)
+		* [Gerard Rallo, Devices for Mindless Communication](http://www.creativeapplications.net/objects/devices-for-mindless-communication-objects/)
+	* Communicate / share your experience with others
+		* [MIT, Age Suit](http://ablersite.org/2011/10/01/agnes-the-age-suit/?)
+		* [Sputniko, Menstruation Machine](http://www.di10.rca.ac.uk/hiromiozaki/menstruation-machine.html)
+	* See self through different perspective
+		* [Marc Owens, Selfless Mirror](http://www.marcowens.co.uk/Selfless-Mirror)
+		* [Marc Owens, Avatar Machine](http://www.marcowens.co.uk/Avatar-Machine)
+		* [Julius von Bismarck, Top Shot Helmet](http://juliusvonbismarck.com/bank/index.php?/projects/topshot-helmet/)
+		* [Micha Cardenas, Becoming Dragon](http://transreal.org/category/becoming-dragon/)
+	* Connecting people in a way they might not normally be connected
+		* [Brian House, Tanglr](http://brianhouse.net/works/tanglr/)
+		* [Jonas Lund, We See In Every Direction](http://jonaslund.biz/works/we-see-in-every-direction/)
+		* [Jonas Lund, Selfsurfing](http://jonaslund.biz/works/selfsurfing) and [Public Access Me](http://jonaslund.biz/works/public-access-me/)
+		* [Haha, Purse](http://www.hahahaha.org/projPurse.html)
+		* [Gerard Rallo, Expression Dispacher](http://www.studiogoodone.com/projects/expressions-dispatcher/)
+		* [The Green Eyl, Call Me Choke Me](http://thegreeneyl.com/call-me-choke-me)
+		* [Jae Yeop Kim, The Messenger](http://jaeyeopkim.com/The-Messenger)
+	* instruction pieces
