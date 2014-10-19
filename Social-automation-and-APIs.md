@@ -93,3 +93,4 @@
 * __Read:__
     * [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
     * Jer Thorp, [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+    * Dan Moore [guest lecture](https://docs.google.com/a/makeitdoathing.com/presentation/d/1g9-Mnm9OYgM_zTpynk3wGVNENRecVD2I9CNQDFjjUsc/edit?usp=sharing)
