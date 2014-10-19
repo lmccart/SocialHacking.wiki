@@ -1,5 +1,5 @@
 * Wednesdays 3:20-5:50, ITP rm 442
-* Office hours TBD, ITP adjunct lounge
+* Office hours Thursdays, rm 455. Sign up [here](http://bit.ly/1hECzFK), please add "AIT" in the description. If you need to set up a different time, email me us.
 
 ## Week 1 (10/22)
 
