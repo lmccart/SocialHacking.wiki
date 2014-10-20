@@ -44,6 +44,7 @@
         * [Self Portrait Bot](http://stfj.net/index2.php?project=art/2008/Self-Portrait%20Bot)
         * [DanmatsuMouse](http://exonemo.com/DanmatsuMouse/indexE.html)
         * [DesktopBAM](http://www.youtube.com/watch?v=p9gTcP5aIkA)
+        * [How to become internet famous for $68](https://medium.com/@kevin_ashton/how-to-become-internet-famous-for-68-828ed0b249cf)
     * Other rules and protocols
         * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/)
         * [Learning to Love You More](http://www.learningtoloveyoumore.com/)
