@@ -12,6 +12,7 @@
     * [Matthias Gommel, Delayed](http://abler.gizmodo.com/missed-connections-matthias-gommels-delayed-1469931449)
     * [Sophia Brueckner, Crying to Dragon](http://www.sophiabrueckner.com)
     * [Yes Men New York Times](http://theyesmen.org/hijinks/newyorktimes)
+    * [Accessible Icon Project](http://www.accessibleicon.org/)
 * Glitch
     * Glitch is where a system breaks down and reveals something about itself in the process.
     * [mojibake](https://en.wikipedia.org/wiki/Mojibake)
