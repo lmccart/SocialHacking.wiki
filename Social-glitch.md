@@ -2,14 +2,14 @@
 * Breaching experiments, sociology, Garfinkel, Goffman, and Milgram
     * [Harold Garfinkel](http://en.wikipedia.org/wiki/Harold_Garfinkel) 
     * [Breaching experiments](http://en.wikipedia.org/wiki/Breaching_experiment)
-    * [Nathan for you STDs](http://comedycentral.tumblr.com/post/52336234961/nathan-is-at-it-again-if-you-missed-his-last-few)
-    * [Nathan for you 2 grams](http://comedycentral.tumblr.com/post/48862017449/this-was-hilarious-via-nathanfielder-for)
-    * [Oversharer](http://socialmediacollective.org/2011/07/29/the-oversharer-and-other-social-media-experiments/)
     * [Erving Goffman](http://en.wikipedia.org/wiki/Erving_Goffman) - sociologist studied face-to-face interaction, related to performance
     * [The Presentation of Self in Everyday Life](http://ecx.images-amazon.com/images/I/51wDkBDP%2BwL.jpg)
     * [Interaction Ritual](http://www.riverwashbooks.com/shop_image/product/SOC0846.jpg)
     * [Stanley Milgram bus experiments](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1)
+    * [Nathan for you STDs](http://comedycentral.tumblr.com/post/52336234961/nathan-is-at-it-again-if-you-missed-his-last-few)
+    * [Nathan for you 2 grams](http://comedycentral.tumblr.com/post/48862017449/this-was-hilarious-via-nathanfielder-for)
     * [Matthias Gommel, Delayed](http://abler.gizmodo.com/missed-connections-matthias-gommels-delayed-1469931449)
+    * [Oversharer](http://socialmediacollective.org/2011/07/29/the-oversharer-and-other-social-media-experiments/)
     * [Sophia Brueckner, Crying to Dragon](http://www.sophiabrueckner.com)
     * [Yes Men New York Times](http://theyesmen.org/hijinks/newyorktimes)
     * [Accessible Icon Project](http://www.accessibleicon.org/)
