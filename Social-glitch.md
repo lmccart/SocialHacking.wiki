@@ -10,7 +10,6 @@
     * [Interaction Ritual](http://www.riverwashbooks.com/shop_image/product/SOC0846.jpg)
     * [Stanley Milgram bus experiments](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1)
     * [Matthias Gommel, Delayed](http://abler.gizmodo.com/missed-connections-matthias-gommels-delayed-1469931449)
-    * 
     * [Sophia Brueckner, Crying to Dragon](http://www.sophiabrueckner.com)
 * Glitch
     * Glitch is where a system breaks down and reveals something about itself in the process.
@@ -19,7 +18,7 @@
         * [unicode](https://en.wikipedia.org/wiki/Unicode#Philosophical_and_completeness_criticisms)
     * hex editing
         * [realtime jpg glitch](http://snorpey.github.io/jpg-glitch/)
-        * “on compression” by Cory Arcangel
+        * “[On Compression](http://www.coryarcangel.com/downloads/Cory-Arcangel-OnC.pdf)” by Cory Arcangel
         * [jpg header remix](http://www.ffd8.org/header_remix/)
         * [0xed hex editor](http://www.suavetech.com/0xed/)
         * [hexfiend hex editor](http://ridiculousfish.com/hexfiend/)
@@ -29,10 +28,7 @@
         * [Jill Magid](http://www.jillmagid.net/EvidenceLocker.php)
         * [Katsu](http://www.youtube.com/watch?v=_rEu50n8EDA)
     * Transcribing/describing “subjective/interpreted”
-        * Sophie Calle
-        * [install view](http://www.google.com/imgres?sa=X&biw=1431&bih=806&tbs=isz:l&tbm=isch&tbnid=ov6tQqZDP3uXhM:&imgrefurl=http://updownacross.co/sophie-calle-at-paula-cooper/&docid=ym0mJop0TvgpxM&imgurl=http://updownacross.files.wordpress.com/2009/05/img_2523.jpg&w=1600&h=1200&ei=qgQuUvuVCtP94APA9YGoCQ&zoom=1&ved=1t:3588,r:35,s:0,i:199&iact=rc&page=2&tbnh=185&tbnw=245&start=19&ndsp=29&tx=167&ty=51)
-        * [photos](http://ileanapascalau.files.wordpress.com/2009/11/calle_51.jpg)
-        * [entering the Louvre](http://ileanapascalau.files.wordpress.com/2009/11/calle_51.jpg)
+        * Sophie Calle: [install view](http://www.google.com/imgres?sa=X&biw=1431&bih=806&tbs=isz:l&tbm=isch&tbnid=ov6tQqZDP3uXhM:&imgrefurl=http://updownacross.co/sophie-calle-at-paula-cooper/&docid=ym0mJop0TvgpxM&imgurl=http://updownacross.files.wordpress.com/2009/05/img_2523.jpg&w=1600&h=1200&ei=qgQuUvuVCtP94APA9YGoCQ&zoom=1&ved=1t:3588,r:35,s:0,i:199&iact=rc&page=2&tbnh=185&tbnw=245&start=19&ndsp=29&tx=167&ty=51) and [photos](http://ileanapascalau.files.wordpress.com/2009/11/calle_51.jpg)
     * Deconstructing
         * [Mark Lombardi on wikipedia](http://en.wikipedia.org/wiki/Mark_Lombardi)
         * [Mark Lombardi article](http://socks-studio.com/2012/08/22/mark-lombardi/)
