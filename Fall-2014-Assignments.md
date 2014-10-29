@@ -5,7 +5,7 @@ __Please add a link to your assignment below.__
 * Clara Vargas 
 * Eojin Chae
 * Eunjin Kim
-* Fletcher Bach
+* [Fletcher Bach](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
 * Haylee Jung
 * Jaewoong Hwang 
 * Jannae Jacks
