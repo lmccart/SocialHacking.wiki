@@ -15,10 +15,18 @@
         * [I Like What I See](https://github.com/sklise/i-like-what-i-see)
         * [The Whatever Button](http://archive.j-mediaarts.jp/en/festival/2012/entertainment/works/16e_Whatever_Button/)
         * [Pete Warden sued by FB](http://petewarden.com/2010/04/05/how-i-got-sued-by-facebook/)
-    * Mechanical Turk
-        * [Social Turkers](http://socialturkers.com/)
-        * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
-        * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
+    * Automating People 
+	    * Mechanical Turk
+	        * [Social Turkers](http://socialturkers.com/)
+	        * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
+	        * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
+		* Task Rabbit
+			* [NYC](https://www.taskrabbit.com/new-york-city)
+			* [Human alarm clock](https://www.taskrabbit.com/new-york-new-york-city/t/human-alarm-clock-for-2-weeks)
+			* [Example Task Rabbit](https://www.taskrabbit.com/profile/jesserafe)
+		* [Gigwalk](http://gigwalk.com/)
+		* [AirBnb](www.airbnb.com)
+		* [Craigslist](craigslist.org)
     * Foursquare
         * [Hell is other people](http://hell.j38.net/)
         * http://avoidhumans.com
@@ -48,6 +56,7 @@
     * Other rules and protocols
         * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/)
         * [Learning to Love You More](http://www.learningtoloveyoumore.com/)
+        * [Almost human: the surreal cyborg future of telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/)
 * Tools
     * General
         * [www.programmableweb.com](http://www.programmableweb.com/) - giant list of APIs and resources 
@@ -82,11 +91,3 @@
 		* [phantom.js](http://phantomjs.org/)
 * [Mechanical Turk](http://mturk.com/) Farm and discussion
 	* 20 minutes to make as much money as possible
-	* all the bounty goes to treats for next week
-* Task Rabbit
-	* [NYC](https://www.taskrabbit.com/new-york-city)
-	* [Human alarm clock](https://www.taskrabbit.com/new-york-new-york-city/t/human-alarm-clock-for-2-weeks)
-	* [Example Task Rabbit](https://www.taskrabbit.com/profile/jesserafe)
-* [Gigwalk](http://gigwalk.com/)
-* Automation-related: [AirBnb](www.airbnb.com), [Craigslist](craigslist.org)
-* [Almost human: the surreal cyborg future of telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/)
