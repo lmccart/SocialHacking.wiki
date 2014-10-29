@@ -3,7 +3,11 @@
 * [The Wire - Frank Sabotka's Concerned With The Future](https://www.youtube.com/watch?v=tx3VpW8x5-w)
 * [Computers and Automation Scare of the 1950s](https://www.youtube.com/watch?v=gd5CoMeip9o)
 * [Automation Scare in a Bakery](https://www.youtube.com/watch?v=8odWZgFBqxQ)
-	
+
+### Current Events: Hacking street harassment
+
+[Hollaback!](http://www.ihollaback.org/), aimed at ending street harassment, releases a [video](https://www.youtube.com/watch?v=b1XGPvbWn0A) showing a woman walking through NYC for 10 hours, receiving hundreds of examples of unwelcome attention. 6 million views in 24 hours, many articles, tweets, comments responding to the video. Many men calling the attention appropriate, some people saying it feeds off [class+race anxiety](https://storify.com/durgapolashi/ayesha-re). The issue is universal, a [similar hack in Egypt](https://www.youtube.com/watch?v=LvNZt1T5rAQ) shows, and both videos capture something that resonates with most women, but can be hard to explain to men.
+
 ## Creatively (mis)usings APIs and automation
 
    * Custom API
