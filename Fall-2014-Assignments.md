@@ -18,7 +18,7 @@ __Please add a link to your assignment below.__
 * Kate Godwin
 	* [I will give anyone my DNA](http://make.kategodwin.com/post/101272183144/i-will-give-anyone-my-dna-i-posted-this)
 * Rodrigo Derteano 
-* Sheri Manson
+* [Sheri Manson]Gillian Wearing Post Social Media(http://we.tl/VkZrsrDCih)
 * Tan Ma
 * WoonYung Choi
 * Tom Arthur 
