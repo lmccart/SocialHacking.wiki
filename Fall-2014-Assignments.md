@@ -16,3 +16,4 @@ __Please add a link to your assignment below.__
 * Sheri Manson
 * Tan Ma
 * WoonYung Choi 
+* [Tom Arthur](http://itp.howtomworks.com/text-with-dog/)
