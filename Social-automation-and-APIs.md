@@ -8,6 +8,8 @@
 
 [Hollaback!](http://www.ihollaback.org/), aimed at ending street harassment, releases a [video](https://www.youtube.com/watch?v=b1XGPvbWn0A) showing a woman walking through NYC for 10 hours, receiving hundreds of examples of unwelcome attention. 6 million views in 24 hours, many articles, tweets, comments responding to the video. Many men calling the attention appropriate, some people saying it feeds off [class+race anxiety](https://storify.com/durgapolashi/ayesha-re). The issue is universal, a [similar hack in Egypt](https://www.youtube.com/watch?v=LvNZt1T5rAQ) shows, and both videos capture something that resonates with most women, but can be hard to explain to men.
 
+Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his own undercover mission.
+
 ## Creatively (mis)usings APIs and automation
 
    * Custom API
@@ -29,6 +31,7 @@
        * [The Whatever Button](http://archive.j-mediaarts.jp/en/festival/2012/entertainment/works/16e_Whatever_Button/)
        * [Pete Warden sued by FB](http://petewarden.com/2010/04/05/how-i-got-sued-by-facebook/)
    * Automating People 
+    * [Somebody](http://somebodyapp.com/) by Miranda July
     * Mechanical Turk
         * [Social Turkers](http://socialturkers.com/)
         * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
@@ -78,16 +81,19 @@
        * [www.programmableweb.com](http://www.programmableweb.com/) - giant list of APIs and resources 
        * [www.kimonolabs.com](http://www.kimonolabs.com/) - easy tool for turning any website into an API
        * [temboo.com](http://temboo.com) - simple APIs for many services in many languages
+       * [IFTTT](https://ifttt.com/channels)
+	       * https://github.com/cido/ifttt-channel-extensions - create custom IFTTT channels
    * Google scripting
        * http://www.google.com/script/start/
        * [InboxUnread source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/InboxUnread)
    * OAuth 1.0
        * https://github.com/bakercp/ofxOAuth - an OF OAuth 1.0 system (via liboauth) with pin-less verification via a mini callback server Examples for Twitter, Tumblr, Vimeo, Fitbit, etc.
    * Twitter - https://dev.twitter.com
+       * [twitter_ebooks](https://github.com/mispy/twitter_ebooks) for building bots
        * https://github.com/drewvergara/ofxTwitter - implementation of Twitter API with OF
        * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter)
        * [Processing examples with Twitter4J](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/ProcessingTwitterExamples)
-   * Facebook - https://developers.facebook.com/
+   * [Facebook](https://developers.facebook.com/)
        * https://github.com/igiso/ofxFacebook - implementation of FB SDK 3.0 with OF
    * Mechanical Turk
        * [Kitchen Table Coders workshop resouces](http://kitchentablecoders.com/class/2013/08/10/mturk-workshop/)
@@ -95,9 +101,15 @@
        * https://github.com/mdp/rturk - ruby wrapper for MTurk
        * https://github.com/twitter/clockworkraven - webapp for MTurk interface, created by Twitter
        * http://aws.amazon.com/code/Amazon-Mechanical-Turk
-   * IFTTT
-       * https://ifttt.com/channels
-       * https://github.com/cido/ifttt-channel-extensions - create custom IFTTT channels
+   * [Uber](https://developer.uber.com/)
+   * [Snapchat](http://gibsonsec.org/snapchat/fulldisclosure/)
+	   * [Unofficial Python API](https://github.com/niothiel/snapchat-python)
+   * [Yo](http://dev.justyo.co/)
+   * [NYTimes](http://developer.nytimes.com/docs)
+   * [Twilio](https://www.twilio.com/docs/api) lets you work with phones
+   * Tinder
+	   * [Node API](https://www.npmjs.org/package/tinderbot)
+	   * [Python API](https://github.com/Coriou/py-tinder)
    * OkCupid
        * https://github.com/trek/lonely_coder - ruby scraper interface
        * https://github.com/shawn-simon/OkCupid - nodejs scraper / automated message sender interface
