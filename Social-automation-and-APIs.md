@@ -16,6 +16,7 @@
        * [On Kawara tribute](https://twitter.com/On_Kawara)
        * [Darius Kazemi](https://twitter.com/dariusbots)
        * [Horse_ebooks](http://www.newyorker.com/magazine/2014/02/10/man-and-machine-2)
+       * [breakup predictor](http://motherboard.vice.com/read/what-our-breakups-look-like-on-twitter)
    * Facebook
        * [Face To Facebook](http://www.face-to-facebook.net/)
        * [Ssocial Roulette](http://socialroulette.net)
