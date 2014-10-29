@@ -65,6 +65,9 @@
        * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/)
        * [Learning to Love You More](http://www.learningtoloveyoumore.com/)
        * [Almost human: the surreal cyborg future of telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/)
+       * [The Laborers Who Keep Dick Pics and Beheadings Out of Your Facebook Feed](http://www.wired.com/2014/10/content-moderation/)
+       * [How One Boy with Autism Became BFF with Apple's Siri](http://www.nytimes.com/2014/10/19/fashion/how-apples-siri-became-one-autistic-boys-bff.html)
+       * [Robot Eyes for Bitchy Resting Face](https://medium.com/message/robot-eyes-for-bitchy-resting-face-6de6b8ad786e)
      
 ## Tools
 
