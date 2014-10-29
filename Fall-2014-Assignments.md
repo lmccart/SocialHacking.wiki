@@ -7,7 +7,8 @@ __Please add a link to your assignment below.__
 * Eunjin Kim
 * Fletcher Bach
 	* [Public Space Interpersonalized](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
-* Haylee Jung https://vimeo.com/110382055
+* Haylee Jung  
+	* [Talk to strangers at Omegle](https://vimeo.com/110382055)
 * Jaewoong Hwang 
 	* [I WILL (only) SAY YES WHATEVER YOU SAY](https://vimeo.com/110393676)
 * Jannae Jacks
