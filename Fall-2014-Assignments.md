@@ -5,15 +5,18 @@ __Please add a link to your assignment below.__
 * Clara Vargas 
 * Eojin Chae
 * Eunjin Kim
-* [Fletcher Bach](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
+* Fletcher Bach
+	* [Public Space Interpersonalized](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
 * Haylee Jung
 * Jaewoong Hwang 
-* [Jannae Jacks](https://github.com/jannae/connectanyone)
+* Jannae Jacks
+	* [Connect Anyone](https://github.com/jannae/connectanyone)
 * Karen Peng 
 * Julia Irwin
 * Margaret Godwin
 * Rodrigo Derteano 
 * Sheri Manson
 * Tan Ma
-* WoonYung Choi 
-* [Tom Arthur](http://itp.howtomworks.com/text-with-dog/)
+* WoonYung Choi
+* Tom Arthur 
+	* [Text with dog](http://itp.howtomworks.com/text-with-dog/)
