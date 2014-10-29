@@ -1,93 +1,105 @@
-* Creatively (mis)usings APIs and automation
-    * Custom API
-        * [Dronestream](http://dronestre.am/)
-        * [Dronestagram](http://dronestagram.tumblr.com/)
-        * [Botanicalls](http://www.botanicalls.com/kits/)
-		* [Tracking Transience](http://trackingtransience.net/) ([NYT Article](http://www.nytimes.com/2011/10/30/opinion/sunday/giving-the-fbi-what-it-wants.html?pagewanted=all&_r=1&))
-    * Twitter
-        * [Everyword](https://twitter.com/everyword)
-        * [On Kawara tribute](https://twitter.com/On_Kawara)
-        * [keytweeter](https://twitter.com/keytweeter)
-    * Facebook
-        * [Face To Facebook](http://www.face-to-facebook.net/)
-        * [Ssocial Roulette](http://socialroulette.net)
-        * [Web 2.0 Suicide Machine](http://en.wikipedia.org/wiki/Web_2.0_Suicide_Machine)
-        * [I Like What I See](https://github.com/sklise/i-like-what-i-see)
-        * [The Whatever Button](http://archive.j-mediaarts.jp/en/festival/2012/entertainment/works/16e_Whatever_Button/)
-        * [Pete Warden sued by FB](http://petewarden.com/2010/04/05/how-i-got-sued-by-facebook/)
-    * Automating People 
-	    * Mechanical Turk
-	        * [Social Turkers](http://socialturkers.com/)
-	        * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
-	        * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
-		* Task Rabbit
-			* [NYC](https://www.taskrabbit.com/new-york-city)
-			* [Human alarm clock](https://www.taskrabbit.com/new-york-new-york-city/t/human-alarm-clock-for-2-weeks)
-			* [Example Task Rabbit](https://www.taskrabbit.com/profile/jesserafe)
-		* [Gigwalk](http://gigwalk.com/)
-		* [AirBnb](www.airbnb.com)
-		* [Craigslist](craigslist.org)
-    * Foursquare
-        * [Hell is other people](http://hell.j38.net/)
-        * http://avoidhumans.com
-        * [Girls around me](http://girlsaround.me/)
-        * [Please rob me](http://pleaserobme.com/)
-    * Dating
-        * https://github.com/shawn-simon/OkCupid
-        * [A More Perfect Union](http://music.columbia.edu/~luke/projects/index.shtml?id=perfect)
-    * SMS
-        * [Breakup Text](https://itunes.apple.com/us/app/breakuptext/id674333306?ls=1&mt=8)
-        * [Makeup Text](https://itunes.apple.com/us/app/makeuptext/id681601569?ls=1&mt=8)
-        * [A More Perfect Union](http://music.columbia.edu/~luke/perfect/index.shtml), Luke DuBois
-    * Death
-        * [Fatalatour](http://fatalatour.com)
-    * Amazon
-        * [Other People Also Bought](http://otherpeoplealsobought.com/)
-    * Google
-        * [Search by image](http://vimeo.com/34949864)
-        * [Google Translate](http://www.penacosta.com/163814/1231921/gallery/gaagoo-translate-singer)
-        * [GWEI](http://www.gwei.org/index.php)
-    * Other automation
-        * http://rhizome.org/editorial/2013/apr/9/queer-history-computing-part-three/
-        * [Self Portrait Bot](http://stfj.net/index2.php?project=art/2008/Self-Portrait%20Bot)
-        * [DanmatsuMouse](http://exonemo.com/DanmatsuMouse/indexE.html)
-        * [DesktopBAM](http://www.youtube.com/watch?v=p9gTcP5aIkA)
-        * [How to become internet famous for $68](https://medium.com/@kevin_ashton/how-to-become-internet-famous-for-68-828ed0b249cf)
-    * Other rules and protocols
-        * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/)
-        * [Learning to Love You More](http://www.learningtoloveyoumore.com/)
-        * [Almost human: the surreal cyborg future of telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/)
-* Tools
-    * General
-        * [www.programmableweb.com](http://www.programmableweb.com/) - giant list of APIs and resources 
-        * [www.kimonolabs.com](http://www.kimonolabs.com/) - easy tool for turning any website into an API
-        * [temboo.com](http://temboo.com) - simple APIs for many services in many languages
-    * Google scripting
-        * http://www.google.com/script/start/
-        * [InboxUnread source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/InboxUnread)
-    * OAuth 1.0
-        * https://github.com/bakercp/ofxOAuth - an OF OAuth 1.0 system (via liboauth) with pin-less verification via a mini callback server Examples for Twitter, Tumblr, Vimeo, Fitbit, etc.
-    * Twitter - https://dev.twitter.com
-        * https://github.com/drewvergara/ofxTwitter - implementation of Twitter API with OF
-        * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter)
-        * [Processing examples with Twitter4J](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/ProcessingTwitterExamples)
-    * Facebook - https://developers.facebook.com/
-        * https://github.com/igiso/ofxFacebook - implementation of FB SDK 3.0 with OF
+## Intro
+
+* [The Wire - Frank Sabotka's Concerned With The Future](https://www.youtube.com/watch?v=tx3VpW8x5-w)
+* [Computers and Automation Scare of the 1950s](https://www.youtube.com/watch?v=gd5CoMeip9o)
+* [Automation Scare in a Bakery](https://www.youtube.com/watch?v=8odWZgFBqxQ)
+	
+## Creatively (mis)usings APIs and automation
+
+   * Custom API
+       * [Dronestream](http://dronestre.am/)
+       * [Dronestagram](http://dronestagram.tumblr.com/)
+       * [Botanicalls](http://www.botanicalls.com/kits/)
+	* [Tracking Transience](http://trackingtransience.net/) ([NYT Article](http://www.nytimes.com/2011/10/30/opinion/sunday/giving-the-fbi-what-it-wants.html?pagewanted=all&_r=1&))
+   * Twitter
+       * [Everyword](https://twitter.com/everyword)
+       * [On Kawara tribute](https://twitter.com/On_Kawara)
+       * [Darius Kazemi](https://twitter.com/dariusbots)
+       * [Horse_ebooks](http://www.newyorker.com/magazine/2014/02/10/man-and-machine-2)
+   * Facebook
+       * [Face To Facebook](http://www.face-to-facebook.net/)
+       * [Ssocial Roulette](http://socialroulette.net)
+       * [Web 2.0 Suicide Machine](http://en.wikipedia.org/wiki/Web_2.0_Suicide_Machine)
+       * [I Like What I See](https://github.com/sklise/i-like-what-i-see)
+       * [The Whatever Button](http://archive.j-mediaarts.jp/en/festival/2012/entertainment/works/16e_Whatever_Button/)
+       * [Pete Warden sued by FB](http://petewarden.com/2010/04/05/how-i-got-sued-by-facebook/)
+   * Automating People 
     * Mechanical Turk
-        * [Kitchen Table Coders workshop resouces](http://kitchentablecoders.com/class/2013/08/10/mturk-workshop/)
-        * https://github.com/jefftimesten/mturk - nodejs wrapper for MTurk
-        * https://github.com/mdp/rturk - ruby wrapper for MTurk
-        * https://github.com/twitter/clockworkraven - webapp for MTurk interface, created by Twitter
-        * http://aws.amazon.com/code/Amazon-Mechanical-Turk
-    * IFTTT
-        * https://ifttt.com/channels
-        * https://github.com/cido/ifttt-channel-extensions - create custom IFTTT channels
-    * OkCupid
-        * https://github.com/trek/lonely_coder - ruby scraper interface
-        * https://github.com/shawn-simon/OkCupid - nodejs scraper / automated message sender interface
-    * Computer interaction
-        * [RobotDemo source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/RobotDemo) - using the java robot to type and move the mouse
-        * [EmojiPaster source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/EmojiPaster) - using the java robot to paste text
-		* [phantom.js](http://phantomjs.org/)
-* [Mechanical Turk](http://mturk.com/) Farm and discussion
-	* 20 minutes to make as much money as possible
+        * [Social Turkers](http://socialturkers.com/)
+        * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
+        * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
+	* Task Rabbit
+		* [NYC](https://www.taskrabbit.com/new-york-city)
+		* [Human alarm clock](https://www.taskrabbit.com/new-york-new-york-city/t/human-alarm-clock-for-2-weeks)
+		* [Example Task Rabbit](https://www.taskrabbit.com/profile/jesserafe)
+	* [Gigwalk](http://gigwalk.com/)
+	* [AirBnb](www.airbnb.com)
+	* [Craigslist](craigslist.org)
+   * Foursquare
+       * [Hell is other people](http://hell.j38.net/)
+       * http://avoidhumans.com
+       * [Girls around me](http://girlsaround.me/)
+       * [Please rob me](http://pleaserobme.com/)
+   * Dating
+       * https://github.com/shawn-simon/OkCupid
+       * [A More Perfect Union](http://music.columbia.edu/~luke/projects/index.shtml?id=perfect)
+   * SMS
+       * [Breakup Text](https://itunes.apple.com/us/app/breakuptext/id674333306?ls=1&mt=8)
+       * [Makeup Text](https://itunes.apple.com/us/app/makeuptext/id681601569?ls=1&mt=8)
+       * [A More Perfect Union](http://music.columbia.edu/~luke/perfect/index.shtml), Luke DuBois
+   * Death
+       * [Fatalatour](http://fatalatour.com)
+   * Amazon
+       * [Other People Also Bought](http://otherpeoplealsobought.com/)
+   * Google
+       * [Search by image](http://vimeo.com/34949864)
+       * [Google Translate](http://www.penacosta.com/163814/1231921/gallery/gaagoo-translate-singer)
+       * [GWEI](http://www.gwei.org/index.php)
+   * Other automation
+       * http://rhizome.org/editorial/2013/apr/9/queer-history-computing-part-three/
+       * [Self Portrait Bot](http://stfj.net/index2.php?project=art/2008/Self-Portrait%20Bot)
+       * [DanmatsuMouse](http://exonemo.com/DanmatsuMouse/indexE.html)
+       * [DesktopBAM](http://www.youtube.com/watch?v=p9gTcP5aIkA)
+       * [How to become internet famous for $68](https://medium.com/@kevin_ashton/how-to-become-internet-famous-for-68-828ed0b249cf)
+   * Other rules and protocols
+       * [The Essential Guide to Performing Michael Mandiberg](http://www.mandiberg.com/the-essential-guide-to-performing-michael-mandiberg/)
+       * [Learning to Love You More](http://www.learningtoloveyoumore.com/)
+       * [Almost human: the surreal cyborg future of telemarketing](http://www.theatlantic.com/technology/archive/2013/12/almost-human-the-surreal-cyborg-future-of-telemarketing/282537/)
+     
+## Tools
+
+   * General
+       * [www.programmableweb.com](http://www.programmableweb.com/) - giant list of APIs and resources 
+       * [www.kimonolabs.com](http://www.kimonolabs.com/) - easy tool for turning any website into an API
+       * [temboo.com](http://temboo.com) - simple APIs for many services in many languages
+   * Google scripting
+       * http://www.google.com/script/start/
+       * [InboxUnread source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/InboxUnread)
+   * OAuth 1.0
+       * https://github.com/bakercp/ofxOAuth - an OF OAuth 1.0 system (via liboauth) with pin-less verification via a mini callback server Examples for Twitter, Tumblr, Vimeo, Fitbit, etc.
+   * Twitter - https://dev.twitter.com
+       * https://github.com/drewvergara/ofxTwitter - implementation of Twitter API with OF
+       * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter)
+       * [Processing examples with Twitter4J](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/ProcessingTwitterExamples)
+   * Facebook - https://developers.facebook.com/
+       * https://github.com/igiso/ofxFacebook - implementation of FB SDK 3.0 with OF
+   * Mechanical Turk
+       * [Kitchen Table Coders workshop resouces](http://kitchentablecoders.com/class/2013/08/10/mturk-workshop/)
+       * https://github.com/jefftimesten/mturk - nodejs wrapper for MTurk
+       * https://github.com/mdp/rturk - ruby wrapper for MTurk
+       * https://github.com/twitter/clockworkraven - webapp for MTurk interface, created by Twitter
+       * http://aws.amazon.com/code/Amazon-Mechanical-Turk
+   * IFTTT
+       * https://ifttt.com/channels
+       * https://github.com/cido/ifttt-channel-extensions - create custom IFTTT channels
+   * OkCupid
+       * https://github.com/trek/lonely_coder - ruby scraper interface
+       * https://github.com/shawn-simon/OkCupid - nodejs scraper / automated message sender interface
+   * Computer interaction
+       * [RobotDemo source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/RobotDemo) - using the java robot to type and move the mouse
+       * [EmojiPaster source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/EmojiPaster) - using the java robot to paste text
+	* [phantom.js](http://phantomjs.org/)
+
+## MTurk Farm and discussion
+
+You have 20 minutes to make as much money as possible
