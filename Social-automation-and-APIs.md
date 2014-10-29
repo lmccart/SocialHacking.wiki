@@ -29,10 +29,8 @@
         * [Social Turkers](http://socialturkers.com/)
         * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
         * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
-	* Task Rabbit
-		* [NYC](https://www.taskrabbit.com/new-york-city)
-		* [Human alarm clock](https://www.taskrabbit.com/new-york-new-york-city/t/human-alarm-clock-for-2-weeks)
-		* [Example Task Rabbit](https://www.taskrabbit.com/profile/jesserafe)
+	* [Task Rabbit](http://taskrabbit.com)
+		* [Task Rabbit example](http://blog.taskrabbit.com/2014/10/07/task-of-the-week-hand-write-thank-you-cards-i-just-had-a-baby/)
 	* [Gigwalk](http://gigwalk.com/)
 	* [AirBnb](www.airbnb.com)
 	* [Craigslist](craigslist.org)
