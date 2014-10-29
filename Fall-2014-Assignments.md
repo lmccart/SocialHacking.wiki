@@ -1,11 +1,12 @@
 __Please add a link to your assignment below.__
 
 * Aankit Patel
-* Allison Ye [Give](http://www.allisonye.com/itp/?p=484)
+* Allison Ye
+	* [Give](http://www.allisonye.com/itp/?p=484)
 * Clara Vargas 
 * Eojin Chae
 * Eunice (Eunjin Kim) 
-        * [Dance with me] (http://www.eunice-blog.macsny.com/?page_id=2)
+	* [Dance with me] (http://www.eunice-blog.macsny.com/?page_id=2)
 * Fletcher Bach
 	* [Public Space Interpersonalized](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
 * Haylee Jung  
@@ -20,7 +21,8 @@ __Please add a link to your assignment below.__
 	* [I will give anyone my DNA](http://make.kategodwin.com/post/101272183144/i-will-give-anyone-my-dna-i-posted-this)
 * Rodrigo Derteano 
         * I will chalk with everyone about anything (http://rderteano.tumblr.com/tagged/socialhacking) 
-* [Sheri Manson]Gillian Wearing Post Social Media(http://we.tl/VkZrsrDCih)
+* Sheri Manson
+	* [Gillian Wearing Post Social Media](http://we.tl/VkZrsrDCih)
 * Tan Ma
 * WoonYung Choi
 * Tom Arthur 
