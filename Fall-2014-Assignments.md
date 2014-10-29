@@ -8,7 +8,7 @@ __Please add a link to your assignment below.__
 * [Fletcher Bach](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
 * Haylee Jung
 * Jaewoong Hwang 
-* Jannae Jacks
+* [Jannae Jacks](https://github.com/jannae/connectanyone)
 * Karen Peng 
 * Julia Irwin
 * Margaret Godwin
