@@ -13,7 +13,8 @@ __Please add a link to your assignment below.__
 	* [Connect Anyone](https://github.com/jannae/connectanyone)
 * Karen Peng 
 * Julia Irwin
-* Margaret Godwin
+* Kate Godwin
+	* [I will give anyone my DNA](http://make.kategodwin.com/post/101272183144/i-will-give-anyone-my-dna-i-posted-this)
 * Rodrigo Derteano 
 * Sheri Manson
 * Tan Ma
