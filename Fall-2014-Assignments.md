@@ -1,7 +1,5 @@
 ##Assignment 1
 
-__Please add a link to your assignment below.__
-
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
 * Clara Vargas 
@@ -30,7 +28,6 @@ __Please add a link to your assignment below.__
 
 
 ## Assignment 2
-__Please add a link to your assignment below.__
 
 * Allison Ye
 * Clara Vargas 
