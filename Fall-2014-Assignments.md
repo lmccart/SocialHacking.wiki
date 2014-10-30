@@ -1,6 +1,6 @@
 ##Assignment 1
 
-Recreate [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) with some of your personal flavor. Add documentation of your recreation below.
+Create your own take on Steve Lambert's [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) (see his [instructions](http://visitsteve.com/made/how-to-talk-to-anyone/) if you need help getting started). Add documentation of your recreation below.
 
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
