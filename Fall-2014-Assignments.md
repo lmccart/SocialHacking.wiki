@@ -21,7 +21,7 @@ __Please add a link to your assignment below.__
 	* [I will give anyone my DNA](http://make.kategodwin.com/post/101272183144/i-will-give-anyone-my-dna-i-posted-this)
 * Rodrigo Derteano 
         * I will chalk with everyone about anything (http://rderteano.tumblr.com/tagged/socialhacking) 
-* Sheri Manson
+* S. Manson
 	* [Gillian Wearing Post Social Media](http://we.tl/VkZrsrDCih)
 * Tan Ma
 * WoonYung Choi
