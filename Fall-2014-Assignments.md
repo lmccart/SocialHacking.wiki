@@ -1,6 +1,5 @@
 __Please add a link to your assignment below.__
 
-* Aankit Patel
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
 * Clara Vargas 
@@ -16,7 +15,6 @@ __Please add a link to your assignment below.__
 * Jannae Jacks
 	* [Connect Anyone](https://github.com/jannae/connectanyone)
 * Karen Peng 
-* Julia Irwin
 * Kate Godwin
 	* [I will give anyone my DNA](http://make.kategodwin.com/post/101272183144/i-will-give-anyone-my-dna-i-posted-this)
 * Rodrigo Derteano 
