@@ -1,3 +1,5 @@
+##Assignment 1
+
 __Please add a link to your assignment below.__
 
 * Allison Ye
@@ -25,3 +27,23 @@ __Please add a link to your assignment below.__
 * WoonYung Choi
 * Tom Arthur 
 	* [Text with dog](http://itp.howtomworks.com/text-with-dog/)
+
+
+## Assignment 2
+__Please add a link to your assignment below.__
+
+* Allison Ye
+* Clara Vargas 
+* Eojin Chae
+* Eunice (Eunjin Kim) 
+* Fletcher Bach
+* Haylee Jung  
+* Jaewoong Hwang 
+* Jannae Jacks
+* Karen Peng 
+* Kate Godwin
+* Rodrigo Derteano 
+* S. Manson
+* Tan Ma
+* WoonYung Choi
+* Tom Arthur 
