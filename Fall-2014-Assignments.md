@@ -35,6 +35,8 @@ Two options:
 * Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one day on yourself.
 * Creatively misuse an existing API in order to reveal something about the service.
 
+
+
 * Allison Ye
 * Clara Vargas 
 * Eojin Chae
