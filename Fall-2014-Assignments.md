@@ -19,8 +19,8 @@ Create your own take on Steve Lambert's [I will talk with anyone](http://visitst
 * Karen Peng 
 * Kate Godwin
 	* [I will give anyone my DNA](http://make.kategodwin.com/post/101272183144/i-will-give-anyone-my-dna-i-posted-this)
-* Rodrigo Derteano 
-        * [I will chalk with everyone about anything](http://rderteano.tumblr.com/tagged/socialhacking) 
+* Rodrigo Derteano
+	* [I will chalk with everyone about anything](http://rderteano.tumblr.com/tagged/socialhacking) 
 * S. Manson
 	* [Gillian Wearing Post Social Media](http://www.createubiquitously.com/?p=208)
 * Tan Ma
