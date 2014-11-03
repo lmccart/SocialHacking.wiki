@@ -22,7 +22,7 @@ Create your own take on Steve Lambert's [I will talk with anyone](http://visitst
 * Rodrigo Derteano 
         * I will chalk with everyone about anything (http://rderteano.tumblr.com/tagged/socialhacking) 
 * S. Manson
-	* [Gillian Wearing Post Social Media](http://we.tl/VkZrsrDCih)
+	* [Gillian Wearing Post Social Media](http://www.createubiquitously.com/?p=208)
 * Tan Ma
 * WoonYung Choi
 * Tom Arthur 
