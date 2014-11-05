@@ -51,7 +51,7 @@
 * Eojin Chae
 * Eunice Kim 
 * Fletcher Bach
-* Haylee Jung  
+* Haylee Jung  * [Telephone game](http://hayleejung.com/telephone/)
 * Jaewoong Hwang
 	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar)
 * Jannae Jacks
