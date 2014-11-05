@@ -16,8 +16,6 @@
 	* [Dance with me](http://www.eunice-blog.macsny.com/?page_id=2)
 * Fletcher Bach
 	* [Public Space Interpersonalized](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
-        * [Culture Botz] (http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies)
-        * [Culture Botz Tumblr](culturebotz.tumblr.com)
 * Haylee Jung  
 	* [Talk to strangers at Omegle](https://vimeo.com/110382055)
 * Jaewoong Hwang 
@@ -51,6 +49,8 @@
 * Eojin Chae
 * Eunice Kim 
 * Fletcher Bach
+      * [Culture Botz] (http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies)
+      * [Culture Botz Tumblr](culturebotz.tumblr.com)
 * Haylee Jung  
 	* [Telephone game](http://hayleejung.com/telephone)
 * Jaewoong Hwang
