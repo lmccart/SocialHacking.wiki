@@ -7,7 +7,9 @@
 * Assistive technology
 	* [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
 	* [Accessible Icon](http://www.accessibleicon.org/) by Sara Hendren
-	* [Unguarded Gestures](http://ablersite.org/2013/03/19/jennifer-crupis-unguarded-gestures/)
+	* [Unguarded Gestures](http://ablersite.org/2013/03/19/jennifer-crupis-unguarded-gestures/), [Merkel](http://www.buzzfeed.com/minjaeormes/angela-merkels-secret-hand-gesture-ohu) is well known for some of these
+	* [Amy Cuddy TED Talk](http://www.ted.com/talks/amy_cuddy_your_body_language_shapes_who_you_are?language=en) and [power gestures](https://s3-eu-west-1.amazonaws.com/resources.mobento.com/thumb/696.jpg)
+	* [Normalizing tech via Vonnegut](http://en.wikipedia.org/wiki/Harrison_Bergeron)
 	* [Let's Chat](http://fathom.info/latest/8400) by Lee Cusack
 * Assistive technology and fashion 
 	* [Canes](http://ablersite.org/2013/05/11/cane-camera/)
@@ -18,11 +20,11 @@
 * Making an invisible layer on top of normal social space, you have to know the code or have the extension to see it.
 	* [ShiftSpace](http://www.youtube.com/watch?v=Sum_5GdvFG0)
 	* [Handkerchief Code](http://en.wikipedia.org/wiki/Handkerchief_code), [Handkerchief code key](http://www.readingrailmen.net/hanky%20colors.jpg)
+	* [Hobo codes](http://nowiknow.com/wp-content/uploads/1_hobo-code.jpg) and [Hobo QR codes](http://fffff.at/qr-stenciler-and-qr-hobo-codes/)
 	* [Situationist](http://www.designboom.com/technology/benrik-situationist-iphone-app/) and [Inneract](http://inneract.us/)
 * Making the world appear to you the way you want it to be
 	* [Artzilla](http://artzilla.org/)
 	* [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
-	* [Happy Tube](http://happytube.org/)
 	* [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
 	* [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
 	* [Wendy Jacob, Explorer's Club](http://wendyjacob.net/wp-content/gallery/tape/explorers-club_1.png)
@@ -37,6 +39,7 @@
 	* [us+](https://vimeo.com/81903116)  by Lauren McCarthy and Kyle McDonald
 	* [Conversacube](https://vimeo.com/15555987) by Lauren McCarthy
 * Providing a means of expression not normally possible (body/communication extension)
+	* [Emotional Cyborg](https://www.youtube.com/watch?v=GhvHxz1NePQ)
 	* [Krzysztof Wodiczko, Dis-armor](http://www.interrogative.org/projects/1999/dis-armor)
 	* [Krzysztof Wodiczko, Porte Parole](http://www.interrogative.org/projects/1993/porte-parole)
 	* [EyeWriter](http://eyewriter.org/)
@@ -51,6 +54,7 @@
 	* [Marc Owens, Avatar Machine](http://www.marcowens.co.uk/Avatar-Machine)
 	* [Julius von Bismarck, Top Shot Helmet](http://juliusvonbismarck.com/bank/index.php?/projects/topshot-helmet/)
 	* [Micha Cardenas, Becoming Dragon](http://transreal.org/category/becoming-dragon/)
+	* [Decelerator Helmet](https://vimeo.com/53464059)
 * Connecting people in a way they might not normally be connected
 	* [Brian House, Tanglr](http://brianhouse.net/works/tanglr/)
 	* [Jonas Lund, We See In Every Direction](http://jonaslund.biz/works/we-see-in-every-direction/)
