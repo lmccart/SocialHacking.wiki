@@ -1,10 +1,12 @@
 ##Assignment 1
 
-* Sign up for the [google group mailing list](https://groups.google.com/forum/#!forum/appropriating-interaction-technologies) (1 min)
-* Sign up [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome) (as a worker). (5 min)
-* Read [NYT: excuse me, may I have your seat?](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1) (10 min)
-* Read p11-16 from [the glitch moment(um)](https://docs.google.com/file/d/0B9tyIRZ76JCdSlZJTU40R3RNaGs/edit?usp=sharing) (15 min)
-* Recreate [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) with some of your personal flavor. Add documentation of your recreation below.
+1. Sign up for the [google group mailing list](https://groups.google.com/forum/#!forum/appropriating-interaction-technologies) (1 min)
+2. Sign up [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome) (as a worker). (5 min)
+3. Read [NYT: excuse me, may I have your seat?](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1) (10 min)
+4. Read p11-16 from [the glitch moment(um)](https://docs.google.com/file/d/0B9tyIRZ76JCdSlZJTU40R3RNaGs/edit?usp=sharing) (15 min)
+5. Recreate [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) with some of your personal flavor. Add documentation of your recreation below.
+
+### Work
 
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
@@ -36,18 +38,18 @@
 
 ## Assignment 2
 
-Two options:
-
-* Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
-* Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
-* Complete one of the following projects and add documentation of your work below:
+1. Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
+2. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+3. Complete one of the following projects and add documentation of your work below:
 	* Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one day on yourself.
 	* Creatively misuse an existing API in order to reveal something about the service.
+
+### Work
 
 * Allison Ye
 * Clara Vargas 
 * Eojin Chae
-* Eunice (Eunjin Kim) 
+* Eunice Kim 
 * Fletcher Bach
 * Haylee Jung  
 * Jaewoong Hwang 
@@ -60,5 +62,31 @@ Two options:
 * Tan Ma
 * WoonYung Choi
 	* [I will suggest places that no one likes](http://www.woonyungchoi.com/itpblog/?p=950)
+* Tom Arthur 
+* Danqing Wang
+
+## Assignment 3
+
+Create an extension for someone else (a specific person). Two options:
+
+1. Build a browser extension.
+2. Create a physical apparatus/accessory that extends their capabilities or experience in some way.
+
+### Work
+
+* Allison Ye
+* Clara Vargas 
+* Eojin Chae
+* Eunice Kim
+* Fletcher Bach
+* Haylee Jung  
+* Jaewoong Hwang 
+* Jannae Jacks
+* Karen Peng 
+* Kate Godwin
+* Rodrigo Derteano 
+* S. Manson
+* Tan Ma
+* WoonYung Choi
 * Tom Arthur 
 * Danqing Wang
