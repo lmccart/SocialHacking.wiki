@@ -34,7 +34,8 @@
 	* [Alternatives for Urination](http://zonezerozerostudio.com/urination) by Jae Rhim Lee
 * Augmenting conversation
 	* [Can we talk?](https://vimeo.com/27421540) by Zach Gage
-	* [us+](https://vimeo.com/81903116) 
+	* [us+](https://vimeo.com/81903116)  by Lauren McCarthy and Kyle McDonald
+	* [Conversacube](https://vimeo.com/15555987) by Lauren McCarthy
 * Providing a means of expression not normally possible (body/communication extension)
 	* [Krzysztof Wodiczko, Dis-armor](http://www.interrogative.org/projects/1999/dis-armor)
 	* [Krzysztof Wodiczko, Porte Parole](http://www.interrogative.org/projects/1993/porte-parole)
