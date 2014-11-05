@@ -58,6 +58,7 @@
 * Karen Peng 
 * Kate Godwin
 	* [free burger hotline](http://make.kategodwin.com/post/101855362304)
+	* [explanation](http://make.kategodwin.com/post/101861145699/i-saw-this-patent-diagram-from-a-sony-patent-a-few)
 * Rodrigo Derteano 
 * S. Manson
 	* [Drink Water!](http://www.createubiquitously.com/?p=216)
