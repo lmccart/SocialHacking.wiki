@@ -46,7 +46,7 @@
 
 ### Work
 
-* Allison Ye
+* Allison Ye [whistleblower](http://www.allisonye.com/itp/?p=501) 
 * Clara Vargas 
 * Eojin Chae
 * Eunice Kim 
