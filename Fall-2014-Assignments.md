@@ -63,7 +63,6 @@
 * S. Manson
 	* [Drink Water!](http://www.createubiquitously.com/?p=216)
 * Tan Ma
-
         * [Search Instagram users' profile picture](http://mamatantan.com/Week_2_Homework/nameSearch.html)
         * [Search Instagram tags](http://mamatantan.com/Week_2_Homework/instagramGetTagImage.html)
 * WoonYung Choi
