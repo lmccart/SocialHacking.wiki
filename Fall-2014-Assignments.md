@@ -67,6 +67,8 @@
 	* [I will suggest places that no one likes](http://www.woonyungchoi.com/itpblog/?p=950)
 * Tom Arthur 
 * Danqing Wang
+* Shu Zhang
+        * [We CAN talk to ourselves. We DONT need human.](http://www.newacetree.com/?p=233)
 
 ## Assignment 3
 
