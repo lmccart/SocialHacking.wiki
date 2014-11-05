@@ -63,9 +63,7 @@
 * Rodrigo Derteano 
 * S. Manson
 	* [Drink Water!](http://www.createubiquitously.com/?p=216)
-* Tan Ma
-	* [Search Instagram users' profile picture](http://mamatantan.com/Week_2_Homework/nameSearch.html)
-	* [Search Instagram tags](http://mamatantan.com/Week_2_Homework/instagramGetTagImage.html)       
+* Tan Ma     
 * WoonYung Choi
 	* [I will suggest places that no one likes](http://www.woonyungchoi.com/itpblog/?p=950)
 * Tom Arthur 
