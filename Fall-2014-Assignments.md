@@ -67,10 +67,10 @@
 
 ## Assignment 3
 
-Create an extension for someone else (a specific person). Two options:
-
-1. Build a browser extension.
-2. Create a physical apparatus/accessory that extends their capabilities or experience in some way.
+1. Read [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
+2. Create an extension for someone else (a specific person). Two options:
+	* Build a browser extension.
+	* Create a physical apparatus/accessory that extends their capabilities or experience in some way.
 
 ### Work
 

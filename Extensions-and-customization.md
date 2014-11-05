@@ -4,6 +4,17 @@
 * Joanne McNeil [the dream must be continuous](http://www.joannemcneil.com/the-dream-must-be-continuous/)
 
 ## Examples
+* Assistive technology
+	* [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
+	* [Accessible Icon](http://www.accessibleicon.org/) by Sarah Hendren
+	* [Unguarded Gestures](http://ablersite.org/2013/03/19/jennifer-crupis-unguarded-gestures/)
+	* [Let's Chat](http://fathom.info/latest/8400) by Lee Cusack
+* Assistive technology and fashion 
+	* [Canes](http://ablersite.org/2013/05/11/cane-camera/)
+	* [Glasses](http://ablersite.org/2010/05/01/adaptation-part-ii-hearing-aid-jewelry-chairs-that-give-hugs-and-the-art-of-changing-the-question/) 
+	* Gold/platinum/diamond/etc. teeth
+	* Makeup
+	* High heeled shoes
 * Making an invisible layer on top of normal social space, you have to know the code or have the extension to see it.
 	* [ShiftSpace](http://www.youtube.com/watch?v=Sum_5GdvFG0)
 	* [Handkerchief Code](http://en.wikipedia.org/wiki/Handkerchief_code), [Handkerchief code key](http://www.readingrailmen.net/hanky%20colors.jpg)
@@ -15,11 +26,15 @@
 	* [Ben Grosser, Facebook Demetricator](http://bengrosser.com/projects/facebook-demetricator/)
 	* [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
 	* [Wendy Jacob, Explorer's Club](http://wendyjacob.net/wp-content/gallery/tape/explorers-club_1.png)
-	* http://www.accessibleicon.org/
 	* [MAICgregator](http://maicgregator.org/statement)
 * Helping you to fit in
 	* [Peiying Lin, Guiltless Excuses](http://peiyinglin.net/ongoing/guiltless-excuses/)
-	* [Kelly Dobson, Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI)
+	* [Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI) by Kelly Dobson
+	* [Nomadic Mosque](http://www.azraaksamija.net/nomadic-mosque/)
+	* [Alternatives for Urination](http://zonezerozerostudio.com/urination) by Jae Rhim Lee
+* Augmenting conversation
+	* [Can we talk?](https://vimeo.com/27421540) by Zach Gage
+	* [us+](https://vimeo.com/81903116) 
 * Providing a means of expression not normally possible (body/communication extension)
 	* [Krzysztof Wodiczko, Dis-armor](http://www.interrogative.org/projects/1999/dis-armor)
 	* [Krzysztof Wodiczko, Porte Parole](http://www.interrogative.org/projects/1993/porte-parole)
