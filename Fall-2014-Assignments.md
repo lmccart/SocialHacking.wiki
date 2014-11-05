@@ -1,13 +1,17 @@
 ##Assignment 1
 
-Create your own take on Steve Lambert's [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) (see his [instructions](http://visitsteve.com/made/how-to-talk-to-anyone/) if you need help getting started). Add documentation of your recreation below.
+* Sign up for the [google group mailing list](https://groups.google.com/forum/#!forum/appropriating-interaction-technologies) (1 min)
+* Sign up [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome) (as a worker). (5 min)
+* Read [NYT: excuse me, may I have your seat?](http://select.nytimes.com/gst/abstract.html?res=F20F15FE3A540C778DDDA00894DC404482&pagewanted=1) (10 min)
+* Read p11-16 from [the glitch moment(um)](https://docs.google.com/file/d/0B9tyIRZ76JCdSlZJTU40R3RNaGs/edit?usp=sharing) (15 min)
+* Recreate [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) with some of your personal flavor. Add documentation of your recreation below.
 
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
 * Clara Vargas 
 * Eojin Chae
 * Eunice Kim
-	* [Dance with me] (http://www.eunice-blog.macsny.com/?page_id=2)
+	* [Dance with me](http://www.eunice-blog.macsny.com/?page_id=2)
 * Fletcher Bach
 	* [Public Space Interpersonalized](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
 * Haylee Jung  
@@ -28,15 +32,15 @@ Create your own take on Steve Lambert's [I will talk with anyone](http://visitst
 * Tom Arthur 
 	* [Text with dog](http://itp.howtomworks.com/text-with-dog/)
 
-
 ## Assignment 2
 
 Two options:
 
-1. Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one day on yourself.
-2. Creatively misuse an existing API in order to reveal something about the service.
-
-
+* Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
+* Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+* Complete one of the following projects and add documentation of your work below:
+	* Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one day on yourself.
+	* Creatively misuse an existing API in order to reveal something about the service.
 
 * Allison Ye
 * Clara Vargas 
