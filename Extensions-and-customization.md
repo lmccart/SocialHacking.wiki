@@ -6,7 +6,7 @@
 ## Examples
 * Assistive technology
 	* [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
-	* [Accessible Icon](http://www.accessibleicon.org/) by Sarah Hendren
+	* [Accessible Icon](http://www.accessibleicon.org/) by Sara Hendren
 	* [Unguarded Gestures](http://ablersite.org/2013/03/19/jennifer-crupis-unguarded-gestures/)
 	* [Let's Chat](http://fathom.info/latest/8400) by Lee Cusack
 * Assistive technology and fashion 
