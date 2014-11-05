@@ -1,7 +1,7 @@
-* Discussion: extension and customization
-  * Extensions change your experience transparently, instead of drawing our attention to the object itself. While an API is something that exposes specific ways of interacting with a system, shielding the system from direct manipulation, an extension is generally something that is integrated directly with a system.
-  * Remember the Goffman reading. How do these things fit together?
-  * Joanne McNeil [the dream must be continuous](http://www.joannemcneil.com/the-dream-must-be-continuous/)
+* [Discussion](extension and customization)
+	* Extensions change your experience transparently, instead of drawing our attention to the object itself. While an API is something that exposes specific ways of interacting with a system, shielding the system from direct manipulation, an extension is generally something that is integrated directly with a system.
+	* Remember the Goffman reading. How do these things fit together?
+	* Joanne McNeil [the dream must be continuous](http://www.joannemcneil.com/the-dream-must-be-continuous/)
 
 * Examples
 	* Making an invisible layer on top of normal social space, you have to know the code or have the extension to see it.
@@ -46,12 +46,12 @@
 	* instruction pieces
 
 * Chrome browser extension resources
-	* http://developer.chrome.com/extensions/getstarted.html
-	* chrome extension overview: http://developer.chrome.com/extensions/overview.html
-	* debugging tutorial: http://developer.chrome.com/extensions/tut_debugging.html
-	* more extension samples: http://developer.chrome.com/extensions/samples.html
-	* chrome APIs to interact with browser: http://developer.chrome.com/extensions/api_index.html
-	* other APIs: http://developer.chrome.com/extensions/api_other.html
-	* chrome extension developers’ guide: http://developer.chrome.com/extensions/devguide.html
-	* [gmail API library](https://github.com/KartikTalwar/gmail.js)
-	* __publishing your extension:__ https://developers.google.com/chrome/web-store/docs/publish
+	* [Getting Started](http://developer.chrome.com/extensions/getstarted.html)
+	* [Chrome extension overview](http://developer.chrome.com/extensions/overview.html)
+	* [Debugging tutorial](http://developer.chrome.com/extensions/tut_debugging.html)
+	* [More extension samples](http://developer.chrome.com/extensions/samples.html)
+	* [Chrome APIs to interact with browser](http://developer.chrome.com/extensions/api_index.html)
+	* [Other APIs](http://developer.chrome.com/extensions/api_other.html)
+	* [Chrome extension developers’ guide](http://developer.chrome.com/extensions/devguide.html)
+	* [Gmail API library](https://github.com/KartikTalwar/gmail.js)
+	* [Publishing your extension](https://developers.google.com/chrome/web-store/docs/publish)
