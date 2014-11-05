@@ -52,7 +52,8 @@
 * Eunice Kim 
 * Fletcher Bach
 * Haylee Jung  
-* Jaewoong Hwang 
+* Jaewoong Hwang
+	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar)
 * Jannae Jacks
 * Karen Peng 
 * Kate Godwin
