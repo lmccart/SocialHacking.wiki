@@ -70,7 +70,7 @@
 * Tom Arthur 
 * Danqing Wang
 * Shu Zhang
-        * [We CAN talk to ourselves. We DONT need human.](http://www.newacetree.com/?p=233)
+	* [We CAN talk to ourselves. We DONT need human.](http://www.newacetree.com/?p=233)
 
 ## Assignment 3
 
