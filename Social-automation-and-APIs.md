@@ -49,6 +49,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
    * Dating
        * https://github.com/shawn-simon/OkCupid
        * [A More Perfect Union](http://music.columbia.edu/~luke/projects/index.shtml?id=perfect)
+       * [Romantimatic](http://romantimatic.com/) and [BroApp](http://jezebel.com/i-tried-broapp-and-it-did-not-turn-me-into-an-awesome-b-1536966006) for automating romantic interaction
    * SMS
        * [Breakup Text](https://itunes.apple.com/us/app/breakuptext/id674333306?ls=1&mt=8)
        * [Makeup Text](https://itunes.apple.com/us/app/makeuptext/id681601569?ls=1&mt=8)
