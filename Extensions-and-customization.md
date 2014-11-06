@@ -29,6 +29,7 @@
 	* [Addie Wagenknecht, Girls vs Git](https://github.com/wheresaddie/girlsvsgit)
 	* [Wendy Jacob, Explorer's Club](http://wendyjacob.net/wp-content/gallery/tape/explorers-club_1.png)
 	* [MAICgregator](http://maicgregator.org/statement)
+        * [gizoogle](http://www.gizoogle.net/)
 * Helping you to fit in
 	* [Peiying Lin, Guiltless Excuses](http://peiyinglin.net/ongoing/guiltless-excuses/)
 	* [Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI) by Kelly Dobson
