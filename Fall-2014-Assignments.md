@@ -70,7 +70,7 @@
 	* [I will suggest places that no one likes](http://www.woonyungchoi.com/itpblog/?p=950)
 * Tom Arthur 
 	* [Leave the Light On](https://calm-forest-2213.herokuapp.com)
-	* [Explanation](http://itp.howtomworks.com/tag/socialhacking/)
+	* [Explanation](http://itp.howtomworks.com/leave-the-light-on/)
 * Danqing Wang
 * Shu Zhang
 	* [We CAN talk to ourselves. We DONT need human.](http://www.newacetree.com/?p=233)
