@@ -9,6 +9,10 @@
 	* [Ghost Writer](https://www.youtube.com/watch?feature=player_embedded&v=bLlj_GeKniA)
 	* [Hacking in 1903](http://www.newscientist.com/article/mg21228440.700-dotdashdiss-the-gentleman-hackers-1903-lulz.html#.UmGEjpTk-Ik)
 	* [Perception of privacy](http://www.f-secure.com/weblog/archives/Special_Eurobarometer_359_Page21.png)
+
+
+* __Class links__
+
 * Early Work
 	* [Seedbed](http://en.wikipedia.org/wiki/Seedbed_(performance_piece))
 	* [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
@@ -42,8 +46,6 @@
 	* [Immersion](https://immersion.media.mit.edu/)
 	* [ghostery](https://www.ghostery.com/en/)
 
-* __Class links__
-
 * Readings
   * [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these) - A tour through some of the art inspired by America’s obsession with enemies-within.
   * [Art, Activism, and CCTV, Joanne McNeil](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
@@ -57,3 +59,4 @@
   * Bruce Schneier [privacy salience and social networking sites](https://www.schneier.com/crypto-gram-0908.html#2) and [privacy and control](https://www.schneier.com/crypto-gram-1004.html#1)
   * [The flawed psychology of government mass surveillance](http://www.theguardian.com/science/head-quarters/2013/aug/26/nsa-gchq-psychology-government-mass-surveillance)
   * [You don’t want your privacy: Disney and the meat space data race](http://gigaom.com/2014/01/18/you-dont-want-your-privacy-disney-and-the-meat-space-data-race/)
+  * [The Male Gazed](https://modelviewculture.com/pieces/the-male-gazed), Kate Losse
