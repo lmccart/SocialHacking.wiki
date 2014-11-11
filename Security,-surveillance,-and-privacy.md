@@ -1,10 +1,5 @@
 * What does it mean to be hacked? Can you hack yourself? 
 * Social engineering, phishing, cross-site scripting, trolling, authenticity.
-* Michael Auger guest lecture
-	* http://www.securitytube.net
-	* http://opensecuritytraining.info/
-	* https://hackeracademy.com/
-	* http://www.irongeek.com/
 * Intro
 	* [Ghost Writer](https://www.youtube.com/watch?feature=player_embedded&v=bLlj_GeKniA)
 	* [Hacking in 1903](http://www.newscientist.com/article/mg21228440.700-dotdashdiss-the-gentleman-hackers-1903-lulz.html#.UmGEjpTk-Ik)
@@ -41,6 +36,11 @@
 	*  [XSS Vulnerability example](http://itp.nyu.edu/sigs/program/?semesteryear=XSS%20FTW)
 	*  tcpdump `sudo tcpdump -l -e -I -i en0 'type mgt subtype probe-req'` and [airport](https://gist.github.com/kylemcdonald/9601190) for wireless monitoring
 	*  [Heartbleed](https://github.com/musalbas/heartbleed-masstest/blob/master/ssltest.py)
+* Places to learn more
+	* http://www.securitytube.net
+	* http://opensecuritytraining.info/
+	* https://hackeracademy.com/
+	* http://www.irongeek.com/
 * Research
 	* [Firesheep](https://en.wikipedia.org/wiki/Firesheep)
 	* [Immersion](https://immersion.media.mit.edu/)
