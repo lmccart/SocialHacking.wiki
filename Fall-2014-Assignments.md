@@ -100,3 +100,5 @@
 * WoonYung Choi
 * Tom Arthur 
 * Danqing Wang
+* Shu Zhang
+	* [What do you get from SNS? | 今天刷的微博在你心中留下了什么？](http://www.newacetree.com/?p=252)
