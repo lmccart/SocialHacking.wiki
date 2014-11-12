@@ -46,6 +46,7 @@
 * Allison Ye [whistleblower](http://www.allisonye.com/itp/?p=501) 
 * Clara Vargas 
 * Eunice Kim 
+      * [Random Visual Diary](http://www.eunice-blog.macsny.com/?page_id=2) 
 * Fletcher Bach
       * [Culture Botz] (http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies)
       * [Culture Botz Tumblr](culturebotz.tumblr.com)
