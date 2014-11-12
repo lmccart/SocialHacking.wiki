@@ -15,7 +15,16 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* [Seedbed](http://en.wikipedia.org/wiki/Seedbed_(performance_piece))
 	* [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
 	* Jill Magid
+		* [Evidence Locker](http://www.jillmagid.net/EvidenceLocker.php)
+		* [System Azure](http://www.jillmagid.net/SystemAzure.php)
+		* [Lincoln Ocean Victor Eddy](http://www.jillmagid.net/LOVE-web.php), [exhibition](http://www.lincoln-ocean-victor-eddy.net/Exhibition/) and [book](http://www.lincoln-ocean-victor-eddy.net/bookdemo/)
+		* [Lobby 7](http://www.jillmagid.net/Lobby7.php)
+		* [Surveillance Shoe | Legoland](http://www.jillmagid.net/SurveillanceShoe.php)
 	* Sophie Calle
+		* [Suite Venitienne](http://jacindarussellart.blogspot.com/2011/07/sophie-calles-suite-venitienne.html)
+		* [Address Book](http://www.newyorker.com/books/page-turner/sophie-calles-the-address-book-an-excerpt)
+		* [The Shadow](http://www.medienkunstnetz.de/works/the-shadow/)
+		* [The Hotel](http://www.tate.org.uk/art/artworks/calle-the-hotel-room-47-p78300)
 	* [Surveillance Camera Players](http://www.notbored.org/the-scp.html)
 * Recent Work
 	* [supervillainizer](http://www.anninaruest.com/a/supervillainizer/index.html)
