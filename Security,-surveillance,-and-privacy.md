@@ -12,7 +12,9 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 ## Work
 
 * Early Work
-	* [Seedbed](http://en.wikipedia.org/wiki/Seedbed_(performance_piece))
+	* Vito Acconci
+		* [Following Piece](http://www.metmuseum.org/collection/the-collection-online/search/283737)
+		* [Seedbed](http://en.wikipedia.org/wiki/Seedbed_(performance_piece))
 	* [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
 	* Jill Magid
 		* [Evidence Locker](http://www.jillmagid.net/EvidenceLocker.php)
@@ -33,10 +35,14 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* ["$", A Document](http://manbartlett.tumblr.com/post/11325368476/a-document)
 	* [two point four](http://www.recyclism.com/twopointfour.php)
 	* [Newstweek](http://newstweek.com/overview) and [video](https://vimeo.com/32149926) and [Critical Engineering Manifesto](http://criticalengineering.org/)
+	* [Men in Grey](http://meningrey.net/video/)
 	* [thegreathatsby](http://themissinghat.livejournal.com/286.html)
         * [Angus Fairhurst](http://blog.frieze.com/angus_fairhurst_obituary/)
-	* [Men in Grey](http://meningrey.net/video/)
 	* Ai Weiwei [surveillance camera blocker](http://www.designboom.com/art/ai-weiwei-surveillance-camera-blocker/) 
+	* [Surveillance Chess](http://chess.bitnik.org/about.html)
+	* [Stranger Visions](http://deweyhagborg.com/strangervisions/)
+	* [Drone Shadows](http://shorttermmemoryloss.com/portfolio/project/drone-shadows/)
+	* [Trevor Paglen](http://www.paglen.com/?l=work)
 * Surveillance culture
 	* [We Live In Public](http://en.wikipedia.org/wiki/We_Live_in_Public) and [trailer](http://www.youtube.com/watch?v=_XSTwfdFwIY)
 	* [Quantified spouse movement](http://www.huffingtonpost.com/2013/01/28/quantified-spouse-movement_n_2567459.html)
@@ -49,6 +55,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	*  tcpdump `sudo tcpdump -l -e -I -i en0 'type mgt subtype probe-req'` and [airport](https://gist.github.com/kylemcdonald/9601190) for wireless monitoring and [nshey](https://github.com/antiboredom/nsheyy_gui/releases) also `sudo npm install -g nshey`
 	*  [Heartbleed](https://github.com/musalbas/heartbleed-masstest/blob/master/ssltest.py)
 * Places to learn more
+	* [artsec bibliography](https://docs.google.com/document/d/1pIzAObj4aYdRBtgS0MTTW73suGmAUqUQk2_gYwyn2To/edit?usp=sharing) and the [artsec](http://groups.google.com/group/artsec/) mailing list
 	* http://www.securitytube.net
 	* http://opensecuritytraining.info/
 	* https://hackeracademy.com/
