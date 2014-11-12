@@ -99,6 +99,7 @@
 * Rodrigo Derteano
       * [Los 43] (http://rderteano.tumblr.com/post/102448198195/los-43-a-chrome-extension)
 * S. Manson
+	* [Cone of Silence](http://www.createubiquitously.com/?p=220)
 * Tan Ma
 * WoonYung Choi
 * Tom Arthur 
