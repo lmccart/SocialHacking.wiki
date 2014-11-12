@@ -43,6 +43,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* [Stranger Visions](http://deweyhagborg.com/strangervisions/)
 	* [Drone Shadows](http://shorttermmemoryloss.com/portfolio/project/drone-shadows/)
 	* [Trevor Paglen](http://www.paglen.com/?l=work)
+	* [Street Ghosts](http://www.paolocirio.net/work/street-ghosts/)
 * Surveillance culture
 	* [We Live In Public](http://en.wikipedia.org/wiki/We_Live_in_Public) and [trailer](http://www.youtube.com/watch?v=_XSTwfdFwIY)
 	* [Quantified spouse movement](http://www.huffingtonpost.com/2013/01/28/quantified-spouse-movement_n_2567459.html)
