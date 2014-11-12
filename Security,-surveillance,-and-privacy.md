@@ -1,12 +1,12 @@
-* What does it mean to be hacked? Can you hack yourself? 
-* Social engineering, phishing, cross-site scripting, trolling, authenticity.
-* Intro
-	* [Ghost Writer](https://www.youtube.com/watch?feature=player_embedded&v=bLlj_GeKniA)
-	* [Hacking in 1903](http://www.newscientist.com/article/mg21228440.700-dotdashdiss-the-gentleman-hackers-1903-lulz.html#.UmGEjpTk-Ik)
-	* [Perception of privacy](http://www.f-secure.com/weblog/archives/Special_Eurobarometer_359_Page21.png)
+What does it mean to be hacked? Can you hack yourself? Social engineering, phishing, cross-site scripting, trolling, authenticity.
+
+## Intro
+* [Ghost Writer](https://www.youtube.com/watch?feature=player_embedded&v=bLlj_GeKniA)
+* [Hacking in 1903](http://www.newscientist.com/article/mg21228440.700-dotdashdiss-the-gentleman-hackers-1903-lulz.html#.UmGEjpTk-Ik)
+* [Perception of privacy](http://www.f-secure.com/weblog/archives/Special_Eurobarometer_359_Page21.png)
 
 
-* __Class links__
+## __Class links__
 
 * Early Work
 	* [Seedbed](http://en.wikipedia.org/wiki/Seedbed_(performance_piece))
@@ -25,7 +25,7 @@
         * [Angus Fairhurst](http://blog.frieze.com/angus_fairhurst_obituary/)
 	* [Men in Grey](http://meningrey.net/video/)
 	* Ai Weiwei [surveillance camera blocker](http://www.designboom.com/art/ai-weiwei-surveillance-camera-blocker/) 
-* Culture
+* Surveillance culture
 	* [We Live In Public](http://en.wikipedia.org/wiki/We_Live_in_Public) and [trailer](http://www.youtube.com/watch?v=_XSTwfdFwIY)
 	* [Quantified spouse movement](http://www.huffingtonpost.com/2013/01/28/quantified-spouse-movement_n_2567459.html)
 	* [Cloze](https://www.cloze.com/)
@@ -46,17 +46,17 @@
 	* [Immersion](https://immersion.media.mit.edu/)
 	* [ghostery](https://www.ghostery.com/en/)
 
-* Readings
-  * [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these) - A tour through some of the art inspired by America’s obsession with enemies-within.
-  * [Art, Activism, and CCTV, Joanne McNeil](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
-  * [To Infect and Protect](http://www.youtube.com/watch?v=b0w36GAyZIA) - Jacob Appelbaum at 30c3, and [transcription](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html)
-  * [Social dark matter](http://www.ribbonfarm.com/2013/03/22/social-dark-matter-on-seeing-and-being-seen/)
-  * [Quantified self](http://www.huffingtonpost.com/2013/01/28/quantified-spouse-movement_n_2567459.html)
-  * [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
-  * [Living offline without being tracked](http://www.fastcompany.com/3019847/think-you-can-live-offline-without-being-tracked-heres-what-it-takes)
-  * [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) and http://www.youtube.com/watch?v=pbxaA6B8tfc
-  * Bruce Schneier [security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
-  * Bruce Schneier [privacy salience and social networking sites](https://www.schneier.com/crypto-gram-0908.html#2) and [privacy and control](https://www.schneier.com/crypto-gram-1004.html#1)
-  * [The flawed psychology of government mass surveillance](http://www.theguardian.com/science/head-quarters/2013/aug/26/nsa-gchq-psychology-government-mass-surveillance)
-  * [You don’t want your privacy: Disney and the meat space data race](http://gigaom.com/2014/01/18/you-dont-want-your-privacy-disney-and-the-meat-space-data-race/)
-  * [The Male Gazed](https://modelviewculture.com/pieces/the-male-gazed), Kate Losse
+## Readings
+* [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these) - A tour through some of the art inspired by America’s obsession with enemies-within.
+* [Art, Activism, and CCTV, Joanne McNeil](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
+* [To Infect and Protect](http://www.youtube.com/watch?v=b0w36GAyZIA) - Jacob Appelbaum at 30c3, and [transcription](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html)
+* [Social dark matter](http://www.ribbonfarm.com/2013/03/22/social-dark-matter-on-seeing-and-being-seen/)
+* [Quantified self](http://www.huffingtonpost.com/2013/01/28/quantified-spouse-movement_n_2567459.html)
+* [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
+* [Living offline without being tracked](http://www.fastcompany.com/3019847/think-you-can-live-offline-without-being-tracked-heres-what-it-takes)
+* [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) and http://www.youtube.com/watch?v=pbxaA6B8tfc
+* Bruce Schneier [security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
+* Bruce Schneier [privacy salience and social networking sites](https://www.schneier.com/crypto-gram-0908.html#2) and [privacy and control](https://www.schneier.com/crypto-gram-1004.html#1)
+* [The flawed psychology of government mass surveillance](http://www.theguardian.com/science/head-quarters/2013/aug/26/nsa-gchq-psychology-government-mass-surveillance)
+* [You don’t want your privacy: Disney and the meat space data race](http://gigaom.com/2014/01/18/you-dont-want-your-privacy-disney-and-the-meat-space-data-race/)
+* [The Male Gazed](https://modelviewculture.com/pieces/the-male-gazed), Kate Losse
