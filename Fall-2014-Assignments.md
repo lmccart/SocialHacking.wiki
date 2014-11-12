@@ -113,7 +113,7 @@
 
 ## Assignment 4
 
-Hack or surveil someone for the purpose of improving your relationship with them.
+Hack or surveil someone for the purpose of improving your relationship with them in some way.
 
 ### Work
 
