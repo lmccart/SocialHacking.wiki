@@ -71,6 +71,7 @@
 	* [Leave the Light On](https://calm-forest-2213.herokuapp.com)
 	* [Explanation](http://itp.howtomworks.com/leave-the-light-on/)
 * Danqing Wang
+        * [Using NYT API](http://wangdanqing.com/AIT/week2/)
 * Shu Zhang
 	* [We CAN talk to ourselves. We DONT need human.](http://www.newacetree.com/?p=233)
 
