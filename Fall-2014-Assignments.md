@@ -94,7 +94,8 @@
 * Jannae Jacks
 * Karen Peng 
 * Kate Godwin
-* Rodrigo Derteano 
+* Rodrigo Derteano
+      * [Los 43] (http://rderteano.tumblr.com/post/102448198195/los-43-a-chrome-extension)
 * S. Manson
 * Tan Ma
 * WoonYung Choi
