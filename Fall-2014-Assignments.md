@@ -97,6 +97,7 @@
       * [u_r_wat_u_click](https://github.com/karenpeng/u_r_wat_u_click) not working T_T
       * [dummy](https://github.com/karenpeng/dummy_chrome_extension)
 * Kate Godwin
+      * [Ads Against Student Debt](http://make.kategodwin.com/post/102468934964/ads-against-student-debt-there-are-lots-of)
 * Rodrigo Derteano
       * [Los 43] (http://rderteano.tumblr.com/post/102448198195/los-43-a-chrome-extension)
 * S. Manson
