@@ -93,6 +93,8 @@
 * Jaewoong Hwang 
 * Jannae Jacks
 * Karen Peng 
+      * [u_r_wat_u_click](https://github.com/karenpeng/u_r_wat_u_click) not working T_T
+      * [dummy](https://github.com/karenpeng/dummy_chrome_extension)
 * Kate Godwin
 * Rodrigo Derteano
       * [Los 43] (http://rderteano.tumblr.com/post/102448198195/los-43-a-chrome-extension)
