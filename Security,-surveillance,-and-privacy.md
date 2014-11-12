@@ -8,6 +8,9 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 
 ## __Class links__
 
+
+## Work
+
 * Early Work
 	* [Seedbed](http://en.wikipedia.org/wiki/Seedbed_(performance_piece))
 	* [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
