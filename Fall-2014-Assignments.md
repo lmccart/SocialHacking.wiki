@@ -67,7 +67,7 @@
 	* [Search Instagram users' profile picture](http://mamatantan.com/Week_2_Homework/nameSearch.html)
 	* [Search Instagram tags](http://mamatantan.com/Week_2_Homework/instagramGetTagImage.html)       
 * WoonYung Choi
-	* [I will suggest places that no one likes](http://www.woonyungchoi.com/itpblog/?p=950)
+	* [I will suggest places that no one likes](http://woonyungchoi.com/AIT/week2)
 * Tom Arthur 
 	* [Leave the Light On](https://calm-forest-2213.herokuapp.com)
 	* [Explanation](http://itp.howtomworks.com/leave-the-light-on/)
