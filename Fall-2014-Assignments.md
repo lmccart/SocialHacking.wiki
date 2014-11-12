@@ -101,8 +101,8 @@
       * [Los 43] (http://rderteano.tumblr.com/post/102448198195/los-43-a-chrome-extension)
 * S. Manson
 	* [Cone of Silence](http://www.createubiquitously.com/?p=220)
-* Tan Ma
-* WoonYung Choi
+* Tan Ma & WoonYung Choi
+	* [emoji rain](http://www.woonyungchoi.com/itpblog/?p=986)
 * Tom Arthur 
 	* [primeEVERYTHING](http://itp.howtomworks.com/primeeverything/)
 * Danqing Wang
