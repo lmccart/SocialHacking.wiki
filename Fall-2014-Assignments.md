@@ -106,3 +106,28 @@
 * Danqing Wang
 * Shu Zhang
 	* [What do you get from SNS? | 今天刷的微博在你心中留下了什么？](http://www.newacetree.com/?p=252)
+
+
+## Assignment 4
+
+Hack or surveil someone for the purpose of improving your relationship with them.
+
+### Work
+
+* Allison Ye
+* Clara Vargas 
+* Eojin Chae
+* Eunice Kim
+* Fletcher Bach
+* Haylee Jung  
+* Jaewoong Hwang 
+* Jannae Jacks
+* Karen Peng 
+* Kate Godwin
+* Rodrigo Derteano
+* S. Manson
+* Tan Ma
+* WoonYung Choi
+* Tom Arthur 
+* Danqing Wang
+* Shu Zhang
