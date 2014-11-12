@@ -56,7 +56,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	*  tcpdump `sudo tcpdump -l -e -I -i en0 'type mgt subtype probe-req'` and [airport](https://gist.github.com/kylemcdonald/9601190) for wireless monitoring and [nshey](https://github.com/antiboredom/nsheyy_gui/releases) also `sudo npm install -g nshey`
 	*  [Heartbleed](https://github.com/musalbas/heartbleed-masstest/blob/master/ssltest.py)
 * Places to learn more
-        * [Alex Radocea - security, privacy, surveillance presentation notes](https://docs.google.com/file/d/0B9tyIRZ76JCdbGt5NERxOVE2TXc/edit)
+	* Alex Radocea - [security, privacy, surveillance presentation notes](https://docs.google.com/file/d/0B9tyIRZ76JCdbGt5NERxOVE2TXc/edit)
 	* [artsec bibliography](https://docs.google.com/document/d/1pIzAObj4aYdRBtgS0MTTW73suGmAUqUQk2_gYwyn2To/edit?usp=sharing) and the [artsec](http://groups.google.com/group/artsec/) mailing list
 	* http://www.securitytube.net
 	* http://opensecuritytraining.info/
