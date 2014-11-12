@@ -91,6 +91,7 @@
 * Fletcher Bach
 * Haylee Jung  
 * Jaewoong Hwang 
+      * [Tagger](http://youtu.be/79RE9f4eRrY)
 * Jannae Jacks
 * Karen Peng 
       * [u_r_wat_u_click](https://github.com/karenpeng/u_r_wat_u_click) not working T_T
