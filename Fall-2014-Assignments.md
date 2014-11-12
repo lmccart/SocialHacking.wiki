@@ -11,7 +11,6 @@
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
 * Clara Vargas 
-* Eojin Chae
 * Eunice Kim
 	* [Dance with me](http://www.eunice-blog.macsny.com/?page_id=2)
 * Fletcher Bach
@@ -46,7 +45,6 @@
 
 * Allison Ye [whistleblower](http://www.allisonye.com/itp/?p=501) 
 * Clara Vargas 
-* Eojin Chae
 * Eunice Kim 
 * Fletcher Bach
       * [Culture Botz] (http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies)
@@ -86,7 +84,6 @@
 
 * Allison Ye
 * Clara Vargas 
-* Eojin Chae
 * Eunice Kim
 * Fletcher Bach
 * Haylee Jung  
@@ -119,7 +116,6 @@ Hack or surveil someone for the purpose of improving your relationship with them
 
 * Allison Ye
 * Clara Vargas 
-* Eojin Chae
 * Eunice Kim
 * Fletcher Bach
 * Haylee Jung  
