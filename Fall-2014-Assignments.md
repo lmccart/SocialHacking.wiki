@@ -121,7 +121,7 @@ Hack or surveil someone for the purpose of improving your relationship with them
 * Clara Vargas [Following myself around] (http://www.csantamariav.com/mememememe-following-myself-around/)
 * Eunice Kim
 * Fletcher Bach IRL
-* Haylee Jung [the watcher] (http://hayleejung.com/blog/?p=86) password : ait
+* Haylee Jung [The Watcher] (http://hayleejung.com/blog/?p=86) < password : ait >
 * Jaewoong Hwang 
 * Jannae Jacks
 * Karen Peng 
