@@ -129,7 +129,7 @@ Hack or surveil someone for the purpose of improving your relationship with them
 * Rodrigo Derteano
     * [I'll always like you] (http://rderteano.tumblr.com/post/103048466150/ill-always-like-you)
 * S. Manson
-    *[18 Minutes of YOU] (http://www.createubiquitously.com/?p=229)
+    * [18 Minutes of YOU] (http://www.createubiquitously.com/?p=229)
 * Tan Ma
 * WoonYung Choi
 * Tom Arthur 
