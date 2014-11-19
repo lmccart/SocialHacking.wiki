@@ -130,8 +130,8 @@ Hack or surveil someone for the purpose of improving your relationship with them
     * [I'll always like you] (http://rderteano.tumblr.com/post/103048466150/ill-always-like-you)
 * S. Manson
     * [18 Minutes of YOU] (http://www.createubiquitously.com/?p=229)
-* Tan Ma
-* WoonYung Choi
+* Tan Ma & WoonYung Choi
+    * [surveil someone's activity in ER] (http://www.woonyungchoi.com/itpblog/?p=996)
 * Tom Arthur 
     * [Back to the Dog] (http://itp.howtomworks.com/hack-for-benefit/)
 * Danqing Wang
