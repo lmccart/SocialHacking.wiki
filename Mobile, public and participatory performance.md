@@ -115,3 +115,4 @@
 	* [Swipe](http://www.medienkunstnetz.de/works/swipe-bar/)
 * Recommended readings
 	* [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
+        * [Claire Bishop, Participation](http://www.amazon.com/Participation-Documents-Contemporary-Claire-Bishop/dp/0262524643)
