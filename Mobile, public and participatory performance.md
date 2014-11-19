@@ -101,8 +101,9 @@
 	* [Swipe](http://www.medienkunstnetz.de/works/swipe-bar/)
 
 
-## Performance art
+## Performance and participatory art
 * Augusto Boal, [Invisible Theater](http://www.booki.cc/the-digital-legacies-of-the-avant-garde/invisible-theater/), Theater of the Oppressed
+* Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)
 * Valie Export, [tapp und tastkino](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/02/VALIE-EXPORT-Touch-Cinema-1968.jpg) (tap and touch cinema)
 * Marina Abramovic
   * [Rhythm 0](http://www.art21.org/files/images/abramovic-art-1974-001-rhythm0_0.jpg)
@@ -117,6 +118,7 @@
   * [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
 * Wafaa Bilal, [Domestic Tension](http://wafaabilal.com/domestic-tension/)
 * Yes Men
+* Ann Hirsch, [Basement Affair](http://therealannhirsch.com/basement_affair.html)
 * Improv Everywhere
 * Social Practice
 * Jae Rhim Lee, [Alternatives for Urination](http://zonezerozerostudio.com/urination)
