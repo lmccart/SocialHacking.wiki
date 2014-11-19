@@ -53,8 +53,9 @@
     * [Whisper](http://whisper.sh/download/ios)
   * Alternative interactions
     * [ZYX](http://www.zyx-app.com/)
-    * [Bump](https://bu.mp/)
+    * [Bump](http://blog.bu.mp/post/40279580766/new-transfer-files-using-bump)
     * [Somebody](http://somebodyapp.com/)
+    * Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/) (more game-like)
 
 ## App tools
 * [UI Stencils](http://www.uistencils.com/products/iphone-sketch-pad)
@@ -66,6 +67,7 @@
 
 
 ## Reading
+
 * [The Prophet’s Prosthesis: An Interview with Krzysztof Wodiczko](http://www.sculpture.org/documents/scmag99/may99/wodiczko/wodiczko.shtml) and if you want more context for Krzysztof's work read [Designing for the City of Strangers](http://www.intelligentagent.com/ME/wodiczko.pdf)
 * [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
 * [Claire Bishop, Participation](http://www.amazon.com/Participation-Documents-Contemporary-Claire-Bishop/dp/0262524643)
@@ -118,13 +120,15 @@ This is in a public space, performative group-based interaction, and people come
 * Graffiti Research Lab, [Laser Tag](http://www.graffitiresearchlab.com/blog/projects/laser-tag/), LED Throwies
 * Voina, [Bridge](http://www.youtube.com/watch?feature=player_detailpage&v=Q8Yw8LmH7fA#t=163) and [Kisses](https://www.youtube.com/watch?v=UpNhl8BLVP0)
 
-### Playing with identity / impersonation
+### Performing identity
 
+* [Las madres de la plaza de mayo](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/01/RSP_witness_waller.pdf)
 * Andrea Fraser
 	* [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001)
 	* [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
 * Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
 * Ann Hirsch, [Basement Affair](http://therealannhirsch.com/basement_affair.html)
+* Micha Cárdenas, [Becoming Dragon](https://www.youtube.com/watch?v=pHEDym1aOZs)
 
 ### Gallery as theater / for performance, implicating the audience
 
@@ -145,10 +149,3 @@ Has some similarities to "happening-alike" situation.
 * David Horvitz, [241543903](http://knowyourmeme.com/memes/241543903-heads-in-freezers)
 * [Amalia Ulman](http://www.thefader.com/2014/11/07/social-anxiety-why-amalia-ulmans-middlebrow-instagram-feed-is-no-different-from-yours)
 * Nate Hill, [Trophy Scarves](http://instagram.com/trophyscarves)
-
-### Remaining
-
-* Social Practice
-* Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/)
-* Osman Khan, [Unviewed](http://osmankhan.com/works.asp?name=Unviewed)
-* [Las madres de la plaza de mayo](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/01/RSP_witness_waller.pdf)
