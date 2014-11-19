@@ -117,7 +117,7 @@ Hack or surveil someone for the purpose of improving your relationship with them
 
 ### Work
 
-* Allison Ye
+* Allison Ye [Cookie cam] (http://www.allisonye.com/itp/?p=509)
 * Clara Vargas 
 * Eunice Kim
 * Fletcher Bach
