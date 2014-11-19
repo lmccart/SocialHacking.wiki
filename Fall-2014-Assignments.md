@@ -142,3 +142,15 @@ Hack or surveil someone for the purpose of improving your relationship with them
 ## Assignment 5
 
 __This assignment is will be presented during the final class (12/3).__
+
+In pairs of two, create an experience or performance for the class to participate in. It can be whatever duration you like, but a good target is 10 minutes. Things to think about:
+
+* Thinking back to week one, what are the social expectations, rituals, patterns, rules we have in this space and situation? What roles do we play? What happens when these things are broken, misinterpreted, changed?
+* How we might automate and control each other or the services we use in here?
+* How could we customize this experience? What are our individual needs or preferences in here? 
+* Can you hack this class? 
+* What are alternatives ways we might communicate or interact?
+* How can we automate understanding? What might we learn from computers looking at us?
+* What is the role of the audience members? What is the relationship between you as the leaders of the experience/performance and the rest of us?
+
+For next week (11/26), post a link to a short writeup of what you're going to do. If you want to keep it a surprise, email it to us instead. These will be presented during class in two weeks (12/3).
