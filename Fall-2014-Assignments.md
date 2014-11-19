@@ -134,3 +134,8 @@ Hack or surveil someone for the purpose of improving your relationship with them
 * Tom Arthur 
 * Danqing Wang
 * Shu Zhang
+
+
+## Assignment 5
+
+__This assignment is due during the final class (12/3).__
