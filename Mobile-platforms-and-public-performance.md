@@ -86,7 +86,9 @@
 	* [Tehching Hsieh](http://www.nytimes.com/slideshow/2009/03/01/arts/20090301_HSIEH_SLIDESHOW_3.html) 
 	* Vito Acconci, [Storefront for Art and Architecture](http://en.wikipedia.org/wiki/Storefront_for_Art_and_Architecture), [Seedbed](http://www.ubu.com/film/acconci_seedbed.html)
 	* Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
-	* Andrea Fraser, [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg)
+	* Andrea Fraser
+          * [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001)
+          * [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
 	* Wafaa Bilal, [Domestic Tension](http://wafaabilal.com/domestic-tension/)
 	* Yes Men
 	* Improv Everywhere
