@@ -126,6 +126,7 @@ Hack or surveil someone for the purpose of improving your relationship with them
 * Jannae Jacks
 * Karen Peng 
 * Kate Godwin
+    * [my surveillance efforts didn't work out so well but I made an extension](http://make.kategodwin.com/post/102836859344/punkass-kids-get-off-my-browser-this-weekend-i)
 * Rodrigo Derteano
     * [I'll always like you] (http://rderteano.tumblr.com/post/103048466150/ill-always-like-you)
 * S. Manson
