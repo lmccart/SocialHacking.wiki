@@ -55,13 +55,6 @@
     * [ZYX](http://www.zyx-app.com/)
     * [Bump](https://bu.mp/)
     * [Somebody](http://somebodyapp.com/)
-* Tools
-	* [UI Stencils](http://www.uistencils.com/products/iphone-sketch-pad)
-	* [proto.io](http://proto.io/) - mobile prototyping
-	* [ofxiPhoneSocial](https://github.com/claytical/ofxiPhoneSocial/blob/master/src/ofxiPhoneSocial.h)
-	* [PhoneGap](http://phonegap.com/)
-	* [PhoneGap emulator](http://emulate.phonegap.com/)
-	* [PhoneGap cloud packager](http://build.phonegap.com/)
 
 * Reading
   * __Required__: [The Prophet’s Prosthesis: An Interview with Krzysztof Wodiczko](http://www.sculpture.org/documents/scmag99/may99/wodiczko/wodiczko.shtml) and if you want more context for Krzysztof's work read [Designing for the City of Strangers](http://www.intelligentagent.com/ME/wodiczko.pdf)
@@ -123,3 +116,13 @@
 * Recommended readings
 	* [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
         * [Claire Bishop, Participation](http://www.amazon.com/Participation-Documents-Contemporary-Claire-Bishop/dp/0262524643)
+
+
+
+## App tools
+	* [UI Stencils](http://www.uistencils.com/products/iphone-sketch-pad)
+	* [proto.io](http://proto.io/) - mobile prototyping
+	* [ofxiPhoneSocial](https://github.com/claytical/ofxiPhoneSocial/blob/master/src/ofxiPhoneSocial.h)
+	* [PhoneGap](http://phonegap.com/)
+	* [PhoneGap emulator](http://emulate.phonegap.com/)
+	* [PhoneGap cloud packager](http://build.phonegap.com/)
