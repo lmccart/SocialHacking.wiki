@@ -138,4 +138,4 @@ Hack or surveil someone for the purpose of improving your relationship with them
 
 ## Assignment 5
 
-__This assignment is due during the final class (12/3).__
+__This assignment is will be presented during the final class (12/3).__
