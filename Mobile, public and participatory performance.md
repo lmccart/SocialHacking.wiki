@@ -122,4 +122,3 @@
 * Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/)
 * [Unviewed](http://osmankhan.com/works.asp?name=Unviewed)
 * [Las madres de la plaza de mayo](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/01/RSP_witness_waller.pdf)
-* [Public Face 1](http://juliusvonbismarck.com/bank/index.php?/projects/stimmungsgasometer/)
