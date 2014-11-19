@@ -53,7 +53,7 @@
 * Haylee Jung  
 	* [Telephone game](http://hayleejung.com/telephone)
 * Jaewoong Hwang
-	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar)
+	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar) [video](https://www.youtube.com/watch?v=9JZqM_bktI0&spfreload=10)
 * Jannae Jacks
 * Karen Peng 
 * Kate Godwin
@@ -90,7 +90,7 @@
 * Fletcher Bach
 * Haylee Jung  
 * Jaewoong Hwang 
-      * [Tagger](http://youtu.be/79RE9f4eRrY)
+      * [Tagger](https://chrome.google.com/webstore/detail/tagger/hedcldmdcdgjaccenecldaklgfkmceaf?hl=en&gl=US) [video](http://youtu.be/79RE9f4eRrY)
 * Jannae Jacks
 * Karen Peng 
       * [u_r_wat_u_click](https://github.com/karenpeng/u_r_wat_u_click) not working T_T
