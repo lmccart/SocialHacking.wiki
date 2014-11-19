@@ -52,8 +52,9 @@
     * [Secret](https://www.secret.ly/)
     * [Whisper](http://whisper.sh/download/ios)
   * Alternative interactions
-    * [ZYX](http://www.zyx-app.com/)
     * [Bump](http://blog.bu.mp/post/40279580766/new-transfer-files-using-bump)
+    * [Yo](http://www.justyo.co/)
+    * [ZYX](http://www.zyx-app.com/)
     * [Somebody](http://somebodyapp.com/)
     * Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/) (more game-like)
 
