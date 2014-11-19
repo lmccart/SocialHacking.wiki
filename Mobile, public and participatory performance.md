@@ -67,7 +67,6 @@
 
 ## Reading
 * [The Prophet’s Prosthesis: An Interview with Krzysztof Wodiczko](http://www.sculpture.org/documents/scmag99/may99/wodiczko/wodiczko.shtml) and if you want more context for Krzysztof's work read [Designing for the City of Strangers](http://www.intelligentagent.com/ME/wodiczko.pdf)
-
 * [Radical Street Performance](http://www.amazon.com/Radical-Street-Performance-International-Anthology/dp/0415152313)
 * [Claire Bishop, Participation](http://www.amazon.com/Participation-Documents-Contemporary-Claire-Bishop/dp/0262524643)
 * [Rhizome: locative media revisited](http://rhizome.org/editorial/2014/mar/26/locative-media-revisited/?ref=fp_post_readbtn) 
@@ -76,17 +75,17 @@
 * Reading list from [Urban Hacking / Interventions in Public Space](https://docs.google.com/document/d/1UQNJNXH_H0P8FTnBjxCBt9ruuhEjlf5SMcLEFPyrslM/edit)
 * [Urban Hacking (4): Hacking structuring space](http://blog.inpolis.com/2012/09/27/urban-hacking-4-hacking-structuring-space/)
 * Reading list from [Mediated Environments](http://christianepaul.info/mediatedenvironments/2013/syllabus/)
-* [Introduction to a Critique of Urban Geography](http://www.bopsecrets.org/SI/urbgeog.htm)
-* Architecture, Pervasive Computing, and Environmental Knowing: [Embodied Predispositions](http://www.intelligentagent.com/ME/DigitalGround1.pdf), [Habitual Contexts](http://www.intelligentagent.com/ME/DigitalGround2.pdf)
-* Finding Flow - The Psychology of Engagement with Everyday Life: [The Content of Experience](http://www.intelligentagent.com/ME/Flow.pdf)
-* [Redefining the Basemap](http://www.intelligentagent.com/archive/Vol6_No2_interactive_city_sant.htm)
-* [Future City](http://www.newleftreview.org/?view=2449)
-* [Cityness in the Urban Age](http://www.intelligentagent.com/ME/Saskia_Sassen_2005-Cityness_In_The_Urban_Age-Bulletin2.pdf)
-* [Urban Computing and its Discontents](http://www.intelligentagent.com/ME/UrbanscaleST1-Urban_Computing.pdf)
-* [Cities in Transition](http://www.intelligentagent.com/ME/IFTF2010_CitiesInTransitionForecast.pdf)
-* The Practice of Everyday Life: [Walking in the city](http://www.intelligentagent.com/ME/Certeau1.pdf), [Spatial Stories](http://www.intelligentagent.com/ME/Certeau2.pdf)
-* [Cyber-animism and augmented dreams](http://www.leoalmanac.org/wp-content/uploads/2011/04/LEA_Cyber-Animism_TamikoThiel.pdf)
-* [Are you in the Biennale, or aren't you? Both, thanks to Augmented Reality](http://www.nmdnet.org/2011/06/13/are-you-in-the-biennale-or-arent-you-both-thanks-to-augmented-reality/)
+	* [Introduction to a Critique of Urban Geography](http://www.bopsecrets.org/SI/urbgeog.htm)
+	* Architecture, Pervasive Computing, and Environmental Knowing: [Embodied Predispositions](http://www.intelligentagent.com/ME/DigitalGround1.pdf), [Habitual Contexts](http://www.intelligentagent.com/ME/DigitalGround2.pdf)
+	* Finding Flow - The Psychology of Engagement with Everyday Life: [The Content of Experience](http://www.intelligentagent.com/ME/Flow.pdf)
+	* [Redefining the Basemap](http://www.intelligentagent.com/archive/Vol6_No2_interactive_city_sant.htm)
+	* [Future City](http://www.newleftreview.org/?view=2449)
+	* [Cityness in the Urban Age](http://www.intelligentagent.com/ME/Saskia_Sassen_2005-Cityness_In_The_Urban_Age-Bulletin2.pdf)
+	* [Urban Computing and its Discontents](http://www.intelligentagent.com/ME/UrbanscaleST1-Urban_Computing.pdf)
+	* [Cities in Transition](http://www.intelligentagent.com/ME/IFTF2010_CitiesInTransitionForecast.pdf)
+	* The Practice of Everyday Life: [Walking in the city](http://www.intelligentagent.com/ME/Certeau1.pdf), [Spatial Stories](http://www.intelligentagent.com/ME/Certeau2.pdf)
+	* [Cyber-animism and augmented dreams](http://www.leoalmanac.org/wp-content/uploads/2011/04/LEA_Cyber-Animism_TamikoThiel.pdf)
+	* [Are you in the Biennale, or aren't you? Both, thanks to Augmented Reality](http://www.nmdnet.org/2011/06/13/are-you-in-the-biennale-or-arent-you-both-thanks-to-augmented-reality/)
 * Excerpts from [public sphere_s](http://www.medienkunstnetz.de/themes/public_sphere_s/public_sphere_s/) by Steve Dietz
 	* [Blinkenlights](http://www.medienkunstnetz.de/works/blinkenlights/)
 	* [Conversation map](http://www.medienkunstnetz.de/works/conversation-map/)
@@ -102,29 +101,54 @@
 
 
 ## Performance and participatory art
+
+### Happening-alike / "Generative" group-based interaction
+
+This is in a public space, performative group-based interaction, and people come knowing something will "happen".
+
 * Augusto Boal, [Invisible Theater](http://www.booki.cc/the-digital-legacies-of-the-avant-garde/invisible-theater/), Theater of the Oppressed
 * Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)
+* [Improv Everywhere](http://improveverywhere.com/)
+
+### Direct public confrontation/interaction
+
 * Valie Export, [tapp und tastkino](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/02/VALIE-EXPORT-Touch-Cinema-1968.jpg) (tap and touch cinema)
-* Marina Abramovic
-  * [Rhythm 0](http://www.art21.org/files/images/abramovic-art-1974-001-rhythm0_0.jpg)
-  * [Impoderabilia](http://classconnection.s3.amazonaws.com/354/flashcards/507354/png/screen_shot_2012-05-04_at_121640_pm1336149115281.png)
-* Yoko Ono, [Cut Piece](http://2.bp.blogspot.com/-rpocGtAbNRM/UPxSWrZU5mI/AAAAAAAACqg/SwjOhoIfqfw/s1600/yueerproject-001.jpg)
 * Adrian Piper, [Calling Card](http://wendyjanegrossman.com/wp-content/uploads/2013/01/adrain-piper-calling-card.jpg), [I am not here to pick anyone up](http://www.dalatdesigns.com/blog/wp-content/uploads/2013/07/flowerstreet1.jpg)
+* [Yes Men](http://theyesmen.org/hijinks)
+* Graffiti Research Lab, [Laser Tag](http://www.graffitiresearchlab.com/blog/projects/laser-tag/), LED Throwies
+* Voina, [Bridge](http://www.youtube.com/watch?feature=player_detailpage&v=Q8Yw8LmH7fA#t=163) and [Kisses](https://www.youtube.com/watch?v=UpNhl8BLVP0)
+
+### Playing with identity / impersonation
+
+* Andrea Fraser
+	* [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001)
+	* [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
+* Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
+* Ann Hirsch, [Basement Affair](http://therealannhirsch.com/basement_affair.html)
+
+### Gallery as theater / for performance, implicating the audience
+
+Has some similarities to "happening-alike" situation.
+
+* Marina Abramovic
+	* [Rhythm 0](http://www.art21.org/files/images/abramovic-art-1974-001-rhythm0_0.jpg)
+	* [Impoderabilia](http://classconnection.s3.amazonaws.com/354/flashcards/507354/png/screen_shot_2012-05-04_at_121640_pm1336149115281.png)
+* Yoko Ono, [Cut Piece](http://2.bp.blogspot.com/-rpocGtAbNRM/UPxSWrZU5mI/AAAAAAAACqg/SwjOhoIfqfw/s1600/yueerproject-001.jpg)
 * [Tehching Hsieh](http://www.nytimes.com/slideshow/2009/03/01/arts/20090301_HSIEH_SLIDESHOW_3.html) 
 * Vito Acconci, [Storefront for Art and Architecture](http://en.wikipedia.org/wiki/Storefront_for_Art_and_Architecture), [Seedbed](http://www.ubu.com/film/acconci_seedbed.html)
-* Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
-* Andrea Fraser
-  * [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001)
-  * [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
+
+### Online performance
+
 * Wafaa Bilal, [Domestic Tension](http://wafaabilal.com/domestic-tension/)
-* Yes Men
-* Ann Hirsch, [Basement Affair](http://therealannhirsch.com/basement_affair.html)
-* Improv Everywhere
+* Man Bartlett, 24 hour tweet series: [Port Authority](http://hyperallergic.com/25350/artist-port-authority-24-hours/)
+* Eva and Franco Mattes, [No Fun](http://0100101110101101.org/no-fun/)
+* David Horvitz, [241543903](http://knowyourmeme.com/memes/241543903-heads-in-freezers)
+* [Amalia Ulman](http://www.thefader.com/2014/11/07/social-anxiety-why-amalia-ulmans-middlebrow-instagram-feed-is-no-different-from-yours)
+* Nate Hill, [Trophy Scarves](http://instagram.com/trophyscarves)
+
+### Remaining
+
 * Social Practice
-* Jae Rhim Lee, [Alternatives for Urination](http://zonezerozerostudio.com/urination)
-* Man Bartlett, 24 hour tweet series
-* Steve Lambert [Talk with Anyone](http://visitsteve.com/made/talkwithanyone)
-* Graffiti Research Lab, Laser Tag, LED Throwies (compare to [Voina](http://www.youtube.com/watch?feature=player_detailpage&v=Q8Yw8LmH7fA#t=163))
 * Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/)
-* [Unviewed](http://osmankhan.com/works.asp?name=Unviewed)
+* Osman Khan, [Unviewed](http://osmankhan.com/works.asp?name=Unviewed)
 * [Las madres de la plaza de mayo](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/01/RSP_witness_waller.pdf)
