@@ -1,4 +1,7 @@
-## Computer vision overview. We'll be working mainly from a public document called [Computer Vision in Interactive Art](https://docs.google.com/document/d/1Yky5TpKrxNDQzD7sXQ8gGpYFTsQhac1PrjYLQ3X_zJQ/edit?usp=sharing) which is part of a workshop. But there are a few links contained there that are also important references:
+## Computer vision overview.
+
+We'll be working mainly from a public document called [Computer Vision in Interactive Art](https://docs.google.com/document/d/1Yky5TpKrxNDQzD7sXQ8gGpYFTsQhac1PrjYLQ3X_zJQ/edit?usp=sharing) which is part of a workshop. But there are a few links contained there that are also important references:
+
 * [Computer Vision for Artists and Designers](http://www.flong.com/texts/essays/essay_cvad/) by Golan Levin
 * [Interactive Art and Computational Design](http://golancourses.net/2013/lectures/lecture-02-25/) by Golan Levin
 * [Face Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-2) for Appropriating New Technologies / Face as Interface workshop
