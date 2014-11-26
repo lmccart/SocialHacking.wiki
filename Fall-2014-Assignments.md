@@ -154,3 +154,7 @@ In pairs of two, create an experience or performance for the class to participat
 * What is the role of the audience members? What is the relationship between you as the leaders of the experience/performance and the rest of us?
 
 For next week (11/26), post a link to a short writeup of what you're going to do. If you want to keep it a surprise, email it to us instead. These will be presented during class in two weeks (12/3).
+
+###Writeup of plan for final assignment
+
+* names - link
