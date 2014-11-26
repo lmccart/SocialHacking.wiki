@@ -7,6 +7,7 @@ We'll be working mainly from a public document called [Computer Vision in Intera
 * [Face Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-2) for Appropriating New Technologies / Face as Interface workshop
 * [Eye Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-5) for Appropriating New Technologies
 * [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/) by Richard Szeliski
+* [DeepBeliefSDK](https://github.com/jetpacapp/DeepBeliefSDK) implements Alex Krizhevsky's 2012 deep convolutional neural network architecture on the GPU in your browser to do image recognition.
 * For a really great more academic introduction to computer vision that doesn't relate to art, see [3D Computer Vision: Past, Present and Future](http://www.youtube.com/watch?v=kyIzMr917Rc) a presentation by Steve Seitz at Google.
 
 ## Linguistic analysis
