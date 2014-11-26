@@ -1,4 +1,4 @@
-## Computer vision overview.
+## Computer vision overview
 
 We'll be working mainly from a public document called [Computer Vision in Interactive Art](https://docs.google.com/document/d/1Yky5TpKrxNDQzD7sXQ8gGpYFTsQhac1PrjYLQ3X_zJQ/edit?usp=sharing) which is part of a workshop. But there are a few links contained there that are also important references:
 
@@ -10,5 +10,12 @@ We'll be working mainly from a public document called [Computer Vision in Intera
 * For a really great more academic introduction to computer vision that doesn't relate to art, see [3D Computer Vision: Past, Present and Future](http://www.youtube.com/watch?v=kyIzMr917Rc) a presentation by Steve Seitz at Google.
 
 ## Linguistic analysis
-* [LIWC](http://liwc.net) 
+
+All part of [natural language processing](http://en.wikipedia.org/wiki/Natural_language_processing):
+
+* [LIWC](http://liwc.net) available for [javascript and python](https://github.com/chbrown/lexicons)
+* [Sentiment analysis](http://en.wikipedia.org/wiki/Sentiment_analysis)
+* [natural](https://github.com/NaturalNode/natural) includes tokenizing, stemming, classification, phonetics, tf-idf, WordNet, string similarity.
+* [everything but the chat](https://github.com/lmccart/everything-but-the-chat) combines a little bit of everything above.
+* [corpora](https://github.com/dariusk/corpora) is a collection of words and phrases by category.
 * [Psychic Twitter bots](http://www.fastcodesign.com/3025738/ibms-next-big-thing-psychic-twitter-bots)  
