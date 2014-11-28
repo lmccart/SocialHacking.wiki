@@ -158,5 +158,3 @@ For next week (11/26), post a link to a short writeup of what you're going to do
 ###Writeup of plan for final assignment
 
 * names - link
-* Tan Ma & WoonYung Choi
-    * [emoji chat] (http://www.woonyungchoi.com/itpblog/?p=1024)
