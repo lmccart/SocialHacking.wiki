@@ -93,8 +93,7 @@
       * [Tagger](https://chrome.google.com/webstore/detail/tagger/hedcldmdcdgjaccenecldaklgfkmceaf?hl=en&gl=US) | [video](http://youtu.be/79RE9f4eRrY)
 * Jannae Jacks
 * Karen Peng 
-      * [u_r_wat_u_click](https://github.com/karenpeng/u_r_wat_u_click) not working T_T
-      * [dummy](https://github.com/karenpeng/dummy_chrome_extension)
+      * [dummy](https://github.com/karenpeng/dummy)
 * Kate Godwin
       * [Ads Against Student Debt](http://make.kategodwin.com/post/102468934964/ads-against-student-debt-there-are-lots-of)
 * Rodrigo Derteano
@@ -125,6 +124,7 @@ Hack or surveil someone for the purpose of improving your relationship with them
 * Jaewoong Hwang 
 * Jannae Jacks
 * Karen Peng 
+      * [u_r_wat_u_click](https://github.com/karenpeng/u_r_wat_u_click)
 * Kate Godwin
     * [my surveillance efforts didn't work out so well but I made an extension](http://make.kategodwin.com/post/102836859344/punkass-kids-get-off-my-browser-this-weekend-i)
 * Rodrigo Derteano
