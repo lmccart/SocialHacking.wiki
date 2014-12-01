@@ -1,4 +1,4 @@
-## Computer vision overview
+## Computer vision overview 
 
 We'll be working mainly from a public document called [Computer Vision in Interactive Art](https://docs.google.com/document/d/1Yky5TpKrxNDQzD7sXQ8gGpYFTsQhac1PrjYLQ3X_zJQ/edit?usp=sharing) which is part of a workshop. But there are a few links contained there that are also important references:
 
