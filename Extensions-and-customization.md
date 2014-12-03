@@ -11,6 +11,7 @@
 	* [Amy Cuddy TED Talk](http://www.ted.com/talks/amy_cuddy_your_body_language_shapes_who_you_are?language=en) and [power gestures](https://s3-eu-west-1.amazonaws.com/resources.mobento.com/thumb/696.jpg)
 	* [Normalizing tech via Vonnegut](http://en.wikipedia.org/wiki/Harrison_Bergeron)
 	* [Let's Chat](http://fathom.info/latest/8400) by Lee Cusack
+        * [Steady Cam](http://youtu.be/VRKu785g0O0?t=28s)
 * Assistive technology and fashion 
 	* [Canes](http://ablersite.org/2013/05/11/cane-camera/)
 	* [Glasses](http://ablersite.org/2010/05/01/adaptation-part-ii-hearing-aid-jewelry-chairs-that-give-hugs-and-the-art-of-changing-the-question/) 
