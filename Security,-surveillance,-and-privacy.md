@@ -36,6 +36,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* [two point four](http://www.recyclism.com/twopointfour.php)
 	* [Newstweek](http://newstweek.com/overview) and [video](https://vimeo.com/32149926) and [Critical Engineering Manifesto](http://criticalengineering.org/)
 	* [Men in Grey](http://meningrey.net/video/)
+   * [When the dog stays at home alone](https://www.youtube.com/watch?v=LPXTpDeEIYw)
 	* [thegreathatsby](http://themissinghat.livejournal.com/286.html)
         * [Angus Fairhurst](http://blog.frieze.com/angus_fairhurst_obituary/)
 	* Ai Weiwei [surveillance camera blocker](http://www.designboom.com/art/ai-weiwei-surveillance-camera-blocker/) 
