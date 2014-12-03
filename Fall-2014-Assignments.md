@@ -53,7 +53,7 @@
 * Haylee Jung  
 	* [Telephone game](http://hayleejung.com/telephone)
 * Jaewoong Hwang
-	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar) | [video](https://www.youtube.com/watch?v=9JZqM_bktI0&spfreload=10)
+	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar) | [video](https://www.youtube.com/watch?v=9JZqM_bktI0&spfreload=10) | [update](https://www.youtube.com/watch?v=9ntFD-Utrjs)
 * Jannae Jacks
 * Karen Peng 
 * Kate Godwin
