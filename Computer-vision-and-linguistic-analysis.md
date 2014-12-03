@@ -8,7 +8,9 @@ We'll be working mainly from a public document called [Computer Vision in Intera
 * [Eye Tracking Notes](https://github.com/kylemcdonald/AppropriatingNewTechnologies/wiki/Week-5) for Appropriating New Technologies
 * [Computer Vision: Algorithms and Applications](http://szeliski.org/Book/) by Richard Szeliski
 * [DeepBeliefSDK](https://github.com/jetpacapp/DeepBeliefSDK) implements Alex Krizhevsky's 2012 deep convolutional neural network architecture on the GPU in your browser to do image recognition.
-* [OpenCV-Processing book](https://github.com/atduskgreg/opencv-processing-book/blob/master/book/toc.md) in progress by Greg Borenstein includes a great ontology of computer vision. He's also responsible for [Making Things See](https://github.com/atduskgreg/Making-Things-See-Examples) which focuses on Kinect.
+* [OpenCV-Processing book](https://github.com/atduskgreg/opencv-processing-book/blob/master/book/toc.md) in progress by Greg Borenstein includes a great ontology of computer vision. He's also responsible for [Making Things See]
+(https://github.com/atduskgreg/Making-Things-See-Examples) which focuses on Kinect.
+* [IPhone 5s fingerprint recognition](https://www.youtube.com/watch?v=lRSiOZX1YZg)
 * For a really great more academic introduction to computer vision that doesn't relate to art, see [3D Computer Vision: Past, Present and Future](http://www.youtube.com/watch?v=kyIzMr917Rc) a presentation by Steve Seitz at Google.
 
 ## Linguistic analysis
@@ -19,5 +21,6 @@ All part of [natural language processing](http://en.wikipedia.org/wiki/Natural_l
 * [Sentiment analysis](http://en.wikipedia.org/wiki/Sentiment_analysis)
 * [natural](https://github.com/NaturalNode/natural) includes tokenizing, stemming, classification, phonetics, tf-idf, WordNet, string similarity.
 * [everything but the chat](https://github.com/lmccart/everything-but-the-chat) combines a little bit of everything above.
+* [Re: Cat Talking, Translation](https://www.youtube.com/watch?v=1JynBEX_kg8)
 * [corpora](https://github.com/dariusk/corpora) is a collection of words and phrases by category.
 * [Psychic Twitter bots](http://www.fastcodesign.com/3025738/ibms-next-big-thing-psychic-twitter-bots)  
