@@ -10,7 +10,7 @@
 
 * Allison Ye
 	* [Give](http://www.allisonye.com/itp/?p=484)
-* Clara Vargas 
+* Clara Vargas * [The Dan Smith Approach] (http://www.csantamariav.com/the-dan-smith-approach/)
 * Eunice Kim
 	* [Dance with me](http://www.eunice-blog.macsny.com/?page_id=2)
 * Fletcher Bach
@@ -44,7 +44,7 @@
 ### Work
 
 * Allison Ye [whistleblower](http://www.allisonye.com/itp/?p=501) 
-* Clara Vargas 
+* Clara Vargas [Micro-aggressions in progress] (http://www.csantamariav.com/micro-aggressions-in-progress/)
 * Eunice Kim 
       * [Random Visual Diary](http://www.eunice-blog.macsny.com/?page_id=2) 
 * Fletcher Bach
