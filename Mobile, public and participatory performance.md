@@ -112,6 +112,7 @@ This is in a public space, performative group-based interaction, and people come
 * Augusto Boal, [Invisible Theater](http://www.booki.cc/the-digital-legacies-of-the-avant-garde/invisible-theater/), Theater of the Oppressed
 * Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)
 * [Improv Everywhere](http://improveverywhere.com/)
+* [Fainting Goats to Benny Hill Theme](https://www.youtube.com/watch?v=iyReSMJw5MI&spfreload=10)
 
 ### Direct public confrontation/interaction
 
@@ -120,6 +121,7 @@ This is in a public space, performative group-based interaction, and people come
 * [Yes Men](http://theyesmen.org/hijinks)
 * Graffiti Research Lab, [Laser Tag](http://www.graffitiresearchlab.com/blog/projects/laser-tag/), LED Throwies
 * Voina, [Bridge](http://www.youtube.com/watch?feature=player_detailpage&v=Q8Yw8LmH7fA#t=163) and [Kisses](https://www.youtube.com/watch?v=UpNhl8BLVP0)
+* [Talking with Animals](https://www.youtube.com/watch?v=EzWsutwVIks&list=LL6FJFTEr-Q56tKHjhbOme4Q&index=8&spfreload=10)
 
 ### Performing identity
 
