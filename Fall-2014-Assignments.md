@@ -158,3 +158,5 @@ For next week (11/26), post a link to a short writeup of what you're going to do
 ###Writeup of plan for final assignment
 
 * names - link
+* Rodrigo Derteano 
+    * [HMIC] (http://rderteano.tumblr.com/post/104258860380/distributed-simultaneous-protests)
