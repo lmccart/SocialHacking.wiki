@@ -58,6 +58,8 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [Fatalatour](http://fatalatour.com)
    * Amazon
        * [Other People Also Bought](http://otherpeoplealsobought.com/)
+   * Roomba
+       * [Magic Flying Carpet](https://www.youtube.com/watch?v=h8UEu5XeDh8)
    * Google
        * [Search by image](http://vimeo.com/34949864)
        * [Google Translate](http://www.penacosta.com/163814/1231921/gallery/gaagoo-translate-singer)
