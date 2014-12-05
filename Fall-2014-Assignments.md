@@ -56,6 +56,7 @@
 	* [Can you spare me a dollar?](https://github.com/jaewoongh/can-you-spare-me-a-dollar) | [video](https://www.youtube.com/watch?v=9JZqM_bktI0&spfreload=10) | [update](https://www.youtube.com/watch?v=9ntFD-Utrjs)
 * Jannae Jacks
 * Karen Peng 
+  * [code bot](https://github.com/karenpeng/code_bot)
 * Kate Godwin
 	* [free burger hotline](http://make.kategodwin.com/post/101855362304)
 	* [explanation](http://make.kategodwin.com/post/101861145699/i-saw-this-patent-diagram-from-a-sony-patent-a-few)
