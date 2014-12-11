@@ -120,7 +120,7 @@ Hack or surveil someone for the purpose of improving your relationship with them
 
 * Allison Ye [Cookie cam] (http://www.allisonye.com/itp/?p=509)
 * Clara Vargas [Following myself around] (http://www.csantamariav.com/mememememe-following-myself-around/)
-* Eunice Kim
+* Eunice Kim  [Return to surveillance report] (http://www.eunice-blog.macsny.com/?page_id=2)
 * Fletcher Bach IRL
 * Haylee Jung [The Watcher] (http://hayleejung.com/blog/?p=86) < password : ait >
 * Jaewoong Hwang 
