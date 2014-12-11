@@ -12,7 +12,7 @@
 	* [Give](http://www.allisonye.com/itp/?p=484)
 * Clara Vargas * [The Dan Smith Approach] (http://www.csantamariav.com/the-dan-smith-approach/)
 * Eunice Kim
-	* [Dance with me](http://www.eunice-blog.macsny.com/?page_id=2)
+	* [Dance with me](http://www.eunice-blog.macsny.com/?page_id=4)
 * Fletcher Bach
 	* [Public Space Interpersonalized](http://www.fletcherlearns.com/semester-3/appropriating-interaction-technologies/)
 * Haylee Jung  
