@@ -88,7 +88,7 @@
 * Allison Ye
 * Clara Vargas 
 * Eunice Kim 
-      * [Gesture/sound connect to Browse](http://www.eunice-blog.macsny.com/?page_id=2) 
+      * [Gesture/sound connect to Browse](http://www.eunice-blog.macsny.com/?page_id=4) 
 * Fletcher Bach
 * Haylee Jung  
 * Jaewoong Hwang 
