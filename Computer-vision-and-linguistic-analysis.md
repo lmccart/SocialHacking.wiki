@@ -12,6 +12,7 @@ We'll be working mainly from a public document called [Computer Vision in Intera
 (https://github.com/atduskgreg/Making-Things-See-Examples) which focuses on Kinect.
 * [IPhone 5s fingerprint recognition](https://www.youtube.com/watch?v=lRSiOZX1YZg)
 * For a really great more academic introduction to computer vision that doesn't relate to art, see [3D Computer Vision: Past, Present and Future](http://www.youtube.com/watch?v=kyIzMr917Rc) a presentation by Steve Seitz at Google.
+* [CV projects tumblr](http://comvis.tumblr.com/)
 
 ## Linguistic analysis
 
