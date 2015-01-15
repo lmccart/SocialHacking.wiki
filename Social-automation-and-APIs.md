@@ -30,6 +30,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [I Like What I See](https://github.com/sklise/i-like-what-i-see)
        * [The Whatever Button](http://archive.j-mediaarts.jp/en/festival/2012/entertainment/works/16e_Whatever_Button/)
        * [Pete Warden sued by FB](http://petewarden.com/2010/04/05/how-i-got-sued-by-facebook/)
+       * [Who Ignored My Birthday?](http://buzzfeedlabs.com/whoignoredmybirthday/)
    * Automating People 
     * [Somebody](http://somebodyapp.com/) by Miranda July
     * Mechanical Turk
