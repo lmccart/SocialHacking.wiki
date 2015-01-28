@@ -22,6 +22,5 @@ All part of [natural language processing](http://en.wikipedia.org/wiki/Natural_l
 * [Sentiment analysis](http://en.wikipedia.org/wiki/Sentiment_analysis)
 * [natural](https://github.com/NaturalNode/natural) includes tokenizing, stemming, classification, phonetics, tf-idf, WordNet, string similarity.
 * [everything but the chat](https://github.com/lmccart/everything-but-the-chat) combines a little bit of everything above.
-* [Re: Cat Talking, Translation](https://www.youtube.com/watch?v=1JynBEX_kg8)
 * [corpora](https://github.com/dariusk/corpora) is a collection of words and phrases by category.
 * [Psychic Twitter bots](http://www.fastcodesign.com/3025738/ibms-next-big-thing-psychic-twitter-bots)  
