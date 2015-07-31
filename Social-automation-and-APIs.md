@@ -65,6 +65,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [GWEI](http://www.gwei.org/index.php)
    * Other automation
        * http://rhizome.org/editorial/2013/apr/9/queer-history-computing-part-three/
+       * [personal heroes](http://www.fastcompany.com/3047850/app-economy/personalheroes-wants-to-bring-a-kindness-score-to-the-sharing-economy) - app for tracking kindness
        * [Pizza Party](http://www.coryarcangel.com/things-i-made/pizzaparty/)
        * [Self Portrait Bot](http://stfj.net/index2.php?project=art/2008/Self-Portrait%20Bot)
        * [DanmatsuMouse](http://exonemo.com/DanmatsuMouse/indexE.html)
