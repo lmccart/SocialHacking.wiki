@@ -1,1 +1,0 @@
-![](http://sd.keepcalm-o-matic.co.uk/i/live-long-and-prosper-106.png)
