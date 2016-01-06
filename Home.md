@@ -1,6 +1,8 @@
 # Appropriating Interaction Technologies 
 
-## Fall 2015
+## Spring 2016
+* [Syllabus](https://github.com/lmccart/AppropriatingInteractionTechnologies/blob/master/readme.md)
+* [Assignments](https://github.com/lmccart/AppropriatingInteractionTechnologies/wiki/Spring-2016-Assignments)
 
 ## Fall 2014
 
