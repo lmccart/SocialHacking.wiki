@@ -54,4 +54,4 @@ Auditors are welcome; if you come you should be engaged, but we can’t create a
 
 ## Previous Iterations
 
-* [Complete Fall 2013 Syllabus](https://github.com/lmccart/AppropriatingInteractionTechnologies/wiki/Fall-2013)
+* [Complete Fall 2013 Syllabus](https://github.com/lmccart/AppropriatingInteractionTechnologies/wiki/Fall-2013-Syllabus)
