@@ -2,6 +2,7 @@
 
 This task will get you warmed up for the class, and will involve some creative brainstorming and a little preparation. Please click the link next to your name below, and follow the instructions to complete the assignment. We estimate it will take you 30 minutes, though you may choose to spend up to a couple hours if you like. **It is due at the beginning of the first class on 1/27. Please get started early and plan ahead in case you have questions.**
 
+#### Assignment links
 * Zoe Bachman
 * Crystal Brusch
 * Danara Sarioglu 
