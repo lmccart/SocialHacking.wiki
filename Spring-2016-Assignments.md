@@ -20,7 +20,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Skylar Jessen
 * Yuan Gao
 
-#### Waiting List
+#### Waiting list
 (You are not required to do the assignment, and we may not have time to review in class if you do, but it certainly wouldn't hurt to get you thinking in case you do end up in the class.)
 * Danielle Butler 
 * Renata De Carvalho Gaui 
