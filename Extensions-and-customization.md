@@ -57,6 +57,7 @@
 	* [Julius von Bismarck, Top Shot Helmet](http://juliusvonbismarck.com/bank/index.php?/projects/topshot-helmet/)
 	* [Micha Cardenas, Becoming Dragon](http://transreal.org/category/becoming-dragon/)
 	* [Decelerator Helmet](https://vimeo.com/53464059)
+        * [Life in Mono](http://www.wesleygoatley.com/life-in-mono/), Wesley Goatley
 * Connecting people in a way they might not normally be connected
 	* [Brian House, Tanglr](http://brianhouse.net/works/tanglr/)
 	* [Jonas Lund, We See In Every Direction](http://jonaslund.biz/works/we-see-in-every-direction/)
