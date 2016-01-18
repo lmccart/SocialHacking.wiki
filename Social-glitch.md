@@ -36,5 +36,3 @@
         * [Mark Lombardi on wikipedia](http://en.wikipedia.org/wiki/Mark_Lombardi)
         * [Mark Lombardi article](http://socks-studio.com/2012/08/22/mark-lombardi/)
         * [technical flowcharts](http://en.wikipedia.org/wiki/File:Activity_conducting.svg)
-    * Chicken Chicken Chicken
-        * Doug Zongker: [paper](https://isotropic.org/papers/chicken.pdf) and [video](https://www.youtube.com/watch?v=yL_-1d9OSdk)
