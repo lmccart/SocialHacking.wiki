@@ -3,30 +3,30 @@
 This task will get you warmed up for the class, and will involve some creative brainstorming and a little preparation. Please click the link next to your name below, and follow the instructions to complete the assignment. We estimate it will take you 30 minutes, though you may choose to spend up to a couple hours if you like. These links will probably work best in Chrome browser. **It is due at the beginning of the first class on 1/27. Please get started early and plan ahead in case you have questions.**
 
 #### Assignment links
-* Zoe Bachman - http://glitchat.meteor.com/zoe-b
+* Zoe Bachman - http://glitchat.meteor.com/setup/zoe-b
 * Crystal Brusch - https://socialhacking.herokuapp.com/iffacethenthat/#crystal-b
 * Danara Sarioglu - https://socialhacking.herokuapp.com/soundboard/#danara-s
 * EunJee Kim - http://socialhacking.herokuapp.com/profile/
-* Izzy Donlon - http://glitchat.meteor.com/izzy-d
+* Izzy Donlon - http://glitchat.meteor.com/setup/izzy-d
 * Jamal Combs - https://socialhacking.herokuapp.com/iffacethenthat/#jamal-c
 * Jen Kagan - https://socialhacking.herokuapp.com/soundboard/#jen-k
 * Leon Eckert - http://socialhacking.herokuapp.com/profile/
-* Lisa Jamhoury - http://glitchat.meteor.com/lisa-j
+* Lisa Jamhoury - http://glitchat.meteor.com/setup/lisa-j
 * Melanie Hoff - https://socialhacking.herokuapp.com/iffacethenthat/#melanie-h
 * Natalia Cabrera - https://socialhacking.herokuapp.com/soundboard/#natalia-c
 * Nicola Carpeggiani - http://socialhacking.herokuapp.com/profile/
-* Paula Ceballos Delgado - http://glitchat.meteor.com/paula-d
+* Paula Ceballos Delgado - http://glitchat.meteor.com/setup/paula-d
 * Rebecca Lieberman - https://socialhacking.herokuapp.com/iffacethenthat/#rebecca-l
 * Skylar Jessen - https://socialhacking.herokuapp.com/soundboard/#skylar-j
 * Yuan Gao - http://socialhacking.herokuapp.com/profile/
 
 #### Waiting list
 (You are not required to do the assignment, and we may not have time to review in class if you do, but it certainly wouldn't hurt to get you thinking in case you do end up in the class.)
-* Danielle Butler - http://glitchat.meteor.com/danielle-b
+* Danielle Butler - http://glitchat.meteor.com/setup/danielle-b
 * Renata De Carvalho Gaui - https://socialhacking.herokuapp.com/iffacethenthat/#renata-g
 * Osama Sehgol - https://socialhacking.herokuapp.com/soundboard/#osama-s
 * Wippy Sirikolkarn - http://socialhacking.herokuapp.com/profile/
-* Julian K Hyde - http://glitchat.meteor.com/julian-h
+* Julian K Hyde - http://glitchat.meteor.com/setup/julian-h
 
 ##Assignment 1
 
