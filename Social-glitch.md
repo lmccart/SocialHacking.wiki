@@ -1,3 +1,10 @@
+Some links from discussion in class:
+
+* [Social Anxiety: Why Artist Amalia Ulman's Fake "Middlebrow" Instagram Is No Different From Yours](http://www.thefader.com/2014/11/07/social-anxiety-why-amalia-ulmans-middlebrow-instagram-feed-is-no-different-from-yours)
+* [AMALIA ULMAN: EXCELLENCES & PERFECTIONS](http://www.newmuseum.org/exhibitions/view/amalia-ulman-excellences-perfections)
+* [Essena O'Neill quits Instagram claiming social media 'is not real life'](http://www.theguardian.com/media/2015/nov/03/instagram-star-essena-oneill-quits-2d-life-to-reveal-true-story-behind-images)
+* [Instagram Star Essena O’Neill Breaks Her Silence on Quitting Social Media](http://time.com/4167856/essena-oneill-breaks-silence-on-quitting-social-media/)
+
 * What spaces are social? What are rules? How do we test them? What happens when we don’t follow them? How do we misinterpret each other? Failures, communication breakdowns and arguments, ambiguity?
 * Breaching experiments, sociology, Garfinkel, Goffman, and Milgram
     * [Harold Garfinkel](http://en.wikipedia.org/wiki/Harold_Garfinkel) 
