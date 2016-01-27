@@ -39,5 +39,6 @@
 
 Some links from discussion in class:
 
+* [Girlfriend, Mother, Professor?](http://opinionator.blogs.nytimes.com/2016/01/25/girlfriend-mother-professor/)
 * [Social Anxiety: Why Artist Amalia Ulman's Fake "Middlebrow" Instagram Is No Different From Yours](http://www.thefader.com/2014/11/07/social-anxiety-why-amalia-ulmans-middlebrow-instagram-feed-is-no-different-from-yours), [AMALIA ULMAN: EXCELLENCES & PERFECTIONS](http://www.newmuseum.org/exhibitions/view/amalia-ulman-excellences-perfections)
 * [Instagram Star Essena O’Neill Breaks Her Silence...](http://time.com/4167856/essena-oneill-breaks-silence-on-quitting-social-media/), [Essena O'Neill quits Instagram...](http://www.theguardian.com/media/2015/nov/03/instagram-star-essena-oneill-quits-2d-life-to-reveal-true-story-behind-images)
