@@ -1,8 +1,3 @@
-Some links from discussion in class:
-
-* [Social Anxiety: Why Artist Amalia Ulman's Fake "Middlebrow" Instagram Is No Different From Yours](http://www.thefader.com/2014/11/07/social-anxiety-why-amalia-ulmans-middlebrow-instagram-feed-is-no-different-from-yours), [AMALIA ULMAN: EXCELLENCES & PERFECTIONS](http://www.newmuseum.org/exhibitions/view/amalia-ulman-excellences-perfections)
-* [Instagram Star Essena O’Neill Breaks Her Silence...](http://time.com/4167856/essena-oneill-breaks-silence-on-quitting-social-media/), [Essena O'Neill quits Instagram...](http://www.theguardian.com/media/2015/nov/03/instagram-star-essena-oneill-quits-2d-life-to-reveal-true-story-behind-images)
-
 * What spaces are social? What are rules? How do we test them? What happens when we don’t follow them? How do we misinterpret each other? Failures, communication breakdowns and arguments, ambiguity?
 * Breaching experiments, sociology, Garfinkel, Goffman, and Milgram
     * [Harold Garfinkel](http://en.wikipedia.org/wiki/Harold_Garfinkel) 
@@ -41,3 +36,8 @@ Some links from discussion in class:
         * [Mark Lombardi on wikipedia](http://en.wikipedia.org/wiki/Mark_Lombardi)
         * [Mark Lombardi article](http://socks-studio.com/2012/08/22/mark-lombardi/)
         * [technical flowcharts](http://en.wikipedia.org/wiki/File:Activity_conducting.svg)
+
+Some links from discussion in class:
+
+* [Social Anxiety: Why Artist Amalia Ulman's Fake "Middlebrow" Instagram Is No Different From Yours](http://www.thefader.com/2014/11/07/social-anxiety-why-amalia-ulmans-middlebrow-instagram-feed-is-no-different-from-yours), [AMALIA ULMAN: EXCELLENCES & PERFECTIONS](http://www.newmuseum.org/exhibitions/view/amalia-ulman-excellences-perfections)
+* [Instagram Star Essena O’Neill Breaks Her Silence...](http://time.com/4167856/essena-oneill-breaks-silence-on-quitting-social-media/), [Essena O'Neill quits Instagram...](http://www.theguardian.com/media/2015/nov/03/instagram-star-essena-oneill-quits-2d-life-to-reveal-true-story-behind-images)
