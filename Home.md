@@ -3,7 +3,7 @@
 ## Spring 2016
 * [Syllabus](https://github.com/lmccart/AppropriatingInteractionTechnologies/blob/master/readme.md)
 * [Assignments](https://github.com/lmccart/AppropriatingInteractionTechnologies/wiki/Spring-2016-Assignments)
-* [Individual Meetings](https://github.com/lmccart/AppropriatingInteractionTechnologies/wiki/Spring-2016-Meetings)
+* [Individual Meetings](https://github.com/lmccart/SocialHacking/wiki/Individual-Meetings)
 
 ## Fall 2014
 
