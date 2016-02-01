@@ -1,3 +1,5 @@
+The individual meetings are a time to get feedback and help with your ideas and projects. You are welcome to discuss the week's assignment specifically or your work at large. We can address both conceptual and technical strategies. You may also sign up for normal office hours with [us](https://calendar.google.com/calendar/selfsched?sstoken=UUZDZnctNVhINm91fGRlZmF1bHR8MjVjZDI3ODE2NTBmMWIxZmQ1MDRhZDljYWRmN2FjYjk) or [residents](https://itp.nyu.edu/inwiki/) if you'd like further help.
+
 ## 2/10
 
 **Kyle**
