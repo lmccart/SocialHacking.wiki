@@ -36,4 +36,4 @@ This task will get you warmed up for the class, and will involve some creative b
 5. Recreate [I will talk with anyone](http://visitsteve.com/made/talkwithanyone/) with some of your personal flavor. Add documentation of your recreation below.
 
 ### Work
-* name - [assignment documentation](http://)
+* Rebecca - [I will send you a picture of my face](http://www.peachriot.com/week-1-i-will-send-you-a-picture-of-my-face/)
