@@ -37,6 +37,7 @@ This task will get you warmed up for the class, and will involve some creative b
 
 ### Work
 * Rebecca - [I will send you a picture of my face](http://www.peachriot.com/week-1-i-will-send-you-a-picture-of-my-face/)
+    * [Giorgio Agamben on the Face](https://drive.google.com/file/d/0B9tyIRZ76JCdcTdKeGViaDRxRDg/view?usp=sharing)
 * Natalia - [I Hate Selfies] (http://www.nataliacabrera.com/itp/2016/02/02/i-hate-selfies/)
 * Lisa - [The best thing](http://lmj.io/the-internet-the-best-and-worst-thing/)
 * Isabel - [banned from tinder] (http://www.isabel-donlon.com/blob/2016/02/03/walking-on-the-wild-side-a-tinder-journey/)
