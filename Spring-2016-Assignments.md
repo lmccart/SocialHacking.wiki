@@ -49,7 +49,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Melanie - [Tell Me What To Say To Strangers] (http://www.artdelicorp.com/2016/02/03/tell-me-what-to-say-to-
 strangers/)
 * Leon - [tune into public] (https://www.youtube.com/watch?v=i72TNXz4eOE)
-
+* Danara - [Draw Me for Free] (http://danaras.com/itp/draw-me-for-free/)
 
 ##Assignment 2
 
