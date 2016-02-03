@@ -57,5 +57,5 @@ strangers/)
 1. Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
 2. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
 3. Complete one of the following projects and add documentation of your work below:
-	* Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one day on yourself.
+	* Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one week on yourself.
 	* Creatively misuse an existing API in order to reveal something about the service.
