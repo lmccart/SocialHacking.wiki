@@ -40,6 +40,8 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
    * Automating People 
     * [Somebody](http://somebodyapp.com/) by Miranda July
     * Mechanical Turk
+        * [Befnoed](http://0100101110101101.org/befnoed/), Eva and Franco Mattes
+        * [Turkopticon](https://turkopticon.ucsd.edu/)
         * [Social Turkers](http://socialturkers.com/)
         * [Laborers of Love](http://jeffish.com/projects/laborers_of_love.html)
         * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
@@ -68,6 +70,8 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [Search by image](http://vimeo.com/34949864)
        * [Google Translate](http://www.penacosta.com/163814/1231921/gallery/gaagoo-translate-singer)
        * [GWEI](http://www.gwei.org/index.php)
+   * Quantified Self
+       * [unfitbits](http://www.unfitbits.com/)
    * Other automation
        * http://rhizome.org/editorial/2013/apr/9/queer-history-computing-part-three/
        * [personal heroes](http://www.fastcompany.com/3047850/app-economy/personalheroes-wants-to-bring-a-kindness-score-to-the-sharing-economy) - app for tracking kindness
