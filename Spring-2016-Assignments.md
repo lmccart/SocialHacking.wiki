@@ -43,3 +43,4 @@ This task will get you warmed up for the class, and will involve some creative b
 * Jamal - [I Will Build With Anyone] (https://jamalcombs.wordpress.com/2016/02/03/steve-lambert-recreated-i-will-talk-to-anyone/)
 * Zoe - [I Will Share My Location With Anyone] (http://www.zoebachman.net/itp/?p=470)
 * EunJee(Joy) - [I Will Share My Photos With Anyone] (http://eunjee-kim.com/2016/02/02/i-will-share-with-anyone/)
+* Skylar - [I just need someone to...] (http://www.skylarjessen.com/socialhacking/2016/2/2/i-just-need-someone-to)
