@@ -41,20 +41,19 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
     * [Somebody](http://somebodyapp.com/) by Miranda July
     * Mechanical Turk
         * [Social Turkers](http://socialturkers.com/)
-        * [Laborers of Love](http://www.jeffcrouse.info/project/laborers_of_love.html)
+        * [Laborers of Love](http://jeffish.com/projects/laborers_of_love.html)
         * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
-	* [Task Rabbit](http://taskrabbit.com)
-		* [Task Rabbit example](http://blog.taskrabbit.com/2014/10/07/task-of-the-week-hand-write-thank-you-cards-i-just-had-a-baby/)
+	* [Task Rabbit](http://taskrabbit.com) "hand-write-thank-you-cards-i-just-had-a-baby"
 	* [Gigwalk](http://gigwalk.com/)
-	* [AirBnb](www.airbnb.com)
-	* [Craigslist](craigslist.org)
+	* [AirBnb](http://www.airbnb.com)
+	* [Craigslist](http://craigslist.org)
    * Foursquare
        * [Hell is other people](http://hell.j38.net/)
-       * http://avoidhumans.com
-       * [Girls around me](http://girlsaround.me/)
+       * [Avoid Humans](http://avoidhumans.com)
+       * [Girls around me](http://bits.blogs.nytimes.com/2012/03/30/girls-around-me-ios-app-takes-creepy-to-a-new-level/) (original site at http://girlsaround.me/ is now unavailable)
        * [Please rob me](http://pleaserobme.com/)
    * Dating
-       * https://github.com/shawn-simon/OkCupid
+       * https://www.npmjs.com/package/okcupidjs
        * [A More Perfect Union](http://music.columbia.edu/~luke/projects/index.shtml?id=perfect)
        * [Romantimatic](http://romantimatic.com/) and [BroApp](http://jezebel.com/i-tried-broapp-and-it-did-not-turn-me-into-an-awesome-b-1536966006) for automating romantic interaction
    * SMS
@@ -72,7 +71,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
    * Other automation
        * http://rhizome.org/editorial/2013/apr/9/queer-history-computing-part-three/
        * [personal heroes](http://www.fastcompany.com/3047850/app-economy/personalheroes-wants-to-bring-a-kindness-score-to-the-sharing-economy) - app for tracking kindness
-       * [Pizza Party](http://www.coryarcangel.com/things-i-made/pizzaparty/)
+       * [Pizza Party](http://www.coryarcangel.com/things-i-made/code-pizza-party/)
        * [Self Portrait Bot](http://stfj.net/index2.php?project=art/2008/Self-Portrait%20Bot)
        * [DanmatsuMouse](http://exonemo.com/DanmatsuMouse/indexE.html)
        * [DesktopBAM](http://www.youtube.com/watch?v=p9gTcP5aIkA)
