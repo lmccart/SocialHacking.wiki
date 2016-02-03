@@ -49,6 +49,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
 	* [Gigwalk](http://gigwalk.com/)
 	* [AirBnb](http://www.airbnb.com)
 	* [Craigslist](http://craigslist.org)
+	* [Twitch plays Pokémon](https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon) (other crowdsourcing)
    * Foursquare
        * [Hell is other people](http://hell.j38.net/)
        * [Avoid Humans](http://avoidhumans.com)
