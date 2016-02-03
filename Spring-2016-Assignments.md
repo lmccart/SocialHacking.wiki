@@ -45,6 +45,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * EunJee(Joy) - [I Will Share My Photos With Anyone] (http://eunjee-kim.com/2016/02/02/i-will-share-with-anyone/)
 * Skylar - [I just need someone to...] (http://www.skylarjessen.com/socialhacking/2016/2/2/i-just-need-someone-to)
 * Jen - [I will talk to anyone who hates law school] (http://www.jkitppit.com/2016/02/03/i-will-talk-to-anyone/)
+* Crystal - [I will take a photo of any piece of sky in the city] (https://www.google.com/maps/d/edit?mid=z1barErBGYb4.kklHg5lNEtCI&usp=sharing)
 
 ##Assignment 2
 
