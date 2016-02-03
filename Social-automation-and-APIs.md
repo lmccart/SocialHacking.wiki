@@ -123,8 +123,8 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * https://github.com/trek/lonely_coder - ruby scraper interface
        * https://www.npmjs.com/package/okcupidjs - nodejs scraper / automated message sender interface
    * Computer interaction
-       * [RobotDemo source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/RobotDemo) - using the java robot to type and move the mouse
-       * [EmojiPaster source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/EmojiPaster) - using the java robot to paste text
+       * [RobotDemo source](https://github.com/lmccart/SocialHacking/tree/master/RobotDemo) - using the java robot to type and move the mouse
+       * [EmojiPaster source](https://github.com/lmccart/SocialHacking/tree/master/EmojiPaster) - using the java robot to paste text
 	* [phantom.js](http://phantomjs.org/)
 
 ## MTurk Farm and discussion
