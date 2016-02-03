@@ -96,15 +96,14 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
    * Google scripting
        * http://www.google.com/script/start/
        * [InboxUnread source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/InboxUnread)
-   * OAuth 1.0
+   * openFrameworks
        * https://github.com/bakercp/ofxOAuth - an OF OAuth 1.0 system (via liboauth) with pin-less verification via a mini callback server Examples for Twitter, Tumblr, Vimeo, Fitbit, etc.
+       * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter) (ancient, just for reference)
+       * https://github.com/drewvergara/ofxTwitter - implementation of Twitter API with OF
+       * https://github.com/igiso/ofxFacebook - implementation of FB SDK 3.0 with OF
    * Twitter - https://dev.twitter.com
        * [twitter_ebooks](https://github.com/mispy/twitter_ebooks) for building bots
-       * https://github.com/drewvergara/ofxTwitter - implementation of Twitter API with OF
-       * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter)
        * [Processing examples with Twitter4J](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/ProcessingTwitterExamples)
-   * [Facebook](https://developers.facebook.com/)
-       * https://github.com/igiso/ofxFacebook - implementation of FB SDK 3.0 with OF
    * Mechanical Turk
        * [Kitchen Table Coders workshop resouces](http://kitchentablecoders.com/class/2013/08/10/mturk-workshop/)
        * https://github.com/jefftimesten/mturk - nodejs wrapper for MTurk
@@ -122,7 +121,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
 	   * [Python API](https://github.com/Coriou/py-tinder)
    * OkCupid
        * https://github.com/trek/lonely_coder - ruby scraper interface
-       * https://github.com/shawn-simon/OkCupid - nodejs scraper / automated message sender interface
+       * https://www.npmjs.com/package/okcupidjs - nodejs scraper / automated message sender interface
    * Computer interaction
        * [RobotDemo source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/RobotDemo) - using the java robot to type and move the mouse
        * [EmojiPaster source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/EmojiPaster) - using the java robot to paste text
