@@ -41,3 +41,4 @@ This task will get you warmed up for the class, and will involve some creative b
 * Lisa - [The best thing](http://lmj.io/the-internet-the-best-and-worst-thing/)
 * Isabel - [banned from tinder] (http://www.isabel-donlon.com/blob/2016/02/03/walking-on-the-wild-side-a-tinder-journey/)
 * Jamal - [I Will Build With Anyone] (https://jamalcombs.wordpress.com/2016/02/03/steve-lambert-recreated-i-will-talk-to-anyone/)
+*Zoe - [I Will Share My Location With Anyone] (http://www.zoebachman.net/itp/?p=470)
