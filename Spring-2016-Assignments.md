@@ -45,3 +45,11 @@ This task will get you warmed up for the class, and will involve some creative b
 * EunJee(Joy) - [I Will Share My Photos With Anyone] (http://eunjee-kim.com/2016/02/02/i-will-share-with-anyone/)
 * Skylar - [I just need someone to...] (http://www.skylarjessen.com/socialhacking/2016/2/2/i-just-need-someone-to)
 * Jen - [I will talk to anyone who hates law school] (http://www.jkitppit.com/2016/02/03/i-will-talk-to-anyone/)
+
+##Assignment 2
+
+1. Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
+2. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
+3. Complete one of the following projects and add documentation of your work below:
+	* Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one day on yourself.
+	* Creatively misuse an existing API in order to reveal something about the service.
