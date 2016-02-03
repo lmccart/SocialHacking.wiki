@@ -40,3 +40,4 @@ This task will get you warmed up for the class, and will involve some creative b
 * Natalia - [I Hate Selfies] (http://www.nataliacabrera.com/itp/2016/02/02/i-hate-selfies/)
 * Lisa - [The best thing](http://lmj.io/the-internet-the-best-and-worst-thing/)
 * Isabel - [banned from tinder] (http://www.isabel-donlon.com/blob/2016/02/03/walking-on-the-wild-side-a-tinder-journey/)
+* Jamal - [I Will Build With Anyone] (https://jamalcombs.wordpress.com/2016/02/03/steve-lambert-recreated-i-will-talk-to-anyone/)
