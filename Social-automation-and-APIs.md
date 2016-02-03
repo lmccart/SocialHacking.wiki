@@ -101,7 +101,8 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter) (ancient, just for reference)
        * https://github.com/drewvergara/ofxTwitter - implementation of Twitter API with OF
        * https://github.com/igiso/ofxFacebook - implementation of FB SDK 3.0 with OF
-   * Twitter - https://dev.twitter.com * Twitter console - https://apps.twitter.com/
+   * Twitter - https://dev.twitter.com 
+       * Twitter console - https://apps.twitter.com/
        * Twitter docs - https://dev.twitter.com/rest/public
        * twit node module - https://github.com/ttezel/twit
        * node.js - https://nodejs.org/en/
