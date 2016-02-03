@@ -50,6 +50,8 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
 	* [AirBnb](http://www.airbnb.com)
 	* [Craigslist](http://craigslist.org)
 	* [Twitch plays Pokémon](https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon) (other crowdsourcing)
+	* Pulling selfies from Instagram and analyzing them: http://selfiecity.net/
+	* [Picture Sky](http://www.gravitytrap.com/artwork/picture-sky) by Karolina Sobecka
    * Foursquare
        * [Hell is other people](http://hell.j38.net/)
        * [Avoid Humans](http://avoidhumans.com)
@@ -65,8 +67,10 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [Rejection Line](http://rejectionline.com/), Jonah and Chelsea Peretti 2001
    * Death
        * [Fatalatour](http://fatalatour.com)
-   * Amazon
+   * Amazon / Online shopping
        * [Other People Also Bought](http://otherpeoplealsobought.com/)
+       * [Amazon Random Shopper](http://tinysubversions.com/2012/11/amazon-random-shopper/) by Darius Kazemi
+       * [Random Darknet Shopper](http://hyperallergic.com/174827/art-bot-buys-drugs-tests-the-bounds-of-consciousness/)
    * Google
        * [Search by image](http://vimeo.com/34949864)
        * [Google Translate](http://www.penacosta.com/163814/1231921/gallery/gaagoo-translate-singer)
