@@ -92,7 +92,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [www.kimonolabs.com](http://www.kimonolabs.com/) - easy tool for turning any website into an API
        * [temboo.com](http://temboo.com) - simple APIs for many services in many languages
        * [IFTTT](https://ifttt.com/channels)
-	       * https://github.com/cido/ifttt-channel-extensions - create custom IFTTT channels
+	       * [Maker channel](https://ifttt.com/maker)
    * Google scripting
        * http://www.google.com/script/start/
        * [InboxUnread source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/InboxUnread)
