@@ -21,7 +21,7 @@ The time and person you are meeting with will rotate each time.
 * 5:00 Nicola
 
 **Sam**
-* 3:20 Paula
+* 3:20 Osama
 * 3:40 Rebecca
 * 4:00 Skylar
 * 4:20 Yuan
