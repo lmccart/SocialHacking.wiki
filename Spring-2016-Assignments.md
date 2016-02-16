@@ -25,7 +25,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Wippy Sirikolkarn - http://socialhacking.herokuapp.com/profile/
 * Julian K Hyde - http://glitchat.meteor.com/setup/julian-h
 
-##Assignment 1
+##Assignment 1 (DUE 2/3)
 
 1. Sign up for the [google group mailing list](https://groups.google.com/forum/#!forum/social-hacking) (1 min)
 2. Sign up [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome) (as a worker). (5 min)
@@ -48,7 +48,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Leon - [tune into public] (https://www.youtube.com/watch?v=i72TNXz4eOE)
 * Danara - [Draw Me for Free] (http://danaras.com/itp/draw-me-for-free/)
 
-##Assignment 2
+##Assignment 2 (DUE 2/17)
 
 1. Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
 2. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
@@ -59,7 +59,7 @@ This task will get you warmed up for the class, and will involve some creative b
 ### Work
 * Name - [documentation](http://)
 
-##Assignment 3
+##Assignment 3 (DUE 3/2)
 
 1. Read [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
 2. Create an extension for someone else (a specific person). Two options:
