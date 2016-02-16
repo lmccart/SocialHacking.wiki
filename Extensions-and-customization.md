@@ -4,7 +4,6 @@
 * Joanne McNeil [the dream must be continuous](http://www.joannemcneil.com/the-dream-must-be-continuous/)
 
 ## Examples
-* https://github.com/witch-house/pronoun.is
 * Assistive technology
 	* [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
 	* [Accessible Icon](http://www.accessibleicon.org/) by Sara Hendren
@@ -37,6 +36,7 @@
 	* [Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI) by Kelly Dobson
 	* [Nomadic Mosque](http://www.azraaksamija.net/nomadic-mosque/)
 	* [Alternatives for Urination](http://zonezerozerostudio.com/urination) by Jae Rhim Lee
+        * [pronoun.is](https://github.com/witch-house/pronoun.is)
 * Augmenting conversation
 	* [Can we talk?](https://vimeo.com/27421540) by Zach Gage
 	* [us+](https://vimeo.com/81903116)  by Lauren McCarthy and Kyle McDonald
