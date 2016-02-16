@@ -49,7 +49,6 @@
 	* [Marc Owens, Virtual Transgender Suit](http://www.marcowens.co.uk/Virtual-Transgender-Suit)
 	* [Jonas Loh, Amae Apparatus](http://www.herrloh.de/amaeapparatus.php)
 	* [Gerard Rallo, Devices for Mindless Communication](http://www.creativeapplications.net/objects/devices-for-mindless-communication-objects/)
-        * [The Likeable Constitution](http://thelikeableconstitution.com/), Mike Lacher 2011
 * Communicate / share your experience with others
 	* [MIT, Age Suit](http://ablersite.org/2011/10/01/agnes-the-age-suit/?)
 	* [Sputniko, Menstruation Machine](http://www.di10.rca.ac.uk/hiromiozaki/menstruation-machine.html)
