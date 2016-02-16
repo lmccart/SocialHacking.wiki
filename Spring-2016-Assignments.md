@@ -19,9 +19,6 @@ This task will get you warmed up for the class, and will involve some creative b
 * Rebecca Lieberman - https://socialhacking.herokuapp.com/iffacethenthat/#rebecca-l
 * Skylar Jessen - https://socialhacking.herokuapp.com/soundboard/#skylar-j
 * Yuan Gao - http://socialhacking.herokuapp.com/profile/
-
-#### Waiting list
-(You are not required to do the assignment, and we may not have time to review in class if you do, but it certainly wouldn't hurt to get you thinking in case you do end up in the class.)
 * Danielle Butler - http://glitchat.meteor.com/setup/danielle-b
 * Renata De Carvalho Gaui - https://socialhacking.herokuapp.com/iffacethenthat/#renata-g
 * Osama Sehgol - https://socialhacking.herokuapp.com/soundboard/#osama-s
@@ -58,3 +55,16 @@ This task will get you warmed up for the class, and will involve some creative b
 3. Complete one of the following projects and add documentation of your work below:
 	* Create an HPI (human programming interface) that allows others to control some aspect of your life. You must run it for one week on yourself.
 	* Creatively misuse an existing API in order to reveal something about the service.
+
+### Work
+* Name - [documentation](http://)
+
+##Assignment 3
+
+1. Read [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
+2. Create an extension for someone else (a specific person). Two options:
+  * Build a browser extension.
+  * Create a physical apparatus/accessory that extends their capabilities or experience in some way.
+
+### Work
+* Name - [documentation](http://)
