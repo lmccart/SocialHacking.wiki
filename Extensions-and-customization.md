@@ -23,6 +23,7 @@
 	* [Handkerchief Code](http://en.wikipedia.org/wiki/Handkerchief_code), [Handkerchief code key](http://www.readingrailmen.net/hanky%20colors.jpg)
 	* [Hobo codes](http://nowiknow.com/wp-content/uploads/1_hobo-code.jpg) and [Hobo QR codes](http://fffff.at/qr-stenciler-and-qr-hobo-codes/)
 	* [Situationist](http://www.designboom.com/technology/benrik-situationist-iphone-app/) and [Inneract](http://inneract.us/)
+        * [Sci-Hub](http://sci-hub.io/)
 * Making the world appear to you the way you want it to be
 	* [Artzilla](http://artzilla.org/)
 	* [Greg Leuch, Shaved Bieber](http://fffff.at/shaved-bieber/)
