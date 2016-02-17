@@ -65,6 +65,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Osama - [mean twitter bot](http://osamasehgol.com/reality-check/)
 * Yuan - [__nova__alto__bot](https://github.com/821760408-sp/__nova__alto__)
 * EunJee - [Twitter Butt](http://eunjee-kim.com/2016/02/17/ttrbutt/)
+* Nicola - [Social Media Tracker](http://www.nicolacarpeggiani.com/?p=415)
 
 ##Assignment 3 (DUE 3/2)
 
