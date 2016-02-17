@@ -60,6 +60,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Rebecca - [Insta Image2Text](http://rlieberman.github.io/InstaImage2Text/)
 * Jamal - [Another Twitter Bot] (https://jamalcombs.wordpress.com/2016/02/17/another-twitter-bot/)
 * Zoe - [Twitter Chat] (http://www.zoebachman.net/itp/?p=555)
+* Jen - [closed data] (http://kaganjd.github.io/closed-data/)
 
 ##Assignment 3 (DUE 3/2)
 
