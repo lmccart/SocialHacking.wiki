@@ -35,7 +35,7 @@
 	* [Peiying Lin, Guiltless Excuses](http://peiyinglin.net/guiltlessexcuses.html)
 	* [Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI) by Kelly Dobson
 	* [Nomadic Mosque](http://www.azraaksamija.net/nomadic-mosque/)
-	* [Alternatives for Urination](http://zonezerozerostudio.com/urination) by Jae Rhim Lee
+	* [Alternatives for Urination](https://web.archive.org/web/20150109025418/http://zonezerozerostudio.com/urination) and [Green Urinal](http://ocw.mit.edu/courses/architecture/4-370-interrogative-design-workshop-fall-2005/projects/jae_rhim_lee.pdf) by Jae Rhim Lee
 	* [pronoun.is](https://github.com/witch-house/pronoun.is)
 * Augmenting conversation
 	* [Can we talk?](https://vimeo.com/27421540) by Zach Gage
