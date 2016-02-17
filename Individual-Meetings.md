@@ -26,7 +26,7 @@ The time and person you are meeting with will rotate each time.
 * 4:00 Skylar
 * 4:20 Yuan
 
-## 2/17
+## 2/24
 
 **Kyle**
 * 3:20 Leon
