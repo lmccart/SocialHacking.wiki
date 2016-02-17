@@ -32,7 +32,7 @@
 	* [MAICgregator](http://maicgregator.org/statement)
         * [gizoogle](http://www.gizoogle.net/)
 * Helping you to fit in
-	* [Peiying Lin, Guiltless Excuses](http://peiyinglin.net/ongoing/guiltless-excuses/)
+	* [Peiying Lin, Guiltless Excuses](http://peiyinglin.net/guiltlessexcuses.html)
 	* [Scream Body](http://www.youtube.com/watch?v=yU2KUMKsGNI) by Kelly Dobson
 	* [Nomadic Mosque](http://www.azraaksamija.net/nomadic-mosque/)
 	* [Alternatives for Urination](http://zonezerozerostudio.com/urination) by Jae Rhim Lee
