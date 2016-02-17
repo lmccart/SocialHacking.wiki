@@ -63,6 +63,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Skylar - [FODA] (http://www.skylarjessen.com/socialhacking/2016/2/16/assignment-2)
 * Jamal - [Another Twitter Bot] (https://jamalcombs.wordpress.com/2016/02/17/another-twitter-bot/)
 * Osama - [mean twitter bot](http://osamasehgol.com/reality-check/)
+* Yuan - [__nova__alto__bot](https://github.com/821760408-sp/__nova__alto__)
 
 ##Assignment 3 (DUE 3/2)
 
