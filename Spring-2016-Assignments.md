@@ -58,6 +58,7 @@ This task will get you warmed up for the class, and will involve some creative b
 
 ### Work
 * Rebecca - [Insta Image2Text](http://rlieberman.github.io/InstaImage2Text/)
+* Jamal - [Another Twitter Bot] (https://jamalcombs.wordpress.com/2016/02/17/another-twitter-bot/)
 
 ##Assignment 3 (DUE 3/2)
 
