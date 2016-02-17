@@ -62,6 +62,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Zoe - [Twitter Chat] (http://www.zoebachman.net/itp/?p=555)
 * Jen - [closed data] (http://kaganjd.github.io/closed-data/)
 * Skylar - [FODA] (http://www.skylarjessen.com/socialhacking/2016/2/16/assignment-2)
+* Nicola - [Social Media Tracker] (http://www.nicolacarpeggiani.com/?p=415)
 
 ##Assignment 3 (DUE 3/2)
 
