@@ -79,3 +79,4 @@
 * [Chrome extension developers’ guide](http://developer.chrome.com/extensions/devguide.html)
 * [Gmail API library](https://github.com/KartikTalwar/gmail.js)
 * [Publishing your extension](https://developers.google.com/chrome/web-store/docs/publish)
+* [Chrome extension notes and examples](http://shiffman.github.io/A2Z-F15/week10/notes.html), Dan Shiffman
