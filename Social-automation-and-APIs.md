@@ -102,6 +102,7 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [temboo.com](http://temboo.com) - simple APIs for many services in many languages
        * [IFTTT](https://ifttt.com/channels)
 	       * [Maker channel](https://ifttt.com/maker)
+       * [working with APIs: notes and examples](http://shiffman.github.io/A2Z-F15/week4/notes.html), Dan Shiffman
    * Google scripting
        * http://www.google.com/script/start/
        * [InboxUnread source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/InboxUnread)
@@ -118,6 +119,9 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [twitter_ebooks](https://github.com/mispy/twitter_ebooks) for building bots
        * [keytweeter source](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/keytweeter)
        * [Processing examples with Twitter4J](https://github.com/lmccart/AppropriatingInteractionTechnologies/tree/master/ProcessingTwitterExamples)
+       * [Twitter bot videos with NodeJS](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6atTSxoRiVnSuOn6JHnq2yV), Dan Shiffman
+       * [Twitter bot notes](http://shiffman.github.io/A2Z-F15/week9/notes.html), Dan Shiffman
+     
    * Mechanical Turk
        * [Kitchen Table Coders workshop resouces](http://kitchentablecoders.com/class/2013/08/10/mturk-workshop/)
        * https://github.com/jefftimesten/mturk - nodejs wrapper for MTurk
