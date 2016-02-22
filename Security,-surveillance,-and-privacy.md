@@ -67,6 +67,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* [Firesheep](https://en.wikipedia.org/wiki/Firesheep)
 	* [Immersion](https://immersion.media.mit.edu/)
 	* [ghostery](https://www.ghostery.com/en/)
+	* [Graphing when your Facebook friends are awake](https://defaultnamehere.tumblr.com/post/139351766005/graphing-when-your-facebook-friends-are-awake)
 
 ## Readings
 * [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these) - A tour through some of the art inspired by America’s obsession with enemies-within.
