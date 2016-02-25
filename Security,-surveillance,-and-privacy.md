@@ -82,7 +82,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 * [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
   * Unclaimed
 * [Living offline without being tracked](http://www.fastcompany.com/3019847/think-you-can-live-offline-without-being-tracked-heres-what-it-takes)
-  * Unclaimed
+  * Osama Sehgol
 * [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) +[video](http://www.youtube.com/watch?v=pbxaA6B8tfc)
   * Unclaimed
 * [Security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [Trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
