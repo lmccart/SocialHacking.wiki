@@ -70,20 +70,35 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* [Graphing when your Facebook friends are awake](https://defaultnamehere.tumblr.com/post/139351766005/graphing-when-your-facebook-friends-are-awake)
 
 ## Readings
-* [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these) - A tour through some of the art inspired by America’s obsession with enemies-within.
-* [Art, Activism, and CCTV, Joanne McNeil](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
-* [To Infect and Protect](http://www.youtube.com/watch?v=b0w36GAyZIA) - Jacob Appelbaum at 30c3, and [transcription](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html)
+
+* [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these)
+  * Unclaimed
+* [Art, Activism, and CCTV](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
+  * Unclaimed
+* [To Infect and Protect](http://www.youtube.com/watch?v=b0w36GAyZIA) +[transcription](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html)
+  * Unclaimed
 * [Social dark matter](http://www.ribbonfarm.com/2013/03/22/social-dark-matter-on-seeing-and-being-seen/)
+  * Unclaimed
 * [Steve Mann](http://spectrum.ieee.org/geek-life/profiles/steve-mann-my-augmediated-life)
+  * Unclaimed
 * [Living offline without being tracked](http://www.fastcompany.com/3019847/think-you-can-live-offline-without-being-tracked-heres-what-it-takes)
+  * Unclaimed
 * [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) and http://www.youtube.com/watch?v=pbxaA6B8tfc
-* Bruce Schneier [security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
-* Bruce Schneier [privacy salience and social networking sites](https://www.schneier.com/crypto-gram-0908.html#2) and [privacy and control](https://www.schneier.com/crypto-gram-1004.html#1)
+  * Unclaimed
+* [Security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [Trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
+  * Unclaimed
+* [Privacy salience and social networking sites](https://www.schneier.com/crypto-gram-0908.html#2) and [Privacy and control](https://www.schneier.com/crypto-gram-1004.html#1)
+  * Unclaimed
 * [The flawed psychology of government mass surveillance](http://www.theguardian.com/science/head-quarters/2013/aug/26/nsa-gchq-psychology-government-mass-surveillance)
+  * Unclaimed
 * [You don’t want your privacy: Disney and the meat space data race](http://gigaom.com/2014/01/18/you-dont-want-your-privacy-disney-and-the-meat-space-data-race/)
+  * Unclaimed
 * [The Male Gazed](https://modelviewculture.com/pieces/the-male-gazed), Kate Losse
+  * Unclaimed
 * [When does surveillance art cross the line?](http://www.artnews.com/2014/09/09/privacy-and-surveillance-art/)
+  * Unclaimed
 * [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/)
+  * Unclaimed
 
 Retired readings:
 
