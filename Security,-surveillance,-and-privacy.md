@@ -75,7 +75,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
   * Unclaimed
 * [Art, Activism, and CCTV](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
   * Unclaimed
-* [To Infect and Protect](http://www.youtube.com/watch?v=b0w36GAyZIA) +[transcription](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html)
+* [To Infect and Protect](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html) +[video](http://www.youtube.com/watch?v=b0w36GAyZIA)
   * Unclaimed
 * [Social dark matter](http://www.ribbonfarm.com/2013/03/22/social-dark-matter-on-seeing-and-being-seen/)
   * Unclaimed
@@ -83,7 +83,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
   * Unclaimed
 * [Living offline without being tracked](http://www.fastcompany.com/3019847/think-you-can-live-offline-without-being-tracked-heres-what-it-takes)
   * Unclaimed
-* [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) and http://www.youtube.com/watch?v=pbxaA6B8tfc
+* [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) +[video](http://www.youtube.com/watch?v=pbxaA6B8tfc)
   * Unclaimed
 * [Security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [Trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
   * Unclaimed
