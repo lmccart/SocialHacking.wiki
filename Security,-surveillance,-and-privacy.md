@@ -86,7 +86,7 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 * [What’s in a name?](http://events.ccc.de/congress/2011/Fahrplan/events/4713.en.html) +[video](http://www.youtube.com/watch?v=pbxaA6B8tfc)
   * Melanie + Leon
 * [Security vs privacy](https://www.schneier.com/crypto-gram-0802.html#1) and [Trading security for convenience](https://www.schneier.com/crypto-gram-1306.html#3)
-  * Unclaimed
+  * Skylar + Joy
 * [Privacy salience and social networking sites](https://www.schneier.com/crypto-gram-0908.html#2) and [Privacy and control](https://www.schneier.com/crypto-gram-1004.html#1)
   * Unclaimed
 * [The flawed psychology of government mass surveillance](http://www.theguardian.com/science/head-quarters/2013/aug/26/nsa-gchq-psychology-government-mass-surveillance)
@@ -94,11 +94,11 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 * [You don’t want your privacy: Disney and the meat space data race](http://gigaom.com/2014/01/18/you-dont-want-your-privacy-disney-and-the-meat-space-data-race/)
   * Unclaimed
 * [The Male Gazed](https://modelviewculture.com/pieces/the-male-gazed), Kate Losse
-  * Unclaimed
+  * Yuan + Jen
 * [When does surveillance art cross the line?](http://www.artnews.com/2014/09/09/privacy-and-surveillance-art/)
-  * Unclaimed
+  * Jamal + Izzy
 * [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/)
-  * Unclaimed
+  * Zoe + Nicola + Rebecca
 
 Retired readings:
 
