@@ -80,6 +80,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Osama - [video over extension - didn't work](http://www.osamasehgol.com/extension/)
 * EunJee - [TEXT](http://eunjee-kim.com/2016/03/02/chrome-extension/)
 * Crystal - [Flood Risk!!!](https://github.com/crystal-b/socialHacking/tree/master/project2)
+* Melanie - [DECODELIA](http://www.artdelicorp.com/2016/03/01/decodelia/)
 
 ##Assignment 4 (DUE 3/23)
 
