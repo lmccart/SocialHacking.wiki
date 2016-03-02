@@ -79,6 +79,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Leon - [Opinions Are My Own](http://leoneckert.com/opinions-are-my-own.html)
 * Osama - [video over extension - didn't work](http://www.osamasehgol.com/extension/)
 * EunJee - [TEXT](http://eunjee-kim.com/2016/03/02/chrome-extension/)
+* Crystal - [Flood Risk!!!](https://github.com/crystal-b/socialHacking/tree/master/project2)
 
 ##Assignment 4 (DUE 3/23)
 
