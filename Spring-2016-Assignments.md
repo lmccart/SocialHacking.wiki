@@ -82,6 +82,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Crystal - [Flood Risk!!!](https://github.com/crystal-b/socialHacking/tree/master/project2)
 * Melanie - [Decodelia](http://www.artdelicorp.com/2016/03/01/decodelia/)
 * Zoe - [FaceTumblr - didn't work](http://www.zoebachman.net/itp/?p=596)
+* Jamal - [Social Otter] (https://jamalcombs.wordpress.com/2016/03/02/social-otter-extension/)
 
 ##Assignment 4 (DUE 3/23)
 
