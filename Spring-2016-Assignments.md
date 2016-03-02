@@ -85,6 +85,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Jamal - [Social Otter] (https://jamalcombs.wordpress.com/2016/03/02/social-otter-extension/)
 * Jen - [work stop ppclp - not finished](http://www.jkitppit.com/2016/02/25/a-chrome-extension-for-bill-bratton-pat-lynch/)
 * Isabel - [Text2Bling](http://www.isabel-donlon.com/blob/2016/03/02/blingee-is-my-land-of-dreams-my-escape-my-fairytale-magic-glitter/)
+* Nicola - [Salvinator](http://www.nicolacarpeggiani.com/?p=459)
 
 ##Assignment 4 (DUE 3/23)
 
