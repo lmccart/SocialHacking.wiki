@@ -77,6 +77,7 @@ This task will get you warmed up for the class, and will involve some creative b
 ### Work
 * Yuan - [CUMMINGS-IFY](https://chrome.google.com/webstore/detail/cummings-ify/cakebmldecpmpefilkpncjcbabmclicn)
 * Leon - [Opinions Are My Own](http://leoneckert.com/opinions-are-my-own.html)
+* Osama - [video over extension - didn't work](http://www.osamasehgol.com/extension/)
 
 ##Assignment 4 (DUE 3/23)
 
