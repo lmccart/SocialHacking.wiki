@@ -76,3 +76,10 @@ This task will get you warmed up for the class, and will involve some creative b
 
 ### Work
 * Yuan - [CUMMINGS-IFY](https://chrome.google.com/webstore/detail/cummings-ify/cakebmldecpmpefilkpncjcbabmclicn)
+
+##Assignment 4 (DUE 3/23)
+
+Either: 
+
+1. Hack or surveil someone for the purpose of improving your relationship with them in some way.
+2. Collect a specific piece of information from 100 people without their knowledge, and creatively document all the information you collected.
