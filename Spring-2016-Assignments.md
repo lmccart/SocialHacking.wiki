@@ -106,7 +106,7 @@ Either:
 
 ## Assignment 5 (DUE 4/6)
 
-In pairs of two, create an experience or performance for the class to participate in. It can be whatever duration you like, but a good target is 10 minutes. Things to think about:
+In pairs of two, create an experience or performance for the class to participate in. It can be up to 10 minutes. Things to think about:
 
 * Thinking back to week one, what are the social expectations, rituals, patterns, rules we have in this space and situation? What roles do we play? What happens when these things are broken, misinterpreted, changed?
 * How we might automate and control each other or the services we use in here?
