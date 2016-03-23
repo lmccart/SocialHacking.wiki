@@ -95,4 +95,4 @@ Either:
 2. Collect a specific piece of information from 100 people without their knowledge, and creatively document all the information you collected.
 
 #### Work
-* Name - [link](http://)
+* Leon Eckert - description coming soon: [100 Air Poems](http://leoneckert.com/grandcentral_100) and [the code](https://github.com/leoneckert/air-poems/blob/master/air_poem.py)
