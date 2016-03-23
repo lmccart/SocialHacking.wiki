@@ -97,4 +97,4 @@ Either:
 #### Work
 * Leon Eckert - description coming soon: [100 Air Poems](http://leoneckert.com/grandcentral_100) and [the code](https://github.com/leoneckert/air-poems/blob/master/air_poem.py)
 * Jen - [explanation](https://github.com/kaganjd/databasing-the-homeless) and [sketch](http://kaganjd.github.io/databasing-the-homeless/)
-* Rebecca - Mirror Interiors [http://www.peachriot.com/assignment-4-mirror-interiors/]
+* Rebecca - [Mirror Interiors] (http://www.peachriot.com/assignment-4-mirror-interiors/)
