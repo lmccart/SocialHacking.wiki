@@ -101,3 +101,4 @@ Either:
 * Skylar - [Face to Face Mode] (http://www.skylarjessen.com/socialhacking/2016/3/23/assignment-4)
 * Nicola - [Trump Supporters Research] (http://www.nicolacarpeggiani.com/?p=471)
 * Zoe - [Vetting - emailed in] 
+* Yuan - [work in progress] (https://soundcloud.com/user-605373966/sets/si-a-wei-o)
