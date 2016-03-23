@@ -29,7 +29,7 @@
     * [Pure](http://www.getpure.org/en/)
     * [Color](http://mashable.com/2012/10/17/color-shuts-down/)
   * Social Improvement
-    * **[good2go: consensual sex]**(http://www.slate.com/blogs/xx_factor/2014/09/29/good2go_a_new_app_for_consenting_to_sex.html) - [banned from app store](http://www.slate.com/blogs/xx_factor/2014/10/07/good2go_shuts_down_apple_says_no_to_the_consensual_sex_app.html) for objectionable content
+    * **[good2go: consensual sex](http://www.slate.com/blogs/xx_factor/2014/09/29/good2go_a_new_app_for_consenting_to_sex.html)** - [banned from app store](http://www.slate.com/blogs/xx_factor/2014/10/07/good2go_shuts_down_apple_says_no_to_the_consensual_sex_app.html) for objectionable content
     * [Refresh.io](http://refresh.io)
     * [Couple](http://couple.me/)
     * [Kahnoodle](https://www.kahnoodle.com)
