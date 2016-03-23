@@ -102,3 +102,4 @@ Either:
 * Nicola - [Trump Supporters Research] (http://www.nicolacarpeggiani.com/?p=471)
 * Zoe - [Vetting - emailed in] 
 * Yuan - [work in progress] (https://soundcloud.com/user-605373966/sets/si-a-wei-o)
+* Jamal & Osama - [kittens](http://www.osamasehgol.com/kittens)
