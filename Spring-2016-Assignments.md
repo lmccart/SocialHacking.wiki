@@ -117,3 +117,6 @@ In pairs of two, create an experience or performance for the class to participat
 * What is the role of the audience members? What is the relationship between you as the leaders of the experience/performance and the rest of us?
 
 For next week, prepare a short writeup of what you're going to do for the one-on-one meetings.
+
+### Partners
+* name - name
