@@ -29,7 +29,7 @@
     * [Pure](http://www.getpure.org/en/)
     * [Color](http://mashable.com/2012/10/17/color-shuts-down/)
   * Social Improvement
-    * [good2go: consensual sex](http://www.slate.com/blogs/xx_factor/2014/09/29/good2go_a_new_app_for_consenting_to_sex.html) - [banned from app store](http://www.slate.com/blogs/xx_factor/2014/10/07/good2go_shuts_down_apple_says_no_to_the_consensual_sex_app.html) for objectionable content
+    * **[good2go: consensual sex]**(http://www.slate.com/blogs/xx_factor/2014/09/29/good2go_a_new_app_for_consenting_to_sex.html) - [banned from app store](http://www.slate.com/blogs/xx_factor/2014/10/07/good2go_shuts_down_apple_says_no_to_the_consensual_sex_app.html) for objectionable content
     * [Refresh.io](http://refresh.io)
     * [Couple](http://couple.me/)
     * [Kahnoodle](https://www.kahnoodle.com)
@@ -54,7 +54,7 @@
   * Alternative interactions
     * [Bump](http://blog.bu.mp/post/40279580766/new-transfer-files-using-bump)
     * [Yo](http://www.justyo.co/)
-    * [ZYX](http://www.zyx-app.com/)
+    * **[ZYX](http://www.zyx-app.com/)**
     * [Somebody](http://somebodyapp.com/)
     * Blast Theory, [Can you see me now](http://www.blasttheory.co.uk/projects/can-you-see-me-now/) (more game-like)
 
@@ -110,7 +110,7 @@
 This is in a public space, performative group-based interaction, and people come knowing something will "happen".
 
 * Augusto Boal, [Invisible Theater](http://www.booki.cc/the-digital-legacies-of-the-avant-garde/invisible-theater/), Theater of the Oppressed
-* Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)
+* **Allan Kaprow, [Happenings](http://en.wikipedia.org/wiki/Allan_Kaprow)**
 * [Improv Everywhere](http://improveverywhere.com/)
 * [Fainting Goats to Benny Hill Theme](https://www.youtube.com/watch?v=iyReSMJw5MI&spfreload=10)
 
@@ -119,7 +119,7 @@ This is in a public space, performative group-based interaction, and people come
 * Valie Export, [tapp und tastkino](http://classes.design.ucla.edu/Winter11/199/wp-content/uploads/2011/02/VALIE-EXPORT-Touch-Cinema-1968.jpg) (tap and touch cinema)
 * Adrian Piper, [Calling Card](http://wendyjanegrossman.com/wp-content/uploads/2013/01/adrain-piper-calling-card.jpg), [I am not here to pick anyone up](http://www.dalatdesigns.com/blog/wp-content/uploads/2013/07/flowerstreet1.jpg)
 * [Yes Men](http://theyesmen.org/hijinks)
-* Graffiti Research Lab, [Laser Tag](http://www.graffitiresearchlab.com/blog/projects/laser-tag/), LED Throwies
+* Graffiti Research Lab, **[Laser Tag](http://www.graffitiresearchlab.com/blog/projects/laser-tag/)**, LED Throwies
 * Voina, [Bridge](http://www.youtube.com/watch?feature=player_detailpage&v=Q8Yw8LmH7fA#t=163) and [Kisses](https://www.youtube.com/watch?v=UpNhl8BLVP0)
 
 ### Performing identity
@@ -128,7 +128,7 @@ This is in a public space, performative group-based interaction, and people come
 * Andrea Fraser
 	* [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001)
 	* [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
-* Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)
+* **Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)**
 * Ann Hirsch, [Basement Affair](http://therealannhirsch.com/basement_affair.html)
 * Micha Cárdenas, [Becoming Dragon](https://www.youtube.com/watch?v=pHEDym1aOZs)
 
@@ -137,7 +137,7 @@ This is in a public space, performative group-based interaction, and people come
 Has some similarities to "happening-alike" situation.
 
 * Marina Abramovic
-	* [Rhythm 0](http://www.art21.org/files/images/abramovic-art-1974-001-rhythm0_0.jpg)
+	* **[Rhythm 0](http://www.art21.org/files/images/abramovic-art-1974-001-rhythm0_0.jpg)**
 	* [Impoderabilia](http://classconnection.s3.amazonaws.com/354/flashcards/507354/png/screen_shot_2012-05-04_at_121640_pm1336149115281.png)
 * Yoko Ono, [Cut Piece](http://2.bp.blogspot.com/-rpocGtAbNRM/UPxSWrZU5mI/AAAAAAAACqg/SwjOhoIfqfw/s1600/yueerproject-001.jpg)
 * [Tehching Hsieh](http://www.nytimes.com/slideshow/2009/03/01/arts/20090301_HSIEH_SLIDESHOW_3.html) 
@@ -145,7 +145,7 @@ Has some similarities to "happening-alike" situation.
 
 ### Online performance
 
-* Wafaa Bilal, [Domestic Tension](http://wafaabilal.com/domestic-tension/)
+* **Wafaa Bilal, [Domestic Tension](http://wafaabilal.com/domestic-tension/)**
 * Man Bartlett, 24 hour tweet series: [Port Authority](http://hyperallergic.com/25350/artist-port-authority-24-hours/)
 * Eva and Franco Mattes, [No Fun](http://0100101110101101.org/no-fun/)
 * David Horvitz, [241543903](http://knowyourmeme.com/memes/241543903-heads-in-freezers)
