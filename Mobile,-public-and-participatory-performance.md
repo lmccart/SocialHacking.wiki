@@ -128,7 +128,7 @@ This is in a public space, performative group-based interaction, and people come
 * Andrea Fraser
 	* [Little Frank and His Carp](http://whitehotmagazine.com/articles/temporary-contemporary-at-geffen-moca/images/article_images/Andreas%20Fraser,%20Little%20Frank%20and%20His%20Carp,2001.jpg) - [video](https://vimeo.com/56939001)
 	* [A Gallery Talk](http://www.artic.edu/aic/collections/artwork/193356) - [video](https://www.youtube.com/watch?v=fPsIPGHaoSM)
-* **Lynn Hershman, [Robert Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)**
+* **Lynn Hershman, [Roberta Breitmore](http://www.lynnhershman.com/files/lynnhershman-robertabreitmore.pdf)**
 * Ann Hirsch, [Basement Affair](http://therealannhirsch.com/basement_affair.html)
 * Micha Cárdenas, [Becoming Dragon](https://www.youtube.com/watch?v=pHEDym1aOZs)
 
