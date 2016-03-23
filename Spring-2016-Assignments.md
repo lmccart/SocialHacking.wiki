@@ -99,4 +99,4 @@ Either:
 * Jen - [explanation](https://github.com/kaganjd/databasing-the-homeless) and [sketch](http://kaganjd.github.io/databasing-the-homeless/)
 * Rebecca - [Mirror Interiors] (http://www.peachriot.com/assignment-4-mirror-interiors/)
 * Skylar - [Face to Face Mode] (http://www.skylarjessen.com/socialhacking/2016/3/23/assignment-4)
-* Nicola - [Trump Supporter Research] (http://www.nicolacarpeggiani.com/?p=471)
+* Nicola - [Trump Supporters Research] (http://www.nicolacarpeggiani.com/?p=471)
