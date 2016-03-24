@@ -120,4 +120,4 @@ In pairs of two, create an experience or performance for the class to participat
 For next week, prepare a short writeup of what you're going to do for the one-on-one meetings.
 
 ### Partners
-* name - name
+* Izzy - Zoe
