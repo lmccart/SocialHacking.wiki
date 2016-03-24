@@ -103,6 +103,7 @@ Either:
 * Zoe - [Vetting - emailed in] 
 * Yuan - [work in progress] (https://soundcloud.com/user-605373966/sets/si-a-wei-o) | [code] (https://github.com/821760408-sp/weibo-scraper/tree/master)
 * Jamal & Osama - [kittens](http://www.osamasehgol.com/kittens)
+* Crystal - [Airport Friends](https://github.com/crystal-b/socialHacking/tree/master/project3)
 
 ## Assignment 5 (DUE 4/6)
 
