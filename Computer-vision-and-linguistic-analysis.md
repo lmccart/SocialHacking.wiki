@@ -24,3 +24,4 @@ All part of [natural language processing](http://en.wikipedia.org/wiki/Natural_l
 * [everything but the chat](https://github.com/lmccart/everything-but-the-chat) combines a little bit of everything above.
 * [corpora](https://github.com/dariusk/corpora) is a collection of words and phrases by category.
 * [Psychic Twitter bots](http://www.fastcodesign.com/3025738/ibms-next-big-thing-psychic-twitter-bots)  
+* http://howdoispeak.com/home/
