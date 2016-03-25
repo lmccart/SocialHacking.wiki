@@ -121,3 +121,4 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 
 ### Partners
 * Izzy - Zoe
+* Melon - Lelanie
