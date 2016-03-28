@@ -5,23 +5,16 @@ The time and person you are meeting with will rotate each time.
 ## 3/30
 
 **Kyle**
-* 3:20 Isabel
-* 3:40 Jamal
-* 4:00 Melanie
-* 4:20 Nicola
-* 4:40 Jen
+* 3:20 Izzy - Zoe
+* 3:50 Nicola - Jamal - Jen
 
 **Lauren**
-* 3:20 Leon
-* 3:40 Osama
-* 4:00 Rebecca
-* 4:20 Skylar
-* 4:40 Yuan
+* 3:20 Melon - Lelanie
+* 3:50 Rebecca - Skylar
 
 **Sam**
-* 3:20 Zoe
-* 3:40 Crystal
-* 4:00 Joy
+* 3:20 Crystal - Yuan
+* 3:50 Joy - Osama
 
 ## 2/24
 
