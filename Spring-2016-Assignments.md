@@ -104,6 +104,7 @@ Either:
 * Yuan - [work in progress] (https://soundcloud.com/user-605373966/sets/si-a-wei-o) | [code] (https://github.com/821760408-sp/weibo-scraper/tree/master)
 * Jamal & Osama - [kittens](http://www.osamasehgol.com/kittens)
 * Crystal - [Airport Friends](https://github.com/crystal-b/socialHacking/tree/master/project3)
+* EunJee - [Fate vs. Coincidence](http://eunjee-kim.com/2016/03/24/fate-vs-coincidence/)
 
 ## Assignment 5 (DUE 4/6)
 
