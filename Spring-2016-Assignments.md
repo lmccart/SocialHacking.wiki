@@ -126,4 +126,4 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 * Rebecca - Skylar
 * Crystal - Yuan
 * Joy - Osama
-* Nicola - Jamal - Jen
+* Nicola - Jamal
