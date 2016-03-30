@@ -6,7 +6,8 @@ The time and person you are meeting with will rotate each time.
 
 **Kyle**
 * 3:20 Izzy - Zoe
-* 3:50 Nicola - Jamal - Jen
+* 3:50 Nicola - Jamal
+* 4:20 Jen
 
 **Lauren**
 * 3:20 Melon - Lelanie
