@@ -127,3 +127,11 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 * Crystal - Yuan
 * Joy - Osama
 * Nicola - Jamal
+
+## Assignment 6 (DUE 4/20)
+
+Do one of the following:
+
+1. Create a system that amplifies a physical gesture (face, body, etc.), and document yourself or someone else using it.
+2. Computationally construct a single image that represents a group of people. If you use techniques like averaging or face alignment, you need to introduce a significant variation.
+3. Starting with [everything-but-the-chat](https://github.com/lmccart/everything-but-the-chat) create a filter or adapter that helps you communicate with someone better using facial expressions or linguistic analysis.
