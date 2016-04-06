@@ -137,4 +137,4 @@ Do one of the following:
 3. Create a filter or adapter that helps you communicate with someone better using facial expressions or linguistic analysis. Consider starting with [everything-but-the-chat](https://github.com/lmccart/everything-but-the-chat).
 
 
-* Melon - Lelanie [Browser Surprise, *in case it's not yet in the Chrome store] (http://artdelicorp.com/bs-extension.zip)
+* Melon - Lelanie [Browser Surprise] (https://chrome.google.com/webstore/detail/browser-surprise/ologjoncmfmclghgcfhpanjgjjcldnie)
