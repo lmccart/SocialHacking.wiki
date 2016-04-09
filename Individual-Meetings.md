@@ -2,6 +2,27 @@ The individual meetings are a time to get feedback and help with your ideas and 
 
 The time and person you are meeting with will rotate each time.
 
+## 4/13
+
+**Kyle**
+* 3:20 Nicola
+* 3:40 Melanie
+* 4:00 Joy
+* 4:20 Leon
+* 4:40 Jamal
+
+**Lauren*
+* 3:20 Jen
+* 3:40 Rebecca
+* 4:00 Skylar
+* 4:20 Yuan
+* 4:40 Osama
+
+**Sam**
+* 3:20 Izzy
+* 3:40 Zoe
+* 4:00 Crystal
+
 ## 3/30
 
 **Kyle**
