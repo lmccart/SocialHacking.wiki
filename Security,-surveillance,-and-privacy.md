@@ -94,7 +94,15 @@ http://wigle.net/ that keep track of SSID locations or [OUI lookup](https://www.
 * Poking at different numbers is the foundation of services like:
   * https://www.shodan.io/ 
 * Types of hacking. Black hat vs white hat vs grey hat. Selling exploits.
-
+* Social engineering - Social engineering is the art of manipulating people so they give up confidential information. 
+  * Appeal to vanity, appeal to authority, appeal to greed, appeal to willingness to be helpful.
+  * Usually easier to exploit your natural inclination to trust than it is to discover ways to hack your software.
+  * Types
+    * Pretexting - the act of creating and using an invented scenario (the pretext) to engage a targeted victim.
+    * Baiting - leave a malware-infected physical device in a place likely to be found, promise a download, great deal, etc.
+    * Phishing - a fraudulent email disguised as a legitimate email, often purporting to be from a trusted source. Asks for help, information verification, notify you that you've "won", scareware.
+    * Quid pro quo - offer help at random in exchange for information "verified".
+    * Tailgating - An attacker, seeking entry to a restricted area secured by unattended, electronic access control, e.g. by RFID card, simply walks in behind a person who has legitimate access.
 * Places to learn more
 	* Alex Radocea - [security, privacy, surveillance presentation notes](https://docs.google.com/file/d/0B9tyIRZ76JCdbGt5NERxOVE2TXc/edit)
 	* [artsec bibliography](https://docs.google.com/document/d/1pIzAObj4aYdRBtgS0MTTW73suGmAUqUQk2_gYwyn2To/edit?usp=sharing) and the [artsec](http://groups.google.com/group/artsec/) mailing list
