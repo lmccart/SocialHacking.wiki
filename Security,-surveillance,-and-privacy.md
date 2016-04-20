@@ -53,10 +53,48 @@ What does it mean to be hacked? Can you hack yourself? Social engineering, phish
 	* [Raytheon social media](http://www.theguardian.com/world/2013/feb/10/software-tracks-social-media-defence?CMP=twt_gu)
 	* DDOS from [Anonymous](http://mashable.com/2010/12/09/how-operation-payback-executes-its-attacks/) and as [protest](http://www.utsandiego.com/news/2010/apr/09/ucsd-prof-turns-meeting-protest-rally/)
 	* [Ellen Page Is Naked In The Uncanny Valley](http://www.fastcodesign.com/3020630/ellen-page-is-naked-in-the-uncanny-valley?partner=rss&utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+fastcompany%2Fheadlines+%28Fast+Company%29)
-* Intro to hacking
-	*  [XSS Vulnerability example](http://itp.nyu.edu/sigs/program/?semesteryear=XSS%20FTW)
-	*  tcpdump `sudo tcpdump -l -e -I -i en0 'type mgt subtype probe-req'` and [airport](https://gist.github.com/kylemcdonald/9601190) for wireless monitoring and [nshey](https://github.com/antiboredom/nsheyy_gui/releases) also `sudo npm install -g nshey` and for complete details see [Security Tube](http://www.securitytube.net/groups?operation=view&groupId=9)
-	*  [Heartbleed](https://github.com/musalbas/heartbleed-masstest/blob/master/ssltest.py)
+
+## Intro to Computer Security / Hacking
+
+* There’s a lot of information you can get from people without them realizing it. Some of it can be totally passive, like probe request frames: `sudo tcpdump -e -I -i en0 'type mgt subtype probe-req'` and databases like
+http://wigle.net/ that keep track of SSID locations or [OUI lookup](https://www.wireshark.org/tools/oui-lookup.html) tools for looking up MAC addresses. Also check out [airport](https://gist.github.com/kylemcdonald/9601190) for wireless monitoring and [nshey](https://github.com/antiboredom/nsheyy_gui/releases) for sniffing.
+* If someone visits a website that you have control over, there’s a lot more you can do. One tool that extracts some of this info available by default is made by the EFF https://panopticlick.eff.org/ Try clicking on “Show full results for fingerprinting”
+* Another tool that show some of the same, and some different information (like which social networks you’re logged into, or what your battery life is) http://webkay.robinlinus.com/
+* Your browser leaks some things automatically when it goes to a website, most of these pieces of info are used by the server to figure out what to send back http://headers.cloxy.net/request.php 
+* Besides getting info, you can also trick people into doing things. Phishing is one of the classic examples https://getgophish.com/ 
+* But sometimes it’s even more insidious or unexpected. Clickjacking will trick people into clicking one thing when they think they’re clicking on another thing. For example, getting people to click a like button: http://webkay.robinlinus.com/clickjacking/facebook.html
+* Samy Kamkar has [a great tool that makes clickjacking easy](http://samy.pl/quickjack/), and posted [a video explaining how to do it](https://www.youtube.com/watch?v=bCkSVGhIEb4).
+* Historical (less common) exploits:
+  * Firesheep https://en.wikipedia.org/wiki/Firesheep
+  * Shellshock https://en.wikipedia.org/wiki/Shellshock_(software_bug)
+    * https://www.youtube.com/watch?v=aKShnpOXqn0 
+  * Heartbleed https://en.wikipedia.org/wiki/Heartbleed 
+    * https://xkcd.com/1354/ 
+* Some of these are still active, but not super common. For example, Heartbleed: https://zmap.io/heartbleed/ e.g., wm-seo.ru which you can test with https://gist.github.com/eelsivart/10174134
+* After an exploit is well understood, one of the first places it ends up is inside Metasploit, a toolkit used by penetration testers and hackers all around the world:
+  * https://www.metasploit.com/ 
+* Or in databases like https://www.exploit-db.com/ 
+* A little later, some of the most influential ones get turned into web based tools like https://pentest-tools.com/network-vulnerability-scanning/openssl-heartbleed-scanner and you can bet they are keeping track of which sites are vulnerable.
+* There's a good chance the Panama Papers were the result of a Wordpress vulnerability along the lines of something Metasploit could handle: https://www.wordfence.com/blog/2016/04/mossack-fonseca-breach-vulnerable-slider-revolution/ Which means the Panama Papers could have been collected and released a while ago, but no one took the initiative.
+* Sometimes hacking just means keeping your eyes open. If you see a link that has some numbers at the end, what happens if you change them? Can you find other peoples’ numbers?
+  * https://twitter.com/search?f=tweets&q=trip-dc2.uber.com 
+  * http://www.bwtsw.com/share/189/95338/memories/email 
+  * http://www.bwtsw.com/share/188/95280/memories/email 
+  * https://www.google.com/#safe=off&q=%22http:%2F%2Fwww.bwtsw.com%2Fshare%2F%22 
+* Or if there’s a server that you find interesting, what happens if you change the last digit on the IP address?
+  * aec.at → 90.146.8.3
+  * http://angryip.org/download/#mac  
+  * http://90.146.8.239/view/index.shtml 
+  * ssh 90.146.8.24 
+* There are a lot of cameras out there:
+  * http://kylemcdonald.net/traffic/ (just nyc)
+  * http://www.seattle.gov/trafficcams/ (just seattle)
+  * http://driesdepoorter.be/seattlecrimecams/ 
+  * https://www.insecam.org/ 
+* Poking at different numbers is the foundation of services like:
+  * https://www.shodan.io/ 
+* Types of hacking. Black hat vs white hat vs grey hat. Selling exploits.
+
 * Places to learn more
 	* Alex Radocea - [security, privacy, surveillance presentation notes](https://docs.google.com/file/d/0B9tyIRZ76JCdbGt5NERxOVE2TXc/edit)
 	* [artsec bibliography](https://docs.google.com/document/d/1pIzAObj4aYdRBtgS0MTTW73suGmAUqUQk2_gYwyn2To/edit?usp=sharing) and the [artsec](http://groups.google.com/group/artsec/) mailing list
