@@ -135,3 +135,5 @@ Do one of the following:
 1. Create a system that amplifies a physical gesture (face, body, etc.), and document yourself or someone else using it.
 2. Computationally construct a single image that represents a group of people. If you use techniques like averaging or face alignment, you need to introduce a significant variation.
 3. Create a filter or adapter that helps you communicate with someone better using facial expressions or linguistic analysis. Consider starting with [everything-but-the-chat](https://github.com/lmccart/everything-but-the-chat).
+
+* Melanie - [Remembering](https://chrome.google.com/webstore/detail/remembering/fpgjnkfheicbhpleocbfhmafdhcfcplf/related)
