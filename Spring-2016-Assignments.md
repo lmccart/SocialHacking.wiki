@@ -137,3 +137,4 @@ Do one of the following:
 3. Create a filter or adapter that helps you communicate with someone better using facial expressions or linguistic analysis. Consider starting with [everything-but-the-chat](https://github.com/lmccart/everything-but-the-chat).
 
 * Melanie - [Remembering](https://chrome.google.com/webstore/detail/remembering/fpgjnkfheicbhpleocbfhmafdhcfcplf/related)
+* Osama & Jamal - [colorFood](http://osamasehgol.com/final-social-hacking/)
