@@ -125,7 +125,7 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 * Melon - Lelanie [Browser Surprise] (https://chrome.google.com/webstore/detail/browser-surprise/ologjoncmfmclghgcfhpanjgjjcldnie)
 * Rebecca - Skylar
 * Crystal - Yuan
-* Joy - Osama
+* Joy - Osama [smile to code](https://www.youtube.com/watch?v=_bk2DKBoA9w)
 * Nicola - Jamal
 
 ## Assignment 6 (DUE 4/20)
