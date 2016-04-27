@@ -139,3 +139,4 @@ Do one of the following:
 * Melanie - [Remembering](https://chrome.google.com/webstore/detail/remembering/fpgjnkfheicbhpleocbfhmafdhcfcplf/related)
 * Osama & Jamal - [colorFood](http://osamasehgol.com/final-social-hacking/)
 * Zoe - [Emojimotions](http://www.zoebachman.net/itp/?p=765)
+* Nicola - [Mood Music Player](http://www.nicolacarpeggiani.com/?p=539)
