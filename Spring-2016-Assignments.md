@@ -66,6 +66,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Yuan - [__nova__alto__bot](https://github.com/821760408-sp/__nova__alto__)
 * EunJee - [Twitter Butt](http://eunjee-kim.com/2016/02/17/ttrbutt/)
 * Nicola - [Social Media Tracker](http://www.nicolacarpeggiani.com/?p=415)
+* Crystal - [Transcendental Twitter](https://github.com/crystal-b/socialHacking/tree/master/project1wip)
 
 ##Assignment 3 (DUE 3/2)
 
@@ -124,7 +125,7 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 * Izzy - Zoe
 * Melon - Lelanie [Browser Surprise] (https://chrome.google.com/webstore/detail/browser-surprise/ologjoncmfmclghgcfhpanjgjjcldnie)
 * Rebecca - Skylar
-* Crystal - Yuan [a chaotic happening] (https://github.com/crystal-b/socialHacking/tree/master/project5)
+* Crystal - Yuan [a chaotic happening](https://github.com/crystal-b/socialHacking/tree/master/project5)
 * Joy - Osama [smile to code](https://www.youtube.com/watch?v=_bk2DKBoA9w)
 * Nicola - Jamal
 
