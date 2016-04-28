@@ -143,3 +143,4 @@ Do one of the following:
 * Nicola - [Mood Music Player](http://www.nicolacarpeggiani.com/?p=539)
 * Crystal - [Animotion](https://github.com/crystal-b/socialHacking/tree/master/project6)
 * Leon - [Empty Spaces Live](https://vimeo.com/163484420)
+* Yuan - [Mouth/Ear Amp](https://github.com/821760408-sp/SocialHackingFinal) 
