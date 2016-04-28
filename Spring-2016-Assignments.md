@@ -127,7 +127,7 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 * Rebecca - Skylar
 * Crystal - Yuan [a chaotic happening](https://github.com/crystal-b/socialHacking/tree/master/project5)
 * Joy - Osama [smile to code](https://www.youtube.com/watch?v=_bk2DKBoA9w)
-* Nicola - Jamal [https://github.com/lmccart/SocialHacking]
+* Nicola - Jamal [Information Spreader Game] (https://github.com/lmccart/SocialHacking)
 
 ## Assignment 6 (DUE 4/20)
 
