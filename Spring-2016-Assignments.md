@@ -124,7 +124,7 @@ For next week, prepare a short writeup of what you're going to do for the one-on
 ### Partners
 * Izzy - Zoe
 * Melon - Lelanie [Browser Surprise] (https://chrome.google.com/webstore/detail/browser-surprise/ologjoncmfmclghgcfhpanjgjjcldnie)
-* Rebecca - Skylar
+* Rebecca - Skylar [Class Notifications Human Bots] (http://class-notifications.herokuapp.com/) *note: CSS is weird because it's for mobile phones, shrink to 25% in browser to view
 * Crystal - Yuan - [a chaotic happening](https://github.com/crystal-b/socialHacking/tree/master/project5)
 * Joy - Osama [smile to code](https://www.youtube.com/watch?v=_bk2DKBoA9w)
 * Nicola - Jamal [DISTORT'D] (https://github.com/lmccart/SocialHacking)
