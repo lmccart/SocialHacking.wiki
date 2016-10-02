@@ -120,7 +120,7 @@ http://wigle.net/ that keep track of SSID locations or [OUI lookup](https://www.
 
 * [With friends like these...](http://www.randomhouse.ca/hazlitt/feature/friends-these)
   * Unclaimed
-* [Art, Activism, and CCTV](http://joannemcneil.com/index.php?/talks-and-such/cctv-art-and-activism/)
+* [Art, Activism, and CCTV](http://www.joannemcneil.com/art-activism-and-cctv/)
   * Unclaimed
 * [To Infect and Protect](http://www.nakedcapitalism.com/2013/12/bareback-internet-ride-nsa.html) +[video](http://www.youtube.com/watch?v=b0w36GAyZIA)
   * Unclaimed
