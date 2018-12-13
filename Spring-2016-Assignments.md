@@ -1,4 +1,4 @@
-##Assignment 0 (DUE 1/27)
+## Assignment 0 (DUE 1/27)
 
 This task will get you warmed up for the class, and will involve some creative brainstorming and a little preparation. Please click the link next to your name below, and follow the instructions to complete the assignment. We estimate it will take you 30 minutes, though you may choose to spend up to a couple hours if you like. These links will probably work best in Chrome browser. **It is due at the beginning of the first class on 1/27. Please get started early and plan ahead in case you have questions.**
 
@@ -48,7 +48,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Leon - [tune into public] (https://www.youtube.com/watch?v=i72TNXz4eOE)
 * Danara - [Draw Me for Free] (http://danaras.com/itp/draw-me-for-free/)
 
-##Assignment 2 (DUE 2/17)
+## Assignment 2 (DUE 2/17)
 
 1. Read [Objects of intense feeling: the case of the Twitter API](http://computationalculture.net/article/objects-of-intense-feeling-the-case-of-the-twitter-api)  
 2. Read [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api)
@@ -68,7 +68,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Nicola - [Social Media Tracker](http://www.nicolacarpeggiani.com/?p=415)
 * Crystal - [Transcendental Twitter](https://github.com/crystal-b/socialHacking/tree/master/project1wip)
 
-##Assignment 3 (DUE 3/2)
+## Assignment 3 (DUE 3/2)
 
 1. Read [All technology is assistive](https://medium.com/backchannel/all-technology-is-assistive-ac9f7183c8cd)
 2. Create an extension for someone else (a specific person). Two options:
@@ -89,7 +89,7 @@ This task will get you warmed up for the class, and will involve some creative b
 * Nicola - [Salvinator](http://www.nicolacarpeggiani.com/?p=459)
 * Rebecca - [Provocations on Codependence](http://www.peachriot.com/assignment-3-extensions-and-customization/)
 
-##Assignment 4 (DUE 3/23)
+## Assignment 4 (DUE 3/23)
 
 Either: 
 
