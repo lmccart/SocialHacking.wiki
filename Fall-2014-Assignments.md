@@ -1,4 +1,4 @@
-##Assignment 1
+## Assignment 1
 
 1. Sign up for the [google group mailing list](https://groups.google.com/forum/#!forum/appropriating-interaction-technologies) (1 min)
 2. Sign up [Amazon Mechanical Turk](https://www.mturk.com/mturk/welcome) (as a worker). (5 min)
@@ -157,7 +157,7 @@ In pairs of two, create an experience or performance for the class to participat
 
 For next week (11/26), post a link to a short writeup of what you're going to do. If you want to keep it a surprise, email it to us instead. These will be presented during class in two weeks (12/3).
 
-###Writeup of plan for final assignment
+### Writeup of plan for final assignment
 
 * names - link
 * Rodrigo Derteano 
