@@ -38,25 +38,25 @@ Also see [Eddie Murphy](https://screen.yahoo.com/white-000000112.html) on his ow
        * [Pete Warden sued by FB](http://petewarden.com/2010/04/05/how-i-got-sued-by-facebook/)
        * [Who Ignored My Birthday?](http://buzzfeedlabs.com/whoignoredmybirthday/)
    * Automating People 
-    * [Somebody](http://somebodyapp.com/) by Miranda July
-    * Mechanical Turk
+        * [Somebody](http://somebodyapp.com/) by Miranda July
+        * Mechanical Turk
         * [Befnoed](http://0100101110101101.org/befnoed/), Eva and Franco Mattes
         * [Turkopticon](https://turkopticon.ucsd.edu/)
         * [Social Turkers](http://socialturkers.com/)
         * [Laborers of Love](http://jeffish.com/projects/laborers_of_love.html)
         * [Crowd Workers of the World Unite](http://www.crowdworkersoftheworldunite.com/)
-	* [Task Rabbit](http://taskrabbit.com) "hand-write-thank-you-cards-i-just-had-a-baby"
-	* [Gigwalk](http://gigwalk.com/)
-	* [AirBnb](http://www.airbnb.com)
-	* [Craigslist](http://craigslist.org)
-	* [Twitch plays Pokémon](https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon) (other crowdsourcing)
-	* Pulling selfies from Instagram and analyzing them: http://selfiecity.net/
-	* [Picture Sky](http://www.gravitytrap.com/artwork/picture-sky) by Karolina Sobecka
-   * Foursquare
-       * [Hell is other people](http://hell.j38.net/)
-       * [Avoid Humans](http://avoidhumans.com)
-       * [Girls around me](http://bits.blogs.nytimes.com/2012/03/30/girls-around-me-ios-app-takes-creepy-to-a-new-level/) (original site at http://girlsaround.me/ is now unavailable)
-       * [Please rob me](http://pleaserobme.com/)
+        * [Task Rabbit](http://taskrabbit.com) "hand-write-thank-you-cards-i-just-had-a-baby"
+        * [Gigwalk](http://gigwalk.com/)
+        * [AirBnb](http://www.airbnb.com)
+        * [Craigslist](http://craigslist.org)
+        * [Twitch plays Pokémon](https://en.wikipedia.org/wiki/Twitch_Plays_Pok%C3%A9mon) (other crowdsourcing)
+        * Pulling selfies from Instagram and analyzing them: http://selfiecity.net/
+        * [Picture Sky](http://www.gravitytrap.com/artwork/picture-sky) by Karolina Sobecka
+        * Foursquare
+        * [Hell is other people](http://hell.j38.net/)
+        * [Avoid Humans](http://avoidhumans.com)
+        * [Girls around me](http://bits.blogs.nytimes.com/2012/03/30/girls-around-me-ios-app-takes-creepy-to-a-new-level/) (original site at http://girlsaround.me/ is now unavailable)
+        * [Please rob me](http://pleaserobme.com/)
    * Dating
        * https://www.npmjs.com/package/okcupidjs
        * [A More Perfect Union](http://music.columbia.edu/~luke/projects/index.shtml?id=perfect)
