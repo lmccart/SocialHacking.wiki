@@ -28,7 +28,7 @@
     * [datamosh](http://bitsynthesis.com/2009/04/tutorial-datamoshing-the-beauty-of-glitch/)
 * Documentation
     * Recording/collecting “objective”
-        * [Jill Magid](http://www.jillmagid.net/EvidenceLocker.php)
+        * [Jill Magid](http://www.jillmagid.com/projects/evidence-locker-2)
         * [Katsu](http://www.youtube.com/watch?v=_rEu50n8EDA)
     * Transcribing/describing “subjective/interpreted”
         * Sophie Calle: [install view](http://www.google.com/imgres?sa=X&biw=1431&bih=806&tbs=isz:l&tbm=isch&tbnid=ov6tQqZDP3uXhM:&imgrefurl=http://updownacross.co/sophie-calle-at-paula-cooper/&docid=ym0mJop0TvgpxM&imgurl=http://updownacross.files.wordpress.com/2009/05/img_2523.jpg&w=1600&h=1200&ei=qgQuUvuVCtP94APA9YGoCQ&zoom=1&ved=1t:3588,r:35,s:0,i:199&iact=rc&page=2&tbnh=185&tbnw=245&start=19&ndsp=29&tx=167&ty=51) and [photos](http://ileanapascalau.files.wordpress.com/2009/11/calle_51.jpg)
